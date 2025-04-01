@@ -1,0 +1,15 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<?eclipse version="3.4"?>
+<plugin>
+   <extension
+         point="ca.magic.processenactment.extensions.modelloader">
+      <modelloader
+            class="ca.magic.processenactment.traceabilitySupport.loader.TraceLoader"
+            name="ca.magic.processenactment.traceabilitySupport.loader.TraceLoader">
+            <requires
+               name="ca.magic.processenactment.loaders.ecore.EcoreMetaModelLoader">
+         </requires>
+      </modelloader>
+   </extension>
+
+</plugin>

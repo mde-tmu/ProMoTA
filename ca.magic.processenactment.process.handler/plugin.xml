@@ -1,0 +1,13 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<?eclipse version="3.4"?>
+<plugin>
+   <extension
+         point="ca.magic.processenactment.enacter.processmodel.handler">
+      <handler
+            class="ca.magic.processenactment.process.handler.ProcessHandler"
+            id="ca.magic.processenactment.process.handler"
+            matcher="ca.magic.processenactment.process.handler.ProcessMatcher">
+      </handler>
+   </extension>
+
+</plugin>

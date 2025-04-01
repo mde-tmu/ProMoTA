@@ -1,0 +1,15 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<?eclipse version="3.4"?>
+<plugin>
+   <extension
+         point="ca.magic.processenactment.extensions.modelloader">
+      <modelloader
+            class="ca.magic.processenactment.loaders.acceleo.AcceleoTransformationLoader"
+            name="ca.magic.processenactment.loaders.acceleo.AcceleoTransformationLoader">
+         <requires
+               name="ca.magic.processenactment.loaders.ecore.EcoreModelLoader">
+         </requires>
+      </modelloader>
+   </extension>
+
+</plugin>

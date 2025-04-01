@@ -1,0 +1,103 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<genmodel:GenModel xmi:version="2.0" xmlns:xmi="http://www.omg.org/XMI" xmlns:ecore="http://www.eclipse.org/emf/2002/Ecore"
+    xmlns:genmodel="http://www.eclipse.org/emf/2002/GenModel" modelDirectory="/ca.magic.processenactment.megamodel/src" modelPluginID="ca.magic.processenactment.megamodel"
+    modelName="LTraceMgM" rootExtendsClass="org.eclipse.emf.ecore.impl.MinimalEObjectImpl$Container"
+    importerID="org.eclipse.emf.importer.ecore" complianceLevel="8.0" copyrightFields="false"
+    operationReflection="true" importOrganizing="true">
+  <foreignModel>MgM.ecore</foreignModel>
+  <genPackages prefix="MgM" disposableProviderFactory="true" ecorePackage="MgM.ecore#/">
+    <genEnums typeSafeEnumCompatible="false" ecoreEnum="MgM.ecore#//Direction">
+      <genEnumLiterals ecoreEnumLiteral="MgM.ecore#//Direction/IN"/>
+      <genEnumLiterals ecoreEnumLiteral="MgM.ecore#//Direction/OUT"/>
+    </genEnums>
+    <genDataTypes ecoreDataType="MgM.ecore#//URI"/>
+    <genDataTypes ecoreDataType="MgM.ecore#//Timestamp"/>
+    <genClasses image="false" ecoreClass="MgM.ecore#//Origin">
+      <genFeatures property="None" notify="false" createChild="false" ecoreFeature="ecore:EReference MgM.ecore#//Origin/of"/>
+    </genClasses>
+    <genClasses ecoreClass="MgM.ecore#//Unknown"/>
+    <genClasses ecoreClass="MgM.ecore#//UserProvided"/>
+    <genClasses image="false" ecoreClass="MgM.ecore#//Derived"/>
+    <genClasses ecoreClass="MgM.ecore#//TransformationResult">
+      <genFeatures notify="false" createChild="false" propertySortChoices="true" ecoreFeature="ecore:EReference MgM.ecore#//TransformationResult/transformation"/>
+      <genFeatures notify="false" createChild="false" propertySortChoices="true" ecoreFeature="ecore:EReference MgM.ecore#//TransformationResult/configuration"/>
+      <genFeatures notify="false" createChild="false" propertySortChoices="true" ecoreFeature="ecore:EReference MgM.ecore#//TransformationResult/execution"/>
+    </genClasses>
+    <genClasses ecoreClass="MgM.ecore#//Discovered"/>
+    <genClasses image="false" ecoreClass="MgM.ecore#//Resource">
+      <genFeatures createChild="false" ecoreFeature="ecore:EAttribute MgM.ecore#//Resource/name"/>
+      <genFeatures createChild="false" ecoreFeature="ecore:EAttribute MgM.ecore#//Resource/uri"/>
+      <genFeatures property="None" children="true" createChild="true" ecoreFeature="ecore:EReference MgM.ecore#//Resource/origin"/>
+      <genFeatures notify="false" createChild="false" propertySortChoices="true" ecoreFeature="ecore:EReference MgM.ecore#//Resource/history"/>
+      <genFeatures property="None" children="true" createChild="true" ecoreFeature="ecore:EReference MgM.ecore#//Resource/metadata"/>
+      <genFeatures property="None" notify="false" createChild="false" ecoreFeature="ecore:EReference MgM.ecore#//Resource/megamodel"/>
+      <genFeatures createChild="false" ecoreFeature="ecore:EAttribute MgM.ecore#//Resource/exists"/>
+      <genOperations ecoreOperation="MgM.ecore#//Resource/clone"/>
+    </genClasses>
+    <genClasses ecoreClass="MgM.ecore#//MetaData">
+      <genFeatures createChild="false" ecoreFeature="ecore:EAttribute MgM.ecore#//MetaData/version"/>
+      <genFeatures createChild="false" ecoreFeature="ecore:EAttribute MgM.ecore#//MetaData/timestamp"/>
+      <genFeatures property="None" notify="false" createChild="false" ecoreFeature="ecore:EReference MgM.ecore#//MetaData/resource"/>
+    </genClasses>
+    <genClasses ecoreClass="MgM.ecore#//MegaModel">
+      <genFeatures property="None" children="true" createChild="true" ecoreFeature="ecore:EReference MgM.ecore#//MegaModel/resources"/>
+      <genFeatures property="None" children="true" createChild="true" ecoreFeature="ecore:EReference MgM.ecore#//MegaModel/histories"/>
+      <genOperations ecoreOperation="MgM.ecore#//MegaModel/get">
+        <genParameters ecoreParameter="MgM.ecore#//MegaModel/get/name"/>
+        <genParameters ecoreParameter="MgM.ecore#//MegaModel/get/specific"/>
+        <genParameters ecoreParameter="MgM.ecore#//MegaModel/get/mustExist"/>
+      </genOperations>
+    </genClasses>
+    <genClasses ecoreClass="MgM.ecore#//History">
+      <genFeatures notify="false" createChild="false" propertySortChoices="true" ecoreFeature="ecore:EReference MgM.ecore#//History/versions"/>
+      <genFeatures property="None" notify="false" createChild="false" ecoreFeature="ecore:EReference MgM.ecore#//History/megamodel"/>
+      <genOperations ecoreOperation="MgM.ecore#//History/latest">
+        <genParameters ecoreParameter="MgM.ecore#//History/latest/mustExist"/>
+      </genOperations>
+    </genClasses>
+    <genClasses ecoreClass="MgM.ecore#//Transformation">
+      <genFeatures property="None" children="true" createChild="true" ecoreFeature="ecore:EReference MgM.ecore#//Transformation/inouts"/>
+      <genFeatures property="None" children="true" createChild="true" ecoreFeature="ecore:EReference MgM.ecore#//Transformation/trace"/>
+      <genFeatures createChild="false" ecoreFeature="ecore:EAttribute MgM.ecore#//Transformation/Augmented"/>
+      <genOperations ecoreOperation="MgM.ecore#//Transformation/execute">
+        <genParameters ecoreParameter="MgM.ecore#//Transformation/execute/execution"/>
+      </genOperations>
+    </genClasses>
+    <genClasses ecoreClass="MgM.ecore#//Model">
+      <genFeatures notify="false" createChild="false" propertySortChoices="true" ecoreFeature="ecore:EReference MgM.ecore#//Model/conformsTo"/>
+    </genClasses>
+    <genClasses ecoreClass="MgM.ecore#//UMLModel">
+      <genFeatures notify="false" createChild="false" propertySortChoices="true" ecoreFeature="ecore:EReference MgM.ecore#//UMLModel/profiles"/>
+    </genClasses>
+    <genClasses ecoreClass="MgM.ecore#//MetaModel">
+      <genFeatures notify="false" createChild="false" propertySortChoices="true" ecoreFeature="ecore:EReference MgM.ecore#//MetaModel/instances"/>
+    </genClasses>
+    <genClasses ecoreClass="MgM.ecore#//Profile">
+      <genFeatures notify="false" createChild="false" propertySortChoices="true" ecoreFeature="ecore:EReference MgM.ecore#//Profile/profileinstances"/>
+    </genClasses>
+    <genClasses ecoreClass="MgM.ecore#//ProcessModel">
+      <genFeatures notify="false" createChild="false" propertySortChoices="true" ecoreFeature="ecore:EReference MgM.ecore#//ProcessModel/weave"/>
+    </genClasses>
+    <genClasses ecoreClass="MgM.ecore#//WeavingModel"/>
+    <genClasses ecoreClass="MgM.ecore#//TransformationInOut">
+      <genFeatures createChild="false" ecoreFeature="ecore:EAttribute MgM.ecore#//TransformationInOut/reference"/>
+      <genFeatures createChild="false" ecoreFeature="ecore:EAttribute MgM.ecore#//TransformationInOut/metamodelReference"/>
+      <genFeatures createChild="false" ecoreFeature="ecore:EAttribute MgM.ecore#//TransformationInOut/direction"/>
+      <genFeatures notify="false" createChild="false" propertySortChoices="true" ecoreFeature="ecore:EReference MgM.ecore#//TransformationInOut/metamodel"/>
+      <genFeatures notify="false" createChild="false" propertySortChoices="true" ecoreFeature="ecore:EReference MgM.ecore#//TransformationInOut/profiles"/>
+      <genFeatures property="None" notify="false" createChild="false" ecoreFeature="ecore:EReference MgM.ecore#//TransformationInOut/transformation"/>
+    </genClasses>
+    <genClasses ecoreClass="MgM.ecore#//TransformationConfiguration">
+      <genFeatures notify="false" createChild="false" propertySortChoices="true" ecoreFeature="ecore:EReference MgM.ecore#//TransformationConfiguration/inout"/>
+      <genFeatures notify="false" createChild="false" propertySortChoices="true" ecoreFeature="ecore:EReference MgM.ecore#//TransformationConfiguration/model"/>
+    </genClasses>
+    <genClasses ecoreClass="MgM.ecore#//TransformationExecution">
+      <genFeatures property="None" children="true" createChild="true" ecoreFeature="ecore:EReference MgM.ecore#//TransformationExecution/configurations"/>
+      <genFeatures createChild="false" ecoreFeature="ecore:EAttribute MgM.ecore#//TransformationExecution/time"/>
+      <genFeatures createChild="false" ecoreFeature="ecore:EAttribute MgM.ecore#//TransformationExecution/ID"/>
+    </genClasses>
+    <genClasses ecoreClass="MgM.ecore#//LTrace">
+      <genFeatures notify="false" createChild="false" propertySortChoices="true" ecoreFeature="ecore:EReference MgM.ecore#//LTrace/transformation"/>
+    </genClasses>
+  </genPackages>
+</genmodel:GenModel>

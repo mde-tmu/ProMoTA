@@ -1,0 +1,15 @@
+Manifest-Version: 1.0
+Bundle-ManifestVersion: 2
+Bundle-Name: Loader
+Bundle-SymbolicName: ca.magic.processenactment.traceabilitySupport.loader;singleton:=true
+Bundle-Version: 1.0.0.qualifier
+Bundle-RequiredExecutionEnvironment: JavaSE-1.8
+Require-Bundle: ca.magic.processenactment.loaders;bundle-version="1.0.0",
+ ca.magic.processenactment.megamodel;bundle-version="1.0.0",
+ ca.magic.processenactment.loaders.ecore;bundle-version="1.0.0",
+ ca.magic.processenactment.traceabilitySupport;bundle-version="1.0.0",
+ org.eclipse.uml2.uml;bundle-version="5.2.3"
+Export-Package: ca.magic.processenactment.traceabilitySupport.loader
+Import-Package: org.eclipse.core.runtime,
+ org.eclipse.emf.ecore,
+ org.eclipse.emf.ecore.xmi.impl

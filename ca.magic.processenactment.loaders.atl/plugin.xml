@@ -1,0 +1,15 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<?eclipse version="3.4"?>
+<plugin>
+   <extension
+         point="ca.magic.processenactment.extensions.modelloader">
+      <modelloader
+            class="ca.magic.processenactment.loaders.atl.ATLTransformationLoader"
+            name="ca.magic.process.enactment.loaders.atl.ATLLoader">
+         <requires
+               name="ca.magic.processenactment.loaders.uml.UMLLoader">
+         </requires>
+      </modelloader>
+   </extension>
+
+</plugin>

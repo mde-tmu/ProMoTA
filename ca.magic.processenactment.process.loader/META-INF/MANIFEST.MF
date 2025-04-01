@@ -1,0 +1,16 @@
+Manifest-Version: 1.0
+Bundle-ManifestVersion: 2
+Bundle-Name: Loader
+Bundle-SymbolicName: ca.magic.processenactment.process.loader;singleton:=true
+Bundle-Version: 1.0.0.qualifier
+Require-Bundle: ca.magic.processenactment.loaders,
+ org.eclipse.emf.ecore,
+ ca.magic.processenactment.megamodel,
+ ca.magic.processenactment.process,
+ ca.magic.processenactment.loaders.ecore,
+ org.eclipse.emf.ecore.xmi,
+ org.eclipse.core.resources,
+ org.eclipse.equinox.registry,
+ ca.magic.processenactment.loaders.uml;bundle-version="1.0.0"
+Bundle-RequiredExecutionEnvironment: JavaSE-1.8
+Export-Package: ca.magic.processenactment.process.loader

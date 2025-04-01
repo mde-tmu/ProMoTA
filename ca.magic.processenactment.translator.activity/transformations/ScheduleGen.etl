@@ -1,0 +1,333 @@
+/*******************************************************************************
+ * Part of the megamodel-driven process enactment project.
+ * A <a href="http://users.encs.concordia.ca/~magic/">MAGIC</a> project.
+ * 
+ * @author Guillaume Dupont
+ ******************************************************************************/
+
+// Expected parameters:
+// handlerFactory (ProcessHandlerFactory)
+
+pre {
+	// Initialize the EmfTool package containing the EcoreUtil tool class
+	var EmfTool = new Native("org.eclipse.epsilon.emc.emf.tools.EmfTool");
+	var EcoreUtil = EmfTool.ecoreUtil;
+	
+	// The output schedule
+	var schedule : new schedule!Schedule;
+	
+	// The input weave
+	var weave : Weave!MgMMapping = Weave!MgMMapping.all->first();
+}
+
+post {
+	/*
+	After everything is transformed, if the process model has some nested behaviors,
+	it will result in unconnected pieces of schedule, like so:
+
+     OpaqueAction1                          Action1
+           |      OpaqueAction21                        Action21
+           v   /        |                   Action3        |
+        Nested          v         =====>                   v
+           |   \  OpaqueAction22                        Action22
+           v
+     OpaqueAction3
+
+	What we need to do then is to flatten things out so that the schedules coming from nested
+    behaviors are simply plugged to the other actions (depending on the original control flow)
+	In our example above, it will yields that kind of final schedule:
+
+     Action1
+        |
+        v
+     Action21
+        |
+        v
+     Action22
+        |
+        v
+     Action3
+
+
+for (cba : UML!CallBehaviorAction in UML!CallBehaviorAction.all()) {
+		// We examine every CallBehaviorAction of the original activity diagram (which are the type
+		// of nodes that can hold behavior, which can be activities)
+		var activity = cba.behavior;
+		
+		if (not activity.isKindOf(UML!Activity)) { // We can only deal with activities
+			continue;
+		}
+		
+		// Determine the first node(s) of the nested activity equivalent
+		var firstNode;
+		var initialNodes = activity.node->select(n | n.isTypeOf(UML!InitialNode));
+		if (initialNodes->size() = 0){
+			continue;
+		} else if (initialNodes->size() = 1) {
+			firstNode = initialNodes.nexts()->first().equivalent();
+		} else {
+			var fork : new schedule!Fork;
+			fork.next.addAll(initialNodes->collect(i | i.nexts())->flatten()->equivalent());
+			firstNode = fork;
+		}
+		
+		// Determine the last node(s) of the nested activity equivalent
+		var lastNode;
+		var finalNodes = activity.node->select(n | n.isKindOf(UML!FinalNode));
+		if (finalNodes->size() = 0){
+			continue;
+		} else if (finalNodes->size() = 1) {
+			lastNode = finalNodes.previous()->first().equivalent();
+		} else {
+			var join : new schedule!Join;
+			join.previous.addAll(finalNodes->collect(i | i.previous())->flatten()->equivalent());
+			lastNode = join;
+		}
+		
+		// Make the link
+		cba.previous()->first().next.add(firstNode);
+		cba.nexts()->first().previous.add(lastNode);
+	}
+
+
+
+
+	
+
+
+	*/
+	for (cba : UML!CallBehaviorAction in UML!CallBehaviorAction.all()->asSet()->invert()) {
+		// We examine every CallBehaviorAction of the original activity diagram (which are the type
+		// of nodes that can hold behavior, which can be activities)
+		var activity = cba.behavior;
+		
+		if (not activity.isKindOf(UML!Activity)) { // We can only deal with activities
+			continue;
+		}
+		
+		// Determine the first node(s) of the nested activity equivalent
+		var firstNode;
+		var initialNodes = activity.node->select(n | n.isTypeOf(UML!InitialNode));
+		if (initialNodes->size() = 0){
+			continue;
+		} else if (initialNodes->size() = 1) {
+			firstNode = initialNodes->first().nexts()->first().equivalent(); // new modifications : OMAR	
+		} else {
+			var fork : new schedule!Fork;
+			fork.next.addAll(initialNodes->collect(i | i.nexts())->flatten()->equivalent());
+			firstNode = fork;
+		}
+		
+		// Determine the last node(s) of the nested activity equivalent
+		var lastNode;
+		var finalNodes = activity.node->select(n | n.isKindOf(UML!FinalNode));
+		if (finalNodes->size() = 0){
+			lastNode = activity.node->first().equivalent();
+		} else if (finalNodes->size() = 1) {
+			lastNode = finalNodes->first().previous()->first().equivalent(); // new modifications : OMAR	
+		} else {
+			var join : new schedule!Join;
+			join.previous.addAll(finalNodes->collect(i | i.previous())->flatten()->equivalent());
+			lastNode = join;
+		}
+		
+		// Make the link
+		if(cba.nexts()->size()>0){
+		if (cba.nexts()->first().isTypeOf(UML!CallBehaviorAction)){
+		    if(cba.nexts()->first().getInit().isDefined()){
+		    System.out.println("TEST 1.1");
+		      //cba.previous()->first().getInit().next.add(firstNode);
+		      lastNode.next.add(cba.nexts()->first().getInit());
+		      
+		      }
+		      	      
+		  System.out.printlN("TEST1") ;
+		
+	}else{
+	if(cba.previous()->first().equivalent().isDefined()){
+		cba.previous()->first().equivalent().next.add(firstNode);}else{continue;}  // new modifications : OMAR	
+		}}
+		
+		
+		
+/*		if(cba.nexts()->size()>0){
+		if (cba.nexts()->first().isTypeOf(UML!CallBehaviorAction)){
+		    
+		      cba.behavior.node->select(n | n.isTypeOf(UML!InitialNode))->collect(i | i.nexts())->first().equivalent().previous.add(lastNode);
+		      	      
+		  System.out.printlN("TEST2") ;
+		
+	}else{
+		cba.nexts()->first().equivalent().previous.add(lastNode);  // new modifications : OMAR	
+		}
+		
+		
+	}*/
+		
+		//cba.previous()->first().outgoing.add(firstNode);
+		//cba.nexts()->first().i.add(lastNode);
+	}
+}
+
+/**
+ * Transform an object node mapping (mapping between a set of linked object nodes with
+ * a model, a metamodel and profiles) with a model which has an empty URI with a
+ * (global) schedule parameter.
+ */
+rule ONMWithEmptyModel2Parameter
+	transform onm : Weave!ObjectNodeMapping to parameter : schedule!Parameter {
+	guard: onm.`model`.uri.isUndefined() or onm.`model`.uri.isEmpty()
+	
+	parameter.key = onm.`model`.name;
+	parameter.value = null;
+	schedule.parameters.add(parameter);
+}
+
+/**
+ * Transform an input-output mapping (mapping between a transformation in/out and an object node
+ * mapping) to a parameter.
+ */
+rule InOutMapping2Parameter
+	transform inOut : Weave!InOutMapping to parameter : schedule!Parameter {
+	
+	parameter.key = inOut.inout.reference;
+	var onm = inOut.mapping;
+
+	
+	if (onm.`model`.uri.isUndefined() or onm.`model`.uri.isEmpty()) { // The in-out makes reference to a global schedule parameter
+		var value : new schedule!ReferenceParameterValue;
+		value.reference = onm.equivalent();
+		parameter.value = value;
+	} else { // Model has been defined
+		var value : new schedule!URIParameterValue;
+		value.value = onm.`model`.uri;
+		parameter.value = value;
+	}
+}
+
+/**
+ * Transform an activity node to a schedule node.
+ */
+@abstract
+rule ActivityNode2Node
+	transform actnode : UML!ActivityNode to node : schedule!Node {
+	// Simply mke sure of the control flow continuity
+	node.next.addAll(actnode.nexts().equivalent());
+}
+
+/**
+ * Specification of ActivityNode2Node for transforming an OpaqueAction to
+ * a schedule action.
+ */
+rule OpaqueAction2Action
+	transform opaqueaction : UML!OpaqueAction to action : schedule!Action 
+	extends ActivityNode2Node {
+	
+	// Retrieve data from the weave
+	var mapping : Weave!ActionMapping = weave.getMapping(opaqueaction);
+	System.out.println("mapping :" +mapping) ;
+	var transformation : MgM!Transformation = mapping.transformation;
+	
+	   System.out.println("TR :" +transformation) ;
+	
+	// Find out applicable handler
+	var applicableHandler = handlerFactory.firstApplicableHandler(transformation);
+	System.out.println(" Handler -----" +handlerFactory);
+	System.out.println("APPP Handler -----" +applicableHandler);
+	if (applicableHandler.isUndefined()) {
+		throw "No suitable handler for transformation " + transformation.name + " (conforming to " + transformation.conformsTo.name + ")";
+	}
+	
+	// Configure the action
+	action.schedule = schedule;
+	action.handlerClass = applicableHandler;
+	action.processing = false;
+	
+	// Configure the "resource" parameter
+	var resourceValue : new schedule!URIParameterValue;
+	resourceValue.value = transformation.uri;
+	var resource : new schedule!Parameter;
+	resource.key = "resource";
+	resource.value = resourceValue;
+	action.parameters.add(resource);
+	
+	// Append parameters
+	for (conf : Weave!InOutMapping in mapping.inouts) {
+		action.parameters.add(conf.equivalent());
+	}
+}
+
+/**
+ * Specification of ActivityNode2Node for translating forks.
+ */
+rule Fork2Fork
+	transform adfork : UML!ForkNode to schfork : schedule!Fork
+	extends ActivityNode2Node {
+	schfork.schedule = schedule;
+}
+
+/**
+ * Specification of ActivityNode2Node for translating joins.
+ */
+rule Join2Join
+	transform adjoin : UML!JoinNode to schjoin : schedule!Join
+	extends ActivityNode2Node {
+	schjoin.schedule = schedule;
+}
+
+/**
+ * Helper function for retrieving the mapping corresponding to the given OpaqueAction.
+ */
+operation Weave!MgMMapping getMapping(act : UML!OpaqueAction) : Weave!ActionMapping {
+	var am : Weave!ActionMapping = self.mappings
+		->selectOne(e : Weave!ElementMapping | e.isTypeOf(Weave!ActionMapping) and EcoreUtil.equals(act, e.action));
+	return am;
+}
+
+/**
+ * Helper function for retrieving the nodes that are directly after the selected node
+ * (via ControlFlow link).
+ */
+operation UML!ActivityNode nexts() : Collection(UML!ActivityNode) {
+	return self.outgoing
+		->select(e : UML!ActivityEdge | e.isKindOf(UML!ControlFlow))
+		->collect(e | e.target)->select(a|(not a.isTypeOf(UML!InitialNode)) and (not a.isTypeOf(UML!FinalNode)))
+	;
+}
+
+/**
+ * Helper function for retrieving the nodes that are directly before the selected node
+ * (via ControlFlow link).
+ */
+operation UML!ActivityNode previous() : Collection(UML!ActivityNode) {
+	return self.incoming
+		->select(e : UML!ActivityEdge | e.isKindOf(UML!ControlFlow))
+		->collect(e | e.source)->select(a|(not a.isTypeOf(UML!InitialNode)) and (not a.isTypeOf(UML!FinalNode)))
+	;
+}
+operation UML!CallBehaviorAction getInit(): schedule!Node {
+		var activity = self.behavior;
+		
+		/*if (not activity.isKindOf(UML!Activity)) { // We can only deal with activities
+			return ;
+		}*/
+		
+		// Determine the first node(s) of the nested activity equivalent
+		var firstNode;
+		var initialNodes = activity.node->select(n | n.isTypeOf(UML!InitialNode));
+		if (initialNodes->size() = 0){
+			return activity.node->first().equivalent();
+		} else if (initialNodes->size() = 1) {
+			firstNode = initialNodes->first().nexts()->first().equivalent();
+			return firstNode;
+		} else {
+			//var fork : new schedule!Fork;
+			//fork.next.addAll(initialNodes->collect(i | i.nexts())->flatten()->equivalent());
+			firstNode = initialNodes->first().nexts()->first().equivalent().previous->first();
+			return firstNode;
+		}	
+}
+operation UML!CallBehaviorAction getLast(): schedule!Node {
+
+}
+

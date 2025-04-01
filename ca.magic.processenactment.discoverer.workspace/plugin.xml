@@ -1,0 +1,14 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<?eclipse version="3.4"?>
+<plugin>
+   <extension
+         point="ca.magic.processenactment.discoverer">
+      <discoverer
+            class="ca.magic.processenactment.discoverer.workspace.WorkspaceDiscoverer"
+            id="ca.magic.processenactment.discoverer.workspace.discoverer"
+            label="Workspace Discoverer"
+            matcher="ca.magic.processenactment.discoverer.workspace.WorkspaceMatcher">
+      </discoverer>
+   </extension>
+
+</plugin>

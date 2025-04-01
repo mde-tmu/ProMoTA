@@ -1,0 +1,116 @@
+-- @atlcompiler atl2004
+module TracerAdder;
+create OUT : ATL refining IN : ATL;
+
+helper context String def: getSubstringIntent() : String =
+ self.substring(12,self.size());
+
+helper context String def: getSubIntentstringIntent() : String =
+ self.substring(16,self.size());
+
+
+rule Module {
+	from
+		s : ATL!Module
+	to
+		t : ATL!Module (
+			name <- s.name,
+			libraries <- s.libraries,
+			isRefining <- s.isRefining,
+			inModels <- s.inModels,
+			outModels <- s.outModels->including(traceModel),
+			elements <- s.elements,
+
+			location <- s.location,
+			commentsBefore <- s.commentsBefore,
+			commentsAfter <- s.commentsAfter
+		),
+		traceModel : ATL!OclModel (
+			name <- 'trace',
+			metamodel <- traceMetamodel
+		),
+		traceMetamodel : ATL!OclModel (
+			name <- 'Trace'
+		)
+}
+
+rule OutPattern {
+	from
+		s : ATL!OutPattern
+	to
+		t : ATL!OutPattern (
+			elements <- s.elements->including(traceLink)
+		),
+
+		-- We add a target pattern element creating a trace link to the rule.
+		traceLink : ATL!SimpleOutPatternElement (
+			varName <- 'traceLink',
+			type <- traceType,
+			bindings <- Sequence {ruleName, targetElements, ruleIntent, ruleSubIntent}
+		),
+		traceType : ATL!OclModelElement (
+			name <- 'TraceLink',
+			model <- thisModule.resolveTemp(s."rule"."module", 'traceMetamodel')
+		),
+
+		-- The rule name is set using a binding.
+		ruleName : ATL!Binding (
+			propertyName <- 'ruleName',
+			value <- nameString
+		),
+		nameString : ATL!StringExp (
+			stringSymbol <- s."rule".name
+		),
+		ruleIntent : ATL!Binding (
+			propertyName <- 'Intent',
+			value <- intentLabel
+		),
+		intentLabel : ATL!StringExp (
+			stringSymbol <- s."rule".commentsBefore  -> select(c | c->contains('#intent')).debug().first().getSubstringIntent().debug()
+		),
+		ruleSubIntent : ATL!Binding (
+			propertyName <- 'subIntent',
+			value <- subIntentLabel
+		),
+		subIntentLabel : ATL!StringExp (
+			stringSymbol <- s."rule".commentsBefore  -> select(c | c->contains('#sub-intent')).debug().first().getSubIntentstringIntent().debug()
+		),
+
+		
+		sourceSeq : ATL!SequenceExp (
+			elements <- sourceVars
+		),
+		sourceVars : distinct ATL!VariableExp foreach(e in s."rule".inPattern.elements) (
+			referredVariable <- e
+		),
+		actionBlock : ATL!ActionBlock (	
+			"rule" <- s."rule",
+			statements <- Sequence {stat}
+		),
+		stat : ATL!ExpressionStat (
+			expression <- refSetValue
+		),
+		refSetValue : ATL!OperationCallExp (
+			operationName <- 'refSetValue',
+			source <- traceLinkVar,
+			arguments <- Sequence {seString, sourceSeq}
+		),
+		traceLinkVar : ATL!VariableExp (
+			referredVariable <- traceLink
+		),
+		seString : ATL!StringExp (
+			stringSymbol <- 'sourceElements'
+		),
+
+		-- Target elements are initialized using a binding
+		targetElements : ATL!Binding (
+			propertyName <- 'targetElements',
+			value <- targetSeq
+		),
+		targetSeq : ATL!SequenceExp (
+			elements <- targetVars
+		),
+		targetVars : distinct ATL!VariableExp foreach(e in s.elements) (
+			referredVariable <- e
+		)
+}
