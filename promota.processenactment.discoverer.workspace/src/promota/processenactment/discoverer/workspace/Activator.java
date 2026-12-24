@@ -4,7 +4,7 @@
  * 
  * @author Guillaume Dupont
  ******************************************************************************/
-package ca.magic.processenactment.discoverer.workspace;
+package promota.processenactment.discoverer.workspace;
 
 import org.eclipse.core.runtime.Plugin;
 import org.osgi.framework.BundleContext;
@@ -15,7 +15,7 @@ import org.osgi.framework.BundleContext;
 public class Activator extends Plugin {
 
 	// The plug-in ID
-	public static final String PLUGIN_ID = "ca.magic.processenactment.discoverer.workspace"; //$NON-NLS-1$
+	public static final String PLUGIN_ID = "promota.processenactment.discoverer.workspace"; //$NON-NLS-1$
 
 	// The shared instance
 	private static Activator plugin;

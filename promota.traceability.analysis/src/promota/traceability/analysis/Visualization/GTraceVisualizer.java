@@ -1,4 +1,4 @@
-package ca.magic.traceability.analysis.Visualization;
+package promota.traceability.analysis.Visualization;
 
 import java.io.IOException;
 import java.nio.charset.Charset;

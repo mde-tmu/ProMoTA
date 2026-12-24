@@ -7,13 +7,13 @@
 /**
  * @author Guillaume Dupont
  */
-package ca.magic.processenactment.discoverer;
+package promota.processenactment.discoverer;
 
 import org.eclipse.core.commands.ExecutionEvent;
 import org.eclipse.core.runtime.IProgressMonitor;
 
-import ca.magic.processenactment.MgM.MgMManager;
-import ca.magic.processenactment.discoverer.error.DiscoveryException;
+import promota.processenactment.MgM.MgMManager;
+import promota.processenactment.discoverer.error.DiscoveryException;
 
 /**
  * Specify the general interface for a discoverer.
@@ -21,11 +21,11 @@ import ca.magic.processenactment.discoverer.error.DiscoveryException;
  * Discoverers should not be handled by the user. Instead, a DiscovererFactory must be used, that manages
  * discoverers (instantiation, execution, etc.).
  * 
- * A new type of discoverer can be defined through the <i>ca.magic.processenactment.discoverer</i> extension
+ * A new type of discoverer can be defined through the <i>promota.processenactment.discoverer</i> extension
  * point, and must implement this interface. However for convenience, abstract subclasses are provided, easier
  * to extend.
  * 
- * @see ca.magic.processenactment.discoverer.DiscovererFactory
+ * @see promota.processenactment.discoverer.DiscovererFactory
  *
  */
 public interface IDiscoverer {

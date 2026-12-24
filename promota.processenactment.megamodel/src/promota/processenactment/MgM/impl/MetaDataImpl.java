@@ -6,13 +6,13 @@
  ******************************************************************************/
 /**
  */
-package ca.magic.processenactment.MgM.impl;
+package promota.processenactment.MgM.impl;
 
-import ca.magic.processenactment.MgM.MetaData;
-import ca.magic.processenactment.MgM.MgMPackage;
+import promota.processenactment.MgM.MetaData;
+import promota.processenactment.MgM.MgMPackage;
 
-import ca.magic.processenactment.MgM.Resource;
-import ca.magic.processenactment.MgM.Timestamp;
+import promota.processenactment.MgM.Resource;
+import promota.processenactment.MgM.Timestamp;
 import org.eclipse.emf.common.notify.Notification;
 
 import org.eclipse.emf.common.notify.NotificationChain;
@@ -31,9 +31,9 @@ import org.eclipse.emf.ecore.util.EcoreUtil;
  * The following features are implemented:
  * </p>
  * <ul>
- *   <li>{@link ca.magic.processenactment.MgM.impl.MetaDataImpl#getVersion <em>Version</em>}</li>
- *   <li>{@link ca.magic.processenactment.MgM.impl.MetaDataImpl#getTimestamp <em>Timestamp</em>}</li>
- *   <li>{@link ca.magic.processenactment.MgM.impl.MetaDataImpl#getResource <em>Resource</em>}</li>
+ *   <li>{@link promota.processenactment.MgM.impl.MetaDataImpl#getVersion <em>Version</em>}</li>
+ *   <li>{@link promota.processenactment.MgM.impl.MetaDataImpl#getTimestamp <em>Timestamp</em>}</li>
+ *   <li>{@link promota.processenactment.MgM.impl.MetaDataImpl#getResource <em>Resource</em>}</li>
  * </ul>
  *
  * @generated

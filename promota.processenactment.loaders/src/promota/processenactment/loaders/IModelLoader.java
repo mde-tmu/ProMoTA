@@ -4,7 +4,7 @@
  * 
  * @author Guillaume Dupont
  ******************************************************************************/
-package ca.magic.processenactment.loaders;
+package promota.processenactment.loaders;
 
 import java.net.MalformedURLException;
 import java.net.URL;
@@ -18,10 +18,10 @@ import org.eclipse.jface.dialogs.MessageDialog;
 import org.eclipse.ui.PlatformUI;
 import org.eclipse.emf.ecore.resource.Resource;
 
-import ca.magic.processenactment.MgM.MetaData;
-import ca.magic.processenactment.MgM.MetaModel;
-import ca.magic.processenactment.MgM.MgMManager;
-import ca.magic.processenactment.MgM.Timestamp;
+import promota.processenactment.MgM.MetaData;
+import promota.processenactment.MgM.MetaModel;
+import promota.processenactment.MgM.MgMManager;
+import promota.processenactment.MgM.Timestamp;
 
 /**
  * Interface for defining a model loader, ie: an object that can read and manipulate a specific type of file.
@@ -88,7 +88,7 @@ public interface IModelLoader {
 	 * @return the megamodel resource created by registering
 	 * @throws ModelLoaderException
 	 */
-	ca.magic.processenactment.MgM.Resource doRegister(MgMManager manager, URI uri) throws ModelLoaderException;
+	promota.processenactment.MgM.Resource doRegister(MgMManager manager, URI uri) throws ModelLoaderException;
 	
 	/**
 	 * Helper function for registering a meta-model inside a megamodel.
@@ -168,7 +168,7 @@ public interface IModelLoader {
 	 * @throws ModelLoaderException
 	 */
 	public static void checkExistence(MgMManager manager, String name, URI uri) throws ModelLoaderException {
-		ca.magic.processenactment.MgM.Resource r = manager.get(name);
+		promota.processenactment.MgM.Resource r = manager.get(name);
 		
 		if (r != null && !r.getUri().equals(uri)) {
 			boolean result = MessageDialog.openQuestion(

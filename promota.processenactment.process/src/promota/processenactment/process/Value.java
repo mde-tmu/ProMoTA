@@ -1,6 +1,6 @@
 /**
  */
-package ca.magic.processenactment.process;
+package promota.processenactment.process;
 
 import org.eclipse.emf.ecore.EObject;
 
@@ -10,7 +10,7 @@ import org.eclipse.emf.ecore.EObject;
  * <!-- end-user-doc -->
  *
  *
- * @see ca.magic.processenactment.process.ProcessPackage#getValue()
+ * @see promota.processenactment.process.ProcessPackage#getValue()
  * @model abstract="true"
  * @generated
  */

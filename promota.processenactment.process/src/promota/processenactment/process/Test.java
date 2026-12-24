@@ -1,4 +1,4 @@
-package ca.magic.processenactment.process;
+package promota.processenactment.process;
 
 import java.util.Collection;
 

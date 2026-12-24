@@ -4,13 +4,13 @@
  * 
  * @author Guillaume Dupont
  ******************************************************************************/
-package ca.magic.processenactment.launcher.activator;
+package promota.processenactment.launcher.activator;
 
 import org.eclipse.core.runtime.Plugin;
 import org.osgi.framework.BundleContext;
 
-import ca.magic.processenactment.launcher.TranslaterFactory;
-import ca.magic.processenactment.logging.Logger;
+import promota.processenactment.launcher.TranslaterFactory;
+import promota.processenactment.logging.Logger;
 
 /**
  * Activator class for this plugin.
@@ -18,7 +18,7 @@ import ca.magic.processenactment.logging.Logger;
 public class Activator extends Plugin {
 
 	// The plug-in ID
-	public static final String PLUGIN_ID = "ca.magic.processenactment.launcher"; //$NON-NLS-1$
+	public static final String PLUGIN_ID = "promota.processenactment.launcher"; //$NON-NLS-1$
 
 	// The shared instance
 	private static Activator plugin;

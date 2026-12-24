@@ -6,27 +6,27 @@
  ******************************************************************************/
 /**
  */
-package ca.magic.processenactment.weave.activitydiagram.Weave.impl;
+package promota.processenactment.weave.activitydiagram.Weave.impl;
 
-import ca.magic.processenactment.MgM.MegaModel;
-import ca.magic.processenactment.MgM.MetaData;
-import ca.magic.processenactment.MgM.MetaModel;
-import ca.magic.processenactment.MgM.MgMFactory;
-import ca.magic.processenactment.MgM.MgMManager;
-import ca.magic.processenactment.MgM.Model;
-import ca.magic.processenactment.MgM.Profile;
-import ca.magic.processenactment.MgM.Timestamp;
-import ca.magic.processenactment.MgM.Transformation;
-import ca.magic.processenactment.MgM.TransformationInOut;
-import ca.magic.processenactment.MgM.WeavingModel;
-import ca.magic.processenactment.loaders.ecore.EcoreMetaModelLoader;
-import ca.magic.processenactment.weave.activitydiagram.Weave.ActionMapping;
-import ca.magic.processenactment.weave.activitydiagram.Weave.ElementMapping;
-import ca.magic.processenactment.weave.activitydiagram.Weave.InOutMapping;
-import ca.magic.processenactment.weave.activitydiagram.Weave.MgMMapping;
-import ca.magic.processenactment.weave.activitydiagram.Weave.ObjectNodeMapping;
-import ca.magic.processenactment.weave.activitydiagram.Weave.WeaveFactory;
-import ca.magic.processenactment.weave.activitydiagram.Weave.WeavePackage;
+import promota.processenactment.MgM.MegaModel;
+import promota.processenactment.MgM.MetaData;
+import promota.processenactment.MgM.MetaModel;
+import promota.processenactment.MgM.MgMFactory;
+import promota.processenactment.MgM.MgMManager;
+import promota.processenactment.MgM.Model;
+import promota.processenactment.MgM.Profile;
+import promota.processenactment.MgM.Timestamp;
+import promota.processenactment.MgM.Transformation;
+import promota.processenactment.MgM.TransformationInOut;
+import promota.processenactment.MgM.WeavingModel;
+import promota.processenactment.loaders.ecore.EcoreMetaModelLoader;
+import promota.processenactment.weave.activitydiagram.Weave.ActionMapping;
+import promota.processenactment.weave.activitydiagram.Weave.ElementMapping;
+import promota.processenactment.weave.activitydiagram.Weave.InOutMapping;
+import promota.processenactment.weave.activitydiagram.Weave.MgMMapping;
+import promota.processenactment.weave.activitydiagram.Weave.ObjectNodeMapping;
+import promota.processenactment.weave.activitydiagram.Weave.WeaveFactory;
+import promota.processenactment.weave.activitydiagram.Weave.WeavePackage;
 
 import java.io.File;
 import java.io.IOException;
@@ -67,9 +67,9 @@ import org.eclipse.uml2.uml.OpaqueAction;
  * The following features are implemented:
  * </p>
  * <ul>
- *   <li>{@link ca.magic.processenactment.weave.activitydiagram.Weave.impl.MgMMappingImpl#getMegamodel <em>Megamodel</em>}</li>
- *   <li>{@link ca.magic.processenactment.weave.activitydiagram.Weave.impl.MgMMappingImpl#getActivity <em>Activity</em>}</li>
- *   <li>{@link ca.magic.processenactment.weave.activitydiagram.Weave.impl.MgMMappingImpl#getMappings <em>Mappings</em>}</li>
+ *   <li>{@link promota.processenactment.weave.activitydiagram.Weave.impl.MgMMappingImpl#getMegamodel <em>Megamodel</em>}</li>
+ *   <li>{@link promota.processenactment.weave.activitydiagram.Weave.impl.MgMMappingImpl#getActivity <em>Activity</em>}</li>
+ *   <li>{@link promota.processenactment.weave.activitydiagram.Weave.impl.MgMMappingImpl#getMappings <em>Mappings</em>}</li>
  * </ul>
  *
  * @generated

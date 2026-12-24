@@ -2,12 +2,12 @@
 <?eclipse version="3.4"?>
 <plugin>
    <extension
-         point="ca.magic.processenactment.extensions.modelloader">
+         point="promota.processenactment.extensions.modelloader">
       <modelloader
-            class="ca.magic.processenactment.loaders.java.JavaLoader"
-            name="ca.magic.processenactment.loaders.java.modelloader2">
+            class="promota.processenactment.loaders.java.JavaLoader"
+            name="promota.processenactment.loaders.java.modelloader2">
          <requires
-               name="ca.magic.processenactment.loaders.uml.UMLLoader">
+               name="promota.processenactment.loaders.uml.UMLLoader">
          </requires>
       </modelloader>
    </extension>

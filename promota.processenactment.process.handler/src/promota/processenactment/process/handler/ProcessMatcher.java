@@ -1,9 +1,9 @@
-package ca.magic.processenactment.process.handler;
+package promota.processenactment.process.handler;
 
-import ca.magic.processenactment.MgM.Model;
-import ca.magic.processenactment.MgM.Resource;
-import ca.magic.processenactment.enacter.processmodel.handlers.IResourceMatcher;
-import ca.magic.processenactment.process.loader.ProcessLoader;
+import promota.processenactment.MgM.Model;
+import promota.processenactment.MgM.Resource;
+import promota.processenactment.enacter.processmodel.handlers.IResourceMatcher;
+import promota.processenactment.process.loader.ProcessLoader;
 
 public class ProcessMatcher implements IResourceMatcher {
 

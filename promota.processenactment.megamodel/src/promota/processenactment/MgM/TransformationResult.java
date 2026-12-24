@@ -6,7 +6,7 @@
  ******************************************************************************/
 /**
  */
-package ca.magic.processenactment.MgM;
+package promota.processenactment.MgM;
 
 
 /**
@@ -18,12 +18,12 @@ package ca.magic.processenactment.MgM;
  * The following features are supported:
  * </p>
  * <ul>
- *   <li>{@link ca.magic.processenactment.MgM.TransformationResult#getTransformation <em>Transformation</em>}</li>
- *   <li>{@link ca.magic.processenactment.MgM.TransformationResult#getConfiguration <em>Configuration</em>}</li>
- *   <li>{@link ca.magic.processenactment.MgM.TransformationResult#getExecution <em>Execution</em>}</li>
+ *   <li>{@link promota.processenactment.MgM.TransformationResult#getTransformation <em>Transformation</em>}</li>
+ *   <li>{@link promota.processenactment.MgM.TransformationResult#getConfiguration <em>Configuration</em>}</li>
+ *   <li>{@link promota.processenactment.MgM.TransformationResult#getExecution <em>Execution</em>}</li>
  * </ul>
  *
- * @see ca.magic.processenactment.MgM.MgMPackage#getTransformationResult()
+ * @see promota.processenactment.MgM.MgMPackage#getTransformationResult()
  * @model annotation="http://www.eclipse.org/emf/2002/Ecore constraints='CoherentTransformation CoherentExecution ConfigurationIsInExecution ExecutionIsInTransformationTrace IsAnOutput'"
  *        annotation="http://www.eclipse.org/emf/2002/Ecore/OCL/Pivot CoherentTransformation='\n\t\t\tself.transformation = self.configuration.inout.transformation\n\t\t' CoherentExecution='\n\t\t\tself.execution.configurations->collect(inout.transformation)\n\t\t\t\t->forAll(t | t = self.transformation)\n\t\t' ConfigurationIsInExecution='\n\t\t\tself.execution.configurations->includes(self.configuration)\n\t\t' ExecutionIsInTransformationTrace='\n\t\t\tself.transformation.trace->includes(self.execution)\n\t\t' IsAnOutput='\n\t\t\tself.configuration.inout.direction = Direction::OUT\n\t\t'"
  * @generated
@@ -39,14 +39,14 @@ public interface TransformationResult extends Derived {
 	 * <!-- end-user-doc -->
 	 * @return the value of the '<em>Transformation</em>' reference.
 	 * @see #setTransformation(Transformation)
-	 * @see ca.magic.processenactment.MgM.MgMPackage#getTransformationResult_Transformation()
+	 * @see promota.processenactment.MgM.MgMPackage#getTransformationResult_Transformation()
 	 * @model
 	 * @generated
 	 */
 	Transformation getTransformation();
 
 	/**
-	 * Sets the value of the '{@link ca.magic.processenactment.MgM.TransformationResult#getTransformation <em>Transformation</em>}' reference.
+	 * Sets the value of the '{@link promota.processenactment.MgM.TransformationResult#getTransformation <em>Transformation</em>}' reference.
 	 * <!-- begin-user-doc -->
 	 * <!-- end-user-doc -->
 	 * @param value the new value of the '<em>Transformation</em>' reference.
@@ -65,14 +65,14 @@ public interface TransformationResult extends Derived {
 	 * <!-- end-user-doc -->
 	 * @return the value of the '<em>Configuration</em>' reference.
 	 * @see #setConfiguration(TransformationConfiguration)
-	 * @see ca.magic.processenactment.MgM.MgMPackage#getTransformationResult_Configuration()
+	 * @see promota.processenactment.MgM.MgMPackage#getTransformationResult_Configuration()
 	 * @model
 	 * @generated
 	 */
 	TransformationConfiguration getConfiguration();
 
 	/**
-	 * Sets the value of the '{@link ca.magic.processenactment.MgM.TransformationResult#getConfiguration <em>Configuration</em>}' reference.
+	 * Sets the value of the '{@link promota.processenactment.MgM.TransformationResult#getConfiguration <em>Configuration</em>}' reference.
 	 * <!-- begin-user-doc -->
 	 * <!-- end-user-doc -->
 	 * @param value the new value of the '<em>Configuration</em>' reference.
@@ -91,14 +91,14 @@ public interface TransformationResult extends Derived {
 	 * <!-- end-user-doc -->
 	 * @return the value of the '<em>Execution</em>' reference.
 	 * @see #setExecution(TransformationExecution)
-	 * @see ca.magic.processenactment.MgM.MgMPackage#getTransformationResult_Execution()
+	 * @see promota.processenactment.MgM.MgMPackage#getTransformationResult_Execution()
 	 * @model
 	 * @generated
 	 */
 	TransformationExecution getExecution();
 
 	/**
-	 * Sets the value of the '{@link ca.magic.processenactment.MgM.TransformationResult#getExecution <em>Execution</em>}' reference.
+	 * Sets the value of the '{@link promota.processenactment.MgM.TransformationResult#getExecution <em>Execution</em>}' reference.
 	 * <!-- begin-user-doc -->
 	 * <!-- end-user-doc -->
 	 * @param value the new value of the '<em>Execution</em>' reference.

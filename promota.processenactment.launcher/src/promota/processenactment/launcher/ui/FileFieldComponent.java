@@ -4,7 +4,7 @@
  * 
  * @author Guillaume Dupont
  ******************************************************************************/
-package ca.magic.processenactment.launcher.ui;
+package promota.processenactment.launcher.ui;
 
 import org.eclipse.core.resources.IFile;
 import org.eclipse.core.resources.ResourcesPlugin;
@@ -24,8 +24,8 @@ import org.eclipse.ui.dialogs.ISelectionStatusValidator;
 import org.eclipse.ui.model.BaseWorkbenchContentProvider;
 import org.eclipse.ui.model.WorkbenchLabelProvider;
 
-import ca.magic.processenactment.launcher.activator.Activator;
-import ca.magic.processenactment.schedule.Parameter;
+import promota.processenactment.launcher.activator.Activator;
+import promota.processenactment.schedule.Parameter;
 
 /**
  * Group of components of the form [label][Text field][browse button] used in the

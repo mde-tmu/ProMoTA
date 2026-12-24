@@ -1,6 +1,6 @@
 /**
  */
-package ca.magic.processenactment.process;
+package promota.processenactment.process;
 
 
 /**
@@ -12,11 +12,11 @@ package ca.magic.processenactment.process;
  * The following features are supported:
  * </p>
  * <ul>
- *   <li>{@link ca.magic.processenactment.process.KeyedParameter#getKey <em>Key</em>}</li>
- *   <li>{@link ca.magic.processenactment.process.KeyedParameter#getSeparator <em>Separator</em>}</li>
+ *   <li>{@link promota.processenactment.process.KeyedParameter#getKey <em>Key</em>}</li>
+ *   <li>{@link promota.processenactment.process.KeyedParameter#getSeparator <em>Separator</em>}</li>
  * </ul>
  *
- * @see ca.magic.processenactment.process.ProcessPackage#getKeyedParameter()
+ * @see promota.processenactment.process.ProcessPackage#getKeyedParameter()
  * @model
  * @generated
  */
@@ -31,14 +31,14 @@ public interface KeyedParameter extends Parameter {
 	 * <!-- end-user-doc -->
 	 * @return the value of the '<em>Key</em>' attribute.
 	 * @see #setKey(String)
-	 * @see ca.magic.processenactment.process.ProcessPackage#getKeyedParameter_Key()
+	 * @see promota.processenactment.process.ProcessPackage#getKeyedParameter_Key()
 	 * @model
 	 * @generated
 	 */
 	String getKey();
 
 	/**
-	 * Sets the value of the '{@link ca.magic.processenactment.process.KeyedParameter#getKey <em>Key</em>}' attribute.
+	 * Sets the value of the '{@link promota.processenactment.process.KeyedParameter#getKey <em>Key</em>}' attribute.
 	 * <!-- begin-user-doc -->
 	 * <!-- end-user-doc -->
 	 * @param value the new value of the '<em>Key</em>' attribute.
@@ -58,14 +58,14 @@ public interface KeyedParameter extends Parameter {
 	 * <!-- end-user-doc -->
 	 * @return the value of the '<em>Separator</em>' attribute.
 	 * @see #setSeparator(String)
-	 * @see ca.magic.processenactment.process.ProcessPackage#getKeyedParameter_Separator()
+	 * @see promota.processenactment.process.ProcessPackage#getKeyedParameter_Separator()
 	 * @model default=""
 	 * @generated
 	 */
 	String getSeparator();
 
 	/**
-	 * Sets the value of the '{@link ca.magic.processenactment.process.KeyedParameter#getSeparator <em>Separator</em>}' attribute.
+	 * Sets the value of the '{@link promota.processenactment.process.KeyedParameter#getSeparator <em>Separator</em>}' attribute.
 	 * <!-- begin-user-doc -->
 	 * <!-- end-user-doc -->
 	 * @param value the new value of the '<em>Separator</em>' attribute.

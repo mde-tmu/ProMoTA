@@ -1,8 +1,8 @@
 /**
  */
-package ca.magic.processenactment.process.provider;
+package promota.processenactment.process.provider;
 
-import ca.magic.processenactment.process.util.ProcessAdapterFactory;
+import promota.processenactment.process.util.ProcessAdapterFactory;
 
 import java.util.ArrayList;
 import java.util.Collection;
@@ -72,7 +72,7 @@ public class ProcessItemProviderAdapterFactory extends ProcessAdapterFactory imp
 	}
 
 	/**
-	 * This keeps track of the one adapter used for all {@link ca.magic.processenactment.process.Process} instances.
+	 * This keeps track of the one adapter used for all {@link promota.processenactment.process.Process} instances.
 	 * <!-- begin-user-doc -->
 	 * <!-- end-user-doc -->
 	 * @generated
@@ -80,7 +80,7 @@ public class ProcessItemProviderAdapterFactory extends ProcessAdapterFactory imp
 	protected ProcessItemProvider processItemProvider;
 
 	/**
-	 * This creates an adapter for a {@link ca.magic.processenactment.process.Process}.
+	 * This creates an adapter for a {@link promota.processenactment.process.Process}.
 	 * <!-- begin-user-doc -->
 	 * <!-- end-user-doc -->
 	 * @generated
@@ -95,7 +95,7 @@ public class ProcessItemProviderAdapterFactory extends ProcessAdapterFactory imp
 	}
 
 	/**
-	 * This keeps track of the one adapter used for all {@link ca.magic.processenactment.process.OrderedParameter} instances.
+	 * This keeps track of the one adapter used for all {@link promota.processenactment.process.OrderedParameter} instances.
 	 * <!-- begin-user-doc -->
 	 * <!-- end-user-doc -->
 	 * @generated
@@ -103,7 +103,7 @@ public class ProcessItemProviderAdapterFactory extends ProcessAdapterFactory imp
 	protected OrderedParameterItemProvider orderedParameterItemProvider;
 
 	/**
-	 * This creates an adapter for a {@link ca.magic.processenactment.process.OrderedParameter}.
+	 * This creates an adapter for a {@link promota.processenactment.process.OrderedParameter}.
 	 * <!-- begin-user-doc -->
 	 * <!-- end-user-doc -->
 	 * @generated
@@ -118,7 +118,7 @@ public class ProcessItemProviderAdapterFactory extends ProcessAdapterFactory imp
 	}
 
 	/**
-	 * This keeps track of the one adapter used for all {@link ca.magic.processenactment.process.KeyedParameter} instances.
+	 * This keeps track of the one adapter used for all {@link promota.processenactment.process.KeyedParameter} instances.
 	 * <!-- begin-user-doc -->
 	 * <!-- end-user-doc -->
 	 * @generated
@@ -126,7 +126,7 @@ public class ProcessItemProviderAdapterFactory extends ProcessAdapterFactory imp
 	protected KeyedParameterItemProvider keyedParameterItemProvider;
 
 	/**
-	 * This creates an adapter for a {@link ca.magic.processenactment.process.KeyedParameter}.
+	 * This creates an adapter for a {@link promota.processenactment.process.KeyedParameter}.
 	 * <!-- begin-user-doc -->
 	 * <!-- end-user-doc -->
 	 * @generated
@@ -141,7 +141,7 @@ public class ProcessItemProviderAdapterFactory extends ProcessAdapterFactory imp
 	}
 
 	/**
-	 * This keeps track of the one adapter used for all {@link ca.magic.processenactment.process.FixedValue} instances.
+	 * This keeps track of the one adapter used for all {@link promota.processenactment.process.FixedValue} instances.
 	 * <!-- begin-user-doc -->
 	 * <!-- end-user-doc -->
 	 * @generated
@@ -149,7 +149,7 @@ public class ProcessItemProviderAdapterFactory extends ProcessAdapterFactory imp
 	protected FixedValueItemProvider fixedValueItemProvider;
 
 	/**
-	 * This creates an adapter for a {@link ca.magic.processenactment.process.FixedValue}.
+	 * This creates an adapter for a {@link promota.processenactment.process.FixedValue}.
 	 * <!-- begin-user-doc -->
 	 * <!-- end-user-doc -->
 	 * @generated
@@ -164,7 +164,7 @@ public class ProcessItemProviderAdapterFactory extends ProcessAdapterFactory imp
 	}
 
 	/**
-	 * This keeps track of the one adapter used for all {@link ca.magic.processenactment.process.ModelValue} instances.
+	 * This keeps track of the one adapter used for all {@link promota.processenactment.process.ModelValue} instances.
 	 * <!-- begin-user-doc -->
 	 * <!-- end-user-doc -->
 	 * @generated
@@ -172,7 +172,7 @@ public class ProcessItemProviderAdapterFactory extends ProcessAdapterFactory imp
 	protected ModelValueItemProvider modelValueItemProvider;
 
 	/**
-	 * This creates an adapter for a {@link ca.magic.processenactment.process.ModelValue}.
+	 * This creates an adapter for a {@link promota.processenactment.process.ModelValue}.
 	 * <!-- begin-user-doc -->
 	 * <!-- end-user-doc -->
 	 * @generated

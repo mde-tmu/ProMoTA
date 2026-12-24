@@ -4,7 +4,7 @@
  * 
  * @author Guillaume Dupont
  ******************************************************************************/
-package ca.magic.processenactment.manager.ui;
+package promota.processenactment.manager.ui;
 
 import java.util.Random;
 import java.util.regex.Pattern;
@@ -27,7 +27,7 @@ import org.eclipse.swt.widgets.Label;
 import org.eclipse.swt.widgets.Shell;
 import org.eclipse.swt.widgets.Text;
 
-import ca.magic.processenactment.manager.ManagedMegaModel;
+import promota.processenactment.manager.ManagedMegaModel;
 
 /**
  * Dialog that pops up whenever a new megamodel is created.

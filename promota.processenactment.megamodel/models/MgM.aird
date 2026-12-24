@@ -1209,7 +1209,7 @@
         <description xmi:type="style:FlatContainerStyleDescription" href="platform:/plugin/org.eclipse.emf.ecoretools.design/description/ecore.odesign#//@ownedViewpoints[name='Design']/@ownedRepresentations[name='Entities']/@defaultLayer/@containerMappings[name='EC%20EDataType']/@style"/>
       </ownedStyle>
       <actualMapping xmi:type="description_1:ContainerMapping" href="platform:/plugin/org.eclipse.emf.ecoretools.design/description/ecore.odesign#//@ownedViewpoints[name='Design']/@ownedRepresentations[name='Entities']/@defaultLayer/@containerMappings[name='EC%20EDataType']"/>
-      <ownedElements xmi:type="diagram:DNodeListElement" xmi:id="_-7AUx3YzEeeG7-oUODh7uw" name="ca.magic.processenactment.MgM.Timestamp" tooltipText="">
+      <ownedElements xmi:type="diagram:DNodeListElement" xmi:id="_-7AUx3YzEeeG7-oUODh7uw" name="promota.processenactment.MgM.Timestamp" tooltipText="">
         <target xmi:type="ecore:EDataType" href="MgM.ecore#//Timestamp"/>
         <semanticElements xmi:type="ecore:EDataType" href="MgM.ecore#//Timestamp"/>
         <decorations xmi:type="viewpoint:Decoration" xmi:id="_-7AUynYzEeeG7-oUODh7uw">
@@ -2810,7 +2810,7 @@
         <description xmi:type="style:FlatContainerStyleDescription" href="platform:/plugin/org.eclipse.emf.ecoretools.design/description/ecore.odesign#//@ownedViewpoints[name='Design']/@ownedRepresentations[name='Entities']/@defaultLayer/@containerMappings[name='EC%20EDataType']/@style"/>
       </ownedStyle>
       <actualMapping xmi:type="description_1:ContainerMapping" href="platform:/plugin/org.eclipse.emf.ecoretools.design/description/ecore.odesign#//@ownedViewpoints[name='Design']/@ownedRepresentations[name='Entities']/@defaultLayer/@containerMappings[name='EC%20EDataType']"/>
-      <ownedElements xmi:type="diagram:DNodeListElement" xmi:id="_gwakA3xeEeeuFtNOEsTmGQ" name="ca.magic.processenactment.MgM.Timestamp" tooltipText="">
+      <ownedElements xmi:type="diagram:DNodeListElement" xmi:id="_gwakA3xeEeeuFtNOEsTmGQ" name="promota.processenactment.MgM.Timestamp" tooltipText="">
         <target xmi:type="ecore:EDataType" href="MgM.ecore#//Timestamp"/>
         <semanticElements xmi:type="ecore:EDataType" href="MgM.ecore#//Timestamp"/>
         <decorations xmi:type="viewpoint:Decoration" xmi:id="_gwakBnxeEeeuFtNOEsTmGQ">

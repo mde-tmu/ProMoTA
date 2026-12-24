@@ -6,7 +6,7 @@
  ******************************************************************************/
 /**
  */
-package ca.magic.processenactment.MgM;
+package promota.processenactment.MgM;
 
 import org.eclipse.emf.common.util.URI;
 
@@ -21,16 +21,16 @@ import org.eclipse.emf.ecore.EObject;
  * The following features are supported:
  * </p>
  * <ul>
- *   <li>{@link ca.magic.processenactment.MgM.Resource#getName <em>Name</em>}</li>
- *   <li>{@link ca.magic.processenactment.MgM.Resource#getUri <em>Uri</em>}</li>
- *   <li>{@link ca.magic.processenactment.MgM.Resource#getOrigin <em>Origin</em>}</li>
- *   <li>{@link ca.magic.processenactment.MgM.Resource#getHistory <em>History</em>}</li>
- *   <li>{@link ca.magic.processenactment.MgM.Resource#getMetadata <em>Metadata</em>}</li>
- *   <li>{@link ca.magic.processenactment.MgM.Resource#getMegamodel <em>Megamodel</em>}</li>
- *   <li>{@link ca.magic.processenactment.MgM.Resource#isExists <em>Exists</em>}</li>
+ *   <li>{@link promota.processenactment.MgM.Resource#getName <em>Name</em>}</li>
+ *   <li>{@link promota.processenactment.MgM.Resource#getUri <em>Uri</em>}</li>
+ *   <li>{@link promota.processenactment.MgM.Resource#getOrigin <em>Origin</em>}</li>
+ *   <li>{@link promota.processenactment.MgM.Resource#getHistory <em>History</em>}</li>
+ *   <li>{@link promota.processenactment.MgM.Resource#getMetadata <em>Metadata</em>}</li>
+ *   <li>{@link promota.processenactment.MgM.Resource#getMegamodel <em>Megamodel</em>}</li>
+ *   <li>{@link promota.processenactment.MgM.Resource#isExists <em>Exists</em>}</li>
  * </ul>
  *
- * @see ca.magic.processenactment.MgM.MgMPackage#getResource()
+ * @see promota.processenactment.MgM.MgMPackage#getResource()
  * @model abstract="true"
  * @generated
  */
@@ -45,14 +45,14 @@ public interface Resource extends EObject {
 	 * <!-- end-user-doc -->
 	 * @return the value of the '<em>Name</em>' attribute.
 	 * @see #setName(String)
-	 * @see ca.magic.processenactment.MgM.MgMPackage#getResource_Name()
+	 * @see promota.processenactment.MgM.MgMPackage#getResource_Name()
 	 * @model
 	 * @generated
 	 */
 	String getName();
 
 	/**
-	 * Sets the value of the '{@link ca.magic.processenactment.MgM.Resource#getName <em>Name</em>}' attribute.
+	 * Sets the value of the '{@link promota.processenactment.MgM.Resource#getName <em>Name</em>}' attribute.
 	 * <!-- begin-user-doc -->
 	 * <!-- end-user-doc -->
 	 * @param value the new value of the '<em>Name</em>' attribute.
@@ -71,14 +71,14 @@ public interface Resource extends EObject {
 	 * <!-- end-user-doc -->
 	 * @return the value of the '<em>Uri</em>' attribute.
 	 * @see #setUri(URI)
-	 * @see ca.magic.processenactment.MgM.MgMPackage#getResource_Uri()
-	 * @model dataType="ca.magic.processenactment.MgM.URI"
+	 * @see promota.processenactment.MgM.MgMPackage#getResource_Uri()
+	 * @model dataType="promota.processenactment.MgM.URI"
 	 * @generated
 	 */
 	URI getUri();
 
 	/**
-	 * Sets the value of the '{@link ca.magic.processenactment.MgM.Resource#getUri <em>Uri</em>}' attribute.
+	 * Sets the value of the '{@link promota.processenactment.MgM.Resource#getUri <em>Uri</em>}' attribute.
 	 * <!-- begin-user-doc -->
 	 * <!-- end-user-doc -->
 	 * @param value the new value of the '<em>Uri</em>' attribute.
@@ -89,7 +89,7 @@ public interface Resource extends EObject {
 
 	/**
 	 * Returns the value of the '<em><b>Origin</b></em>' containment reference.
-	 * It is bidirectional and its opposite is '{@link ca.magic.processenactment.MgM.Origin#getOf <em>Of</em>}'.
+	 * It is bidirectional and its opposite is '{@link promota.processenactment.MgM.Origin#getOf <em>Of</em>}'.
 	 * <!-- begin-user-doc -->
 	 * <p>
 	 * If the meaning of the '<em>Origin</em>' reference isn't clear,
@@ -98,15 +98,15 @@ public interface Resource extends EObject {
 	 * <!-- end-user-doc -->
 	 * @return the value of the '<em>Origin</em>' containment reference.
 	 * @see #setOrigin(Origin)
-	 * @see ca.magic.processenactment.MgM.MgMPackage#getResource_Origin()
-	 * @see ca.magic.processenactment.MgM.Origin#getOf
+	 * @see promota.processenactment.MgM.MgMPackage#getResource_Origin()
+	 * @see promota.processenactment.MgM.Origin#getOf
 	 * @model opposite="of" containment="true"
 	 * @generated
 	 */
 	Origin getOrigin();
 
 	/**
-	 * Sets the value of the '{@link ca.magic.processenactment.MgM.Resource#getOrigin <em>Origin</em>}' containment reference.
+	 * Sets the value of the '{@link promota.processenactment.MgM.Resource#getOrigin <em>Origin</em>}' containment reference.
 	 * <!-- begin-user-doc -->
 	 * <!-- end-user-doc -->
 	 * @param value the new value of the '<em>Origin</em>' containment reference.
@@ -117,7 +117,7 @@ public interface Resource extends EObject {
 
 	/**
 	 * Returns the value of the '<em><b>History</b></em>' reference.
-	 * It is bidirectional and its opposite is '{@link ca.magic.processenactment.MgM.History#getVersions <em>Versions</em>}'.
+	 * It is bidirectional and its opposite is '{@link promota.processenactment.MgM.History#getVersions <em>Versions</em>}'.
 	 * <!-- begin-user-doc -->
 	 * <p>
 	 * If the meaning of the '<em>History</em>' reference isn't clear,
@@ -126,15 +126,15 @@ public interface Resource extends EObject {
 	 * <!-- end-user-doc -->
 	 * @return the value of the '<em>History</em>' reference.
 	 * @see #setHistory(History)
-	 * @see ca.magic.processenactment.MgM.MgMPackage#getResource_History()
-	 * @see ca.magic.processenactment.MgM.History#getVersions
+	 * @see promota.processenactment.MgM.MgMPackage#getResource_History()
+	 * @see promota.processenactment.MgM.History#getVersions
 	 * @model opposite="versions"
 	 * @generated
 	 */
 	History getHistory();
 
 	/**
-	 * Sets the value of the '{@link ca.magic.processenactment.MgM.Resource#getHistory <em>History</em>}' reference.
+	 * Sets the value of the '{@link promota.processenactment.MgM.Resource#getHistory <em>History</em>}' reference.
 	 * <!-- begin-user-doc -->
 	 * <!-- end-user-doc -->
 	 * @param value the new value of the '<em>History</em>' reference.
@@ -145,7 +145,7 @@ public interface Resource extends EObject {
 
 	/**
 	 * Returns the value of the '<em><b>Metadata</b></em>' containment reference.
-	 * It is bidirectional and its opposite is '{@link ca.magic.processenactment.MgM.MetaData#getResource <em>Resource</em>}'.
+	 * It is bidirectional and its opposite is '{@link promota.processenactment.MgM.MetaData#getResource <em>Resource</em>}'.
 	 * <!-- begin-user-doc -->
 	 * <p>
 	 * If the meaning of the '<em>Metadata</em>' reference isn't clear,
@@ -154,15 +154,15 @@ public interface Resource extends EObject {
 	 * <!-- end-user-doc -->
 	 * @return the value of the '<em>Metadata</em>' containment reference.
 	 * @see #setMetadata(MetaData)
-	 * @see ca.magic.processenactment.MgM.MgMPackage#getResource_Metadata()
-	 * @see ca.magic.processenactment.MgM.MetaData#getResource
+	 * @see promota.processenactment.MgM.MgMPackage#getResource_Metadata()
+	 * @see promota.processenactment.MgM.MetaData#getResource
 	 * @model opposite="resource" containment="true"
 	 * @generated
 	 */
 	MetaData getMetadata();
 
 	/**
-	 * Sets the value of the '{@link ca.magic.processenactment.MgM.Resource#getMetadata <em>Metadata</em>}' containment reference.
+	 * Sets the value of the '{@link promota.processenactment.MgM.Resource#getMetadata <em>Metadata</em>}' containment reference.
 	 * <!-- begin-user-doc -->
 	 * <!-- end-user-doc -->
 	 * @param value the new value of the '<em>Metadata</em>' containment reference.
@@ -173,7 +173,7 @@ public interface Resource extends EObject {
 
 	/**
 	 * Returns the value of the '<em><b>Megamodel</b></em>' container reference.
-	 * It is bidirectional and its opposite is '{@link ca.magic.processenactment.MgM.MegaModel#getResources <em>Resources</em>}'.
+	 * It is bidirectional and its opposite is '{@link promota.processenactment.MgM.MegaModel#getResources <em>Resources</em>}'.
 	 * <!-- begin-user-doc -->
 	 * <p>
 	 * If the meaning of the '<em>Megamodel</em>' container reference isn't clear,
@@ -182,15 +182,15 @@ public interface Resource extends EObject {
 	 * <!-- end-user-doc -->
 	 * @return the value of the '<em>Megamodel</em>' container reference.
 	 * @see #setMegamodel(MegaModel)
-	 * @see ca.magic.processenactment.MgM.MgMPackage#getResource_Megamodel()
-	 * @see ca.magic.processenactment.MgM.MegaModel#getResources
+	 * @see promota.processenactment.MgM.MgMPackage#getResource_Megamodel()
+	 * @see promota.processenactment.MgM.MegaModel#getResources
 	 * @model opposite="resources" transient="false"
 	 * @generated
 	 */
 	MegaModel getMegamodel();
 
 	/**
-	 * Sets the value of the '{@link ca.magic.processenactment.MgM.Resource#getMegamodel <em>Megamodel</em>}' container reference.
+	 * Sets the value of the '{@link promota.processenactment.MgM.Resource#getMegamodel <em>Megamodel</em>}' container reference.
 	 * <!-- begin-user-doc -->
 	 * <!-- end-user-doc -->
 	 * @param value the new value of the '<em>Megamodel</em>' container reference.
@@ -209,14 +209,14 @@ public interface Resource extends EObject {
 	 * <!-- end-user-doc -->
 	 * @return the value of the '<em>Exists</em>' attribute.
 	 * @see #setExists(boolean)
-	 * @see ca.magic.processenactment.MgM.MgMPackage#getResource_Exists()
+	 * @see promota.processenactment.MgM.MgMPackage#getResource_Exists()
 	 * @model
 	 * @generated
 	 */
 	boolean isExists();
 
 	/**
-	 * Sets the value of the '{@link ca.magic.processenactment.MgM.Resource#isExists <em>Exists</em>}' attribute.
+	 * Sets the value of the '{@link promota.processenactment.MgM.Resource#isExists <em>Exists</em>}' attribute.
 	 * <!-- begin-user-doc -->
 	 * <!-- end-user-doc -->
 	 * @param value the new value of the '<em>Exists</em>' attribute.

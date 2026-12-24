@@ -4,12 +4,12 @@
  * 
  * @author Guillaume Dupont
  ******************************************************************************/
-package ca.magic.processenactment.translator.activity;
+package promota.processenactment.translator.activity;
 
 import org.eclipse.emf.common.util.URI;
 
-import ca.magic.processenactment.MgM.ProcessModel;
-import ca.magic.processenactment.launcher.ITranslaterMatcher;
+import promota.processenactment.MgM.ProcessModel;
+import promota.processenactment.launcher.ITranslaterMatcher;
 
 /**
  * ITranslaterMatcher implementation that goes with the ActivityDiagramTransaltor.

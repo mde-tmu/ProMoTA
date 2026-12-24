@@ -1,4 +1,4 @@
-package ca.magic.processenactment.enacter.processmodel.javahandler;
+package promota.processenactment.enacter.processmodel.javahandler;
 
 
 
@@ -22,12 +22,12 @@ import org.eclipse.emf.java.*;
 
 
 
-import ca.magic.processenactment.MgM.MgMManager;
-import ca.magic.processenactment.MgM.Model;
-import ca.magic.processenactment.MgM.Resource;
-import ca.magic.processenactment.enacter.processmodel.handlers.AbstractTransformationProcessModelHandler;
-import ca.magic.processenactment.loaders.ModelLoaderFactory;
-import ca.magic.processenactment.loaders.java.JavaLoader;
+import promota.processenactment.MgM.MgMManager;
+import promota.processenactment.MgM.Model;
+import promota.processenactment.MgM.Resource;
+import promota.processenactment.enacter.processmodel.handlers.AbstractTransformationProcessModelHandler;
+import promota.processenactment.loaders.ModelLoaderFactory;
+import promota.processenactment.loaders.java.JavaLoader;
 
 
 import javax.tools.JavaCompiler ;

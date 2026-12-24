@@ -97,4 +97,4 @@ Package MgM <http://www.magic.ca/ProcessEnactment/MegaModel>
 
   DataType URI <org.eclipse.emf.common.util.URI>
 
-  DataType Timestamp <ca.magic.processenactment.MgM.Timestamp>
+  DataType Timestamp <promota.processenactment.MgM.Timestamp>

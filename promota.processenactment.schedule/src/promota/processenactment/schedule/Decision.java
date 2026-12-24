@@ -6,7 +6,7 @@
  ******************************************************************************/
 /**
  */
-package ca.magic.processenactment.schedule;
+package promota.processenactment.schedule;
 
 
 /**
@@ -18,10 +18,10 @@ package ca.magic.processenactment.schedule;
  * The following features are supported:
  * </p>
  * <ul>
- *   <li>{@link ca.magic.processenactment.schedule.Decision#getCondition <em>Condition</em>}</li>
+ *   <li>{@link promota.processenactment.schedule.Decision#getCondition <em>Condition</em>}</li>
  * </ul>
  *
- * @see ca.magic.processenactment.schedule.SchedulePackage#getDecision()
+ * @see promota.processenactment.schedule.SchedulePackage#getDecision()
  * @model annotation="http://www.eclipse.org/emf/2002/Ecore constraints='HasAtMostOnePrevious'"
  *        annotation="http://www.eclipse.org/emf/2002/Ecore/OCL/Pivot HasAtMostOnePrevious='\n\t\t\tself.previous->size() < 2'"
  * @generated
@@ -37,14 +37,14 @@ public interface Decision extends Control {
 	 * <!-- end-user-doc -->
 	 * @return the value of the '<em>Condition</em>' attribute.
 	 * @see #setCondition(Condition)
-	 * @see ca.magic.processenactment.schedule.SchedulePackage#getDecision_Condition()
-	 * @model dataType="ca.magic.processenactment.schedule.Condition"
+	 * @see promota.processenactment.schedule.SchedulePackage#getDecision_Condition()
+	 * @model dataType="promota.processenactment.schedule.Condition"
 	 * @generated
 	 */
 	Condition getCondition();
 
 	/**
-	 * Sets the value of the '{@link ca.magic.processenactment.schedule.Decision#getCondition <em>Condition</em>}' attribute.
+	 * Sets the value of the '{@link promota.processenactment.schedule.Decision#getCondition <em>Condition</em>}' attribute.
 	 * <!-- begin-user-doc -->
 	 * <!-- end-user-doc -->
 	 * @param value the new value of the '<em>Condition</em>' attribute.

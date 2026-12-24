@@ -4,7 +4,7 @@
  * 
  * @author Guillaume Dupont
  ******************************************************************************/
-package ca.magic.processenactment.launcher.launchconfiguration;
+package promota.processenactment.launcher.launchconfiguration;
 
 /**
  * Attributes involved in the process enactment launch configuration.
@@ -13,7 +13,7 @@ public class ProcessModelLaunchConfigurationAttributes {
 	/**
 	 * Prefix for every attribute.
 	 */
-	private static final String PREFIX = "ca.magic.processenactment.launcher";
+	private static final String PREFIX = "promota.processenactment.launcher";
 	
 	/**
 	 * Type name of the launch configuration.

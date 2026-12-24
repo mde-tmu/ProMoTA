@@ -113,11 +113,11 @@
       <appliedProfile href="pathmap://UML_PROFILES/Ecore.profile.uml#_0"/>
     </profileApplication>
   </uml:Model>
-  <Ecore:EPackage xmi:id="_1o2_4SlLEei5mPMNjj19Tg" base_Package="_1o2_oClLEei5mPMNjj19Tg" nsPrefix="process" basePackage="ca.magic.processenactment"/>
+  <Ecore:EPackage xmi:id="_1o2_4SlLEei5mPMNjj19Tg" base_Package="_1o2_oClLEei5mPMNjj19Tg" nsPrefix="process" basePackage="promota.processenactment"/>
   <Ecore:EClass xmi:id="_1o2_4ilLEei5mPMNjj19Tg" base_Class="_1o2_oSlLEei5mPMNjj19Tg"/>
   <Ecore:EReference xmi:id="_1o2_4ylLEei5mPMNjj19Tg" base_Property="_1o2_pSlLEei5mPMNjj19Tg"/>
   <Ecore:EOperation xmi:id="_1o2_5ClLEei5mPMNjj19Tg" base_Operation="_1o2_qilLEei5mPMNjj19Tg"/>
-  <Ecore:EDataType xmi:id="_1o2_5SlLEei5mPMNjj19Tg" instanceClassName="ca.magic.processenactment.process.CompositionException" base_PrimitiveType="_1o2_rilLEei5mPMNjj19Tg"/>
+  <Ecore:EDataType xmi:id="_1o2_5SlLEei5mPMNjj19Tg" instanceClassName="promota.processenactment.process.CompositionException" base_PrimitiveType="_1o2_rilLEei5mPMNjj19Tg"/>
   <Ecore:EClass xmi:id="_1o2_5ilLEei5mPMNjj19Tg" base_Class="_1o2_rylLEei5mPMNjj19Tg"/>
   <Ecore:EReference xmi:id="_1o2_5ylLEei5mPMNjj19Tg" base_Property="_1o2_sClLEei5mPMNjj19Tg"/>
   <Ecore:EReference xmi:id="_1o2_6ClLEei5mPMNjj19Tg" base_Property="_1o2_silLEei5mPMNjj19Tg"/>

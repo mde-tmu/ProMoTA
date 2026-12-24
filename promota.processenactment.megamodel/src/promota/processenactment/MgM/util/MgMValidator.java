@@ -6,9 +6,9 @@
  ******************************************************************************/
 /**
  */
-package ca.magic.processenactment.MgM.util;
+package promota.processenactment.MgM.util;
 
-import ca.magic.processenactment.MgM.*;
+import promota.processenactment.MgM.*;
 
 import java.util.Map;
 
@@ -25,7 +25,7 @@ import org.eclipse.emf.ecore.util.EObjectValidator;
  * <!-- begin-user-doc -->
  * The <b>Validator</b> for the model.
  * <!-- end-user-doc -->
- * @see ca.magic.processenactment.MgM.MgMPackage
+ * @see promota.processenactment.MgM.MgMPackage
  * @generated
  */
 public class MgMValidator extends EObjectValidator {
@@ -45,7 +45,7 @@ public class MgMValidator extends EObjectValidator {
 	 * @see org.eclipse.emf.common.util.Diagnostic#getCode()
 	 * @generated
 	 */
-	public static final String DIAGNOSTIC_SOURCE = "ca.magic.processenactment.MgM";
+	public static final String DIAGNOSTIC_SOURCE = "promota.processenactment.MgM";
 
 	/**
 	 * A constant with a fixed name that can be used as the base value for additional hand written constants.

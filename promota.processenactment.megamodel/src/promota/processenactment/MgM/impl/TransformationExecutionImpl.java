@@ -6,13 +6,13 @@
  ******************************************************************************/
 /**
  */
-package ca.magic.processenactment.MgM.impl;
+package promota.processenactment.MgM.impl;
 
-import ca.magic.processenactment.MgM.MgMPackage;
-import ca.magic.processenactment.MgM.Timestamp;
-import ca.magic.processenactment.MgM.Transformation;
-import ca.magic.processenactment.MgM.TransformationConfiguration;
-import ca.magic.processenactment.MgM.TransformationExecution;
+import promota.processenactment.MgM.MgMPackage;
+import promota.processenactment.MgM.Timestamp;
+import promota.processenactment.MgM.Transformation;
+import promota.processenactment.MgM.TransformationConfiguration;
+import promota.processenactment.MgM.TransformationExecution;
 
 import java.util.Collection;
 
@@ -37,8 +37,8 @@ import org.eclipse.emf.ecore.util.InternalEList;
  * The following features are implemented:
  * </p>
  * <ul>
- *   <li>{@link ca.magic.processenactment.MgM.impl.TransformationExecutionImpl#getConfigurations <em>Configurations</em>}</li>
- *   <li>{@link ca.magic.processenactment.MgM.impl.TransformationExecutionImpl#getTime <em>Time</em>}</li>
+ *   <li>{@link promota.processenactment.MgM.impl.TransformationExecutionImpl#getConfigurations <em>Configurations</em>}</li>
+ *   <li>{@link promota.processenactment.MgM.impl.TransformationExecutionImpl#getTime <em>Time</em>}</li>
  * </ul>
  *
  * @generated

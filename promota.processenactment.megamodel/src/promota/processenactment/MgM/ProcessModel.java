@@ -6,7 +6,7 @@
  ******************************************************************************/
 /**
  */
-package ca.magic.processenactment.MgM;
+package promota.processenactment.MgM;
 
 
 /**
@@ -18,10 +18,10 @@ package ca.magic.processenactment.MgM;
  * The following features are supported:
  * </p>
  * <ul>
- *   <li>{@link ca.magic.processenactment.MgM.ProcessModel#getWeave <em>Weave</em>}</li>
+ *   <li>{@link promota.processenactment.MgM.ProcessModel#getWeave <em>Weave</em>}</li>
  * </ul>
  *
- * @see ca.magic.processenactment.MgM.MgMPackage#getProcessModel()
+ * @see promota.processenactment.MgM.MgMPackage#getProcessModel()
  * @model
  * @generated
  */
@@ -36,14 +36,14 @@ public interface ProcessModel extends Model {
 	 * <!-- end-user-doc -->
 	 * @return the value of the '<em>Weave</em>' reference.
 	 * @see #setWeave(WeavingModel)
-	 * @see ca.magic.processenactment.MgM.MgMPackage#getProcessModel_Weave()
+	 * @see promota.processenactment.MgM.MgMPackage#getProcessModel_Weave()
 	 * @model
 	 * @generated
 	 */
 	WeavingModel getWeave();
 
 	/**
-	 * Sets the value of the '{@link ca.magic.processenactment.MgM.ProcessModel#getWeave <em>Weave</em>}' reference.
+	 * Sets the value of the '{@link promota.processenactment.MgM.ProcessModel#getWeave <em>Weave</em>}' reference.
 	 * <!-- begin-user-doc -->
 	 * <!-- end-user-doc -->
 	 * @param value the new value of the '<em>Weave</em>' reference.

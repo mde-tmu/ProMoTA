@@ -6,7 +6,7 @@
  ******************************************************************************/
 /**
  */
-package ca.magic.processenactment.MgM;
+package promota.processenactment.MgM;
 
 import java.util.Arrays;
 import java.util.Collections;
@@ -22,7 +22,7 @@ import org.eclipse.emf.common.util.Enumerator;
  * <p>The direction of a transformation requirement determines whether this requirement is an
  * input of the transformation or if it is an output.</p>
  * <!-- end-user-doc -->
- * @see ca.magic.processenactment.MgM.MgMPackage#getDirection()
+ * @see promota.processenactment.MgM.MgMPackage#getDirection()
  * @model
  * @generated
  */

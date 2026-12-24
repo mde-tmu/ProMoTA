@@ -1,10 +1,10 @@
 /**
  */
-package ca.magic.processenactment.process.impl;
+package promota.processenactment.process.impl;
 
-import ca.magic.processenactment.process.Direction;
-import ca.magic.processenactment.process.ModelValue;
-import ca.magic.processenactment.process.ProcessPackage;
+import promota.processenactment.process.Direction;
+import promota.processenactment.process.ModelValue;
+import promota.processenactment.process.ProcessPackage;
 
 import org.eclipse.emf.common.notify.Notification;
 
@@ -22,11 +22,11 @@ import org.eclipse.emf.ecore.impl.ENotificationImpl;
  * The following features are implemented:
  * </p>
  * <ul>
- *   <li>{@link ca.magic.processenactment.process.impl.ModelValueImpl#getModelReference <em>Model Reference</em>}</li>
- *   <li>{@link ca.magic.processenactment.process.impl.ModelValueImpl#getModel <em>Model</em>}</li>
- *   <li>{@link ca.magic.processenactment.process.impl.ModelValueImpl#getMetaModelReference <em>Meta Model Reference</em>}</li>
- *   <li>{@link ca.magic.processenactment.process.impl.ModelValueImpl#getMetaModel <em>Meta Model</em>}</li>
- *   <li>{@link ca.magic.processenactment.process.impl.ModelValueImpl#getDirection <em>Direction</em>}</li>
+ *   <li>{@link promota.processenactment.process.impl.ModelValueImpl#getModelReference <em>Model Reference</em>}</li>
+ *   <li>{@link promota.processenactment.process.impl.ModelValueImpl#getModel <em>Model</em>}</li>
+ *   <li>{@link promota.processenactment.process.impl.ModelValueImpl#getMetaModelReference <em>Meta Model Reference</em>}</li>
+ *   <li>{@link promota.processenactment.process.impl.ModelValueImpl#getMetaModel <em>Meta Model</em>}</li>
+ *   <li>{@link promota.processenactment.process.impl.ModelValueImpl#getDirection <em>Direction</em>}</li>
  * </ul>
  *
  * @generated

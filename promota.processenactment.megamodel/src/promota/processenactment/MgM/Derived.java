@@ -6,7 +6,7 @@
  ******************************************************************************/
 /**
  */
-package ca.magic.processenactment.MgM;
+package promota.processenactment.MgM;
 
 
 /**
@@ -18,7 +18,7 @@ package ca.magic.processenactment.MgM;
  * <!-- end-user-doc -->
  *
  *
- * @see ca.magic.processenactment.MgM.MgMPackage#getDerived()
+ * @see promota.processenactment.MgM.MgMPackage#getDerived()
  * @model abstract="true"
  * @generated
  */

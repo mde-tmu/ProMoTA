@@ -6,15 +6,15 @@
  ******************************************************************************/
 /**
  */
-package ca.magic.processenactment.weave.activitydiagram.Weave;
+package promota.processenactment.weave.activitydiagram.Weave;
 
-import ca.magic.processenactment.MgM.MegaModel;
-import ca.magic.processenactment.MgM.MetaModel;
-import ca.magic.processenactment.MgM.Model;
-import ca.magic.processenactment.MgM.Profile;
-import ca.magic.processenactment.MgM.Transformation;
-import ca.magic.processenactment.MgM.TransformationInOut;
-import ca.magic.processenactment.weave.IWeaver;
+import promota.processenactment.MgM.MegaModel;
+import promota.processenactment.MgM.MetaModel;
+import promota.processenactment.MgM.Model;
+import promota.processenactment.MgM.Profile;
+import promota.processenactment.MgM.Transformation;
+import promota.processenactment.MgM.TransformationInOut;
+import promota.processenactment.weave.IWeaver;
 
 import java.util.Collection;
 
@@ -35,12 +35,12 @@ import org.eclipse.uml2.uml.OpaqueAction;
  * The following features are supported:
  * </p>
  * <ul>
- *   <li>{@link ca.magic.processenactment.weave.activitydiagram.Weave.MgMMapping#getMegamodel <em>Megamodel</em>}</li>
- *   <li>{@link ca.magic.processenactment.weave.activitydiagram.Weave.MgMMapping#getActivity <em>Activity</em>}</li>
- *   <li>{@link ca.magic.processenactment.weave.activitydiagram.Weave.MgMMapping#getMappings <em>Mappings</em>}</li>
+ *   <li>{@link promota.processenactment.weave.activitydiagram.Weave.MgMMapping#getMegamodel <em>Megamodel</em>}</li>
+ *   <li>{@link promota.processenactment.weave.activitydiagram.Weave.MgMMapping#getActivity <em>Activity</em>}</li>
+ *   <li>{@link promota.processenactment.weave.activitydiagram.Weave.MgMMapping#getMappings <em>Mappings</em>}</li>
  * </ul>
  *
- * @see ca.magic.processenactment.weave.activitydiagram.Weave.WeavePackage#getMgMMapping()
+ * @see promota.processenactment.weave.activitydiagram.Weave.WeavePackage#getMgMMapping()
  * @model
  * @generated
  */
@@ -55,14 +55,14 @@ public interface MgMMapping extends EObject, IWeaver {
 	 * <!-- end-user-doc -->
 	 * @return the value of the '<em>Megamodel</em>' reference.
 	 * @see #setMegamodel(MegaModel)
-	 * @see ca.magic.processenactment.weave.activitydiagram.Weave.WeavePackage#getMgMMapping_Megamodel()
+	 * @see promota.processenactment.weave.activitydiagram.Weave.WeavePackage#getMgMMapping_Megamodel()
 	 * @model
 	 * @generated
 	 */
 	MegaModel getMegamodel();
 
 	/**
-	 * Sets the value of the '{@link ca.magic.processenactment.weave.activitydiagram.Weave.MgMMapping#getMegamodel <em>Megamodel</em>}' reference.
+	 * Sets the value of the '{@link promota.processenactment.weave.activitydiagram.Weave.MgMMapping#getMegamodel <em>Megamodel</em>}' reference.
 	 * <!-- begin-user-doc -->
 	 * <!-- end-user-doc -->
 	 * @param value the new value of the '<em>Megamodel</em>' reference.
@@ -81,14 +81,14 @@ public interface MgMMapping extends EObject, IWeaver {
 	 * <!-- end-user-doc -->
 	 * @return the value of the '<em>Activity</em>' reference.
 	 * @see #setActivity(Activity)
-	 * @see ca.magic.processenactment.weave.activitydiagram.Weave.WeavePackage#getMgMMapping_Activity()
+	 * @see promota.processenactment.weave.activitydiagram.Weave.WeavePackage#getMgMMapping_Activity()
 	 * @model
 	 * @generated
 	 */
 	Activity getActivity();
 
 	/**
-	 * Sets the value of the '{@link ca.magic.processenactment.weave.activitydiagram.Weave.MgMMapping#getActivity <em>Activity</em>}' reference.
+	 * Sets the value of the '{@link promota.processenactment.weave.activitydiagram.Weave.MgMMapping#getActivity <em>Activity</em>}' reference.
 	 * <!-- begin-user-doc -->
 	 * <!-- end-user-doc -->
 	 * @param value the new value of the '<em>Activity</em>' reference.
@@ -99,8 +99,8 @@ public interface MgMMapping extends EObject, IWeaver {
 
 	/**
 	 * Returns the value of the '<em><b>Mappings</b></em>' containment reference list.
-	 * The list contents are of type {@link ca.magic.processenactment.weave.activitydiagram.Weave.ElementMapping}.
-	 * It is bidirectional and its opposite is '{@link ca.magic.processenactment.weave.activitydiagram.Weave.ElementMapping#getMegamodel <em>Megamodel</em>}'.
+	 * The list contents are of type {@link promota.processenactment.weave.activitydiagram.Weave.ElementMapping}.
+	 * It is bidirectional and its opposite is '{@link promota.processenactment.weave.activitydiagram.Weave.ElementMapping#getMegamodel <em>Megamodel</em>}'.
 	 * <!-- begin-user-doc -->
 	 * <p>
 	 * If the meaning of the '<em>Mappings</em>' containment reference list isn't clear,
@@ -108,8 +108,8 @@ public interface MgMMapping extends EObject, IWeaver {
 	 * </p>
 	 * <!-- end-user-doc -->
 	 * @return the value of the '<em>Mappings</em>' containment reference list.
-	 * @see ca.magic.processenactment.weave.activitydiagram.Weave.WeavePackage#getMgMMapping_Mappings()
-	 * @see ca.magic.processenactment.weave.activitydiagram.Weave.ElementMapping#getMegamodel
+	 * @see promota.processenactment.weave.activitydiagram.Weave.WeavePackage#getMgMMapping_Mappings()
+	 * @see promota.processenactment.weave.activitydiagram.Weave.ElementMapping#getMegamodel
 	 * @model opposite="megamodel" containment="true"
 	 * @generated
 	 */

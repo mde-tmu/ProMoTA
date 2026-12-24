@@ -4,7 +4,7 @@
  * 
  * @author Guillaume Dupont
  ******************************************************************************/
-package ca.magic.processenactment.MgM;
+package promota.processenactment.MgM;
 
 import java.io.File;
 import java.io.IOException;
@@ -18,7 +18,7 @@ import org.eclipse.emf.ecore.resource.ResourceSet;
 import org.eclipse.emf.ecore.resource.impl.ResourceSetImpl;
 import org.eclipse.emf.ecore.xmi.impl.XMIResourceFactoryImpl;
 
-import ca.magic.processenactment.MgM.impl.MgMPackageImpl;
+import promota.processenactment.MgM.impl.MgMPackageImpl;
 
 public class MgMManager {
 	public static final String MGM_FILE_EXTENSION = "mgm";

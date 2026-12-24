@@ -1,4 +1,4 @@
-package ca.magic.traceability.analysis.handlers;
+package promota.traceability.analysis.handlers;
 
 
 import java.io.IOException;
@@ -44,12 +44,12 @@ import org.eclipse.emf.ecore.util.EcoreUtil;
 import org.eclipse.emf.ecore.xmi.XMIResource;
 import org.eclipse.emf.ecore.xmi.impl.XMIResourceFactoryImpl;
 
-import ca.magic.processenactment.loaders.IModelLoader;
-import ca.magic.processenactment.loaders.ModelLoaderException;
-import ca.magic.processenactment.traceabilitySupport.loader.TraceLoader;
-import ca.magic.traceability.analysis.Visualization.GTraceVisualizer;
-import ca.magic.traceability.analysis.Visualization.Visualization;
-import ca.magic.processenactment.enacter.processmodel.atlhandler.ATLTransformationHandler;
+import promota.processenactment.loaders.IModelLoader;
+import promota.processenactment.loaders.ModelLoaderException;
+import promota.processenactment.traceabilitySupport.loader.TraceLoader;
+import promota.traceability.analysis.Visualization.GTraceVisualizer;
+import promota.traceability.analysis.Visualization.Visualization;
+import promota.processenactment.enacter.processmodel.atlhandler.ATLTransformationHandler;
 
 public class OriginTrackingHandler extends AbstractHandler{
 	

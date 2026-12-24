@@ -4,7 +4,7 @@
  * 
  * @author Guillaume Dupont
  ******************************************************************************/
-package ca.magic.processenactment.discoverer.workspace;
+package promota.processenactment.discoverer.workspace;
 
 import java.util.Collection;
 
@@ -23,12 +23,12 @@ import org.eclipse.core.runtime.Status;
 import org.eclipse.core.runtime.SubMonitor;
 import org.eclipse.emf.common.util.URI;
 
-import ca.magic.processenactment.MgM.MgMManager;
-import ca.magic.processenactment.discoverer.AbstractLoggableDiscoverer;
-import ca.magic.processenactment.discoverer.error.CoreDiscoveryException;
-import ca.magic.processenactment.discoverer.error.DiscoveryException;
-import ca.magic.processenactment.loaders.IModelLoader;
-import ca.magic.processenactment.loaders.ModelLoaderException;
+import promota.processenactment.MgM.MgMManager;
+import promota.processenactment.discoverer.AbstractLoggableDiscoverer;
+import promota.processenactment.discoverer.error.CoreDiscoveryException;
+import promota.processenactment.discoverer.error.DiscoveryException;
+import promota.processenactment.loaders.IModelLoader;
+import promota.processenactment.loaders.ModelLoaderException;
 
 /**
  * Read a IResource (file, folder, project or entire workspace) and try to register every

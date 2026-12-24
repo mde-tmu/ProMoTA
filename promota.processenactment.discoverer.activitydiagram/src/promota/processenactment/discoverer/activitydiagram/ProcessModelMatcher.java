@@ -4,7 +4,7 @@
  * 
  * @author Guillaume Dupont
  ******************************************************************************/
-package ca.magic.processenactment.discoverer.activitydiagram;
+package promota.processenactment.discoverer.activitydiagram;
 
 import org.eclipse.core.commands.ExecutionEvent;
 import org.eclipse.emf.ecore.EObject;
@@ -18,7 +18,7 @@ import org.eclipse.uml2.uml.ActivityNode;
 import org.eclipse.uml2.uml.Element;
 import org.eclipse.uml2.uml.Model;
 
-import ca.magic.processenactment.discoverer.IDiscovererMatcher;
+import promota.processenactment.discoverer.IDiscovererMatcher;
 
 /**
  * Determine when the ProcessModelDiscoverer is applicable.

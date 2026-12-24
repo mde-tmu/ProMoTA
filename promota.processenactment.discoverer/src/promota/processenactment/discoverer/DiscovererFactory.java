@@ -4,7 +4,7 @@
  * 
  * @author Guillaume Dupont
  ******************************************************************************/
-package ca.magic.processenactment.discoverer;
+package promota.processenactment.discoverer;
 
 import java.lang.reflect.Constructor;
 import java.lang.reflect.InvocationTargetException;
@@ -18,12 +18,12 @@ import org.eclipse.core.runtime.IStatus;
 import org.eclipse.core.runtime.Platform;
 import org.eclipse.core.runtime.Status;
 
-import ca.magic.processenactment.MgM.MegaModel;
-import ca.magic.processenactment.MgM.MgMFactory;
-import ca.magic.processenactment.MgM.MgMManager;
-import ca.magic.processenactment.discoverer.activator.Activator;
-import ca.magic.processenactment.discoverer.error.MissingDiscovererException;
-import ca.magic.processenactment.loaders.ModelLoaderFactory;
+import promota.processenactment.MgM.MegaModel;
+import promota.processenactment.MgM.MgMFactory;
+import promota.processenactment.MgM.MgMManager;
+import promota.processenactment.discoverer.activator.Activator;
+import promota.processenactment.discoverer.error.MissingDiscovererException;
+import promota.processenactment.loaders.ModelLoaderFactory;
 
 /**
  * Defining a standard factory design pattern for dealing with discoverers in a safe way.
@@ -44,8 +44,8 @@ import ca.magic.processenactment.loaders.ModelLoaderFactory;
  * DiscovererFactory factory = DiscovererFactory.getFactory(MgMFactory.eINSTANCE, megamodel, modelLoaderFactory);
  * }
  * 
- * @see ca.magic.processenactment.discoverer.IDiscoverer
- * @see ca.magic.processenactment.loaders.ModelLoaderFactory
+ * @see promota.processenactment.discoverer.IDiscoverer
+ * @see promota.processenactment.loaders.ModelLoaderFactory
  * </pre>
  */
 public class DiscovererFactory {
@@ -55,17 +55,17 @@ public class DiscovererFactory {
 	/**
 	 * Define the discoverer extension point's various elements:
 	 * <ul>
-	 * <li>ca.magic.processenactment.discoverer
+	 * <li>promota.processenactment.discoverer
 	 *     <ul>
 	 *        <li><b>id</b> (identifier): the ID of the discoverer</li>
-	 *        <li><b>class</b> (Java class extending {@link ca.magic.processenactment.discoverer.IDiscoverer}): the discoverer class</li>
+	 *        <li><b>class</b> (Java class extending {@link promota.processenactment.discoverer.IDiscoverer}): the discoverer class</li>
 	 *        <li><b>label</b> (string, optional): human readable name of the discoverer</li>
-	 *        <li><b>matcher</b> (Java class extending {@link ca.magic.processenactment.discoverer.IDiscovererMatcher}, optional): a matcher to determing when the discoverer should be used</li>
+	 *        <li><b>matcher</b> (Java class extending {@link promota.processenactment.discoverer.IDiscovererMatcher}, optional): a matcher to determing when the discoverer should be used</li>
 	 *     </ul>
 	 * </li>
 	 * </ul>
 	 */
-	public static final String DISCOVERER_EXTENSION_ID = "ca.magic.processenactment.discoverer";//$NON-NLS-1$
+	public static final String DISCOVERER_EXTENSION_ID = "promota.processenactment.discoverer";//$NON-NLS-1$
 	public static final String DISCOVERER_EXTENSION_CLASS_PROPERTY_NAME = "class";//$NON-NLS-1$
 	public static final String DISCOVERER_EXTENSION_MATCHER_PROPERTY_NAME = "matcher";//$NON-NLS-1$
 	public static final String DISCOVERER_EXTENSION_ID_PROPERTY_NAME = "id";//$NON-NLS-1$
@@ -87,7 +87,7 @@ public class DiscovererFactory {
 		
 		/**
 		 * Matcher object for the discoverer.
-		 * @see ca.magic.processenactment.discoverer.IDiscvererMatcher
+		 * @see promota.processenactment.discoverer.IDiscvererMatcher
 		 */
 		public IDiscovererMatcher matcher = null;
 		
@@ -107,7 +107,7 @@ public class DiscovererFactory {
 	 ***************************************************************************/
 	/**
 	 * Model loader factory for this discoverer factory.
-	 * @see ca.magic.processenactment.loaders.ModelLoaderFactory
+	 * @see promota.processenactment.loaders.ModelLoaderFactory
 	 */
 	private ModelLoaderFactory mlf;
 	
@@ -126,7 +126,7 @@ public class DiscovererFactory {
 	/**
 	 * Get the model loader factory associated with this factory
 	 * @return the model loader factory
-	 * @see ca.magic.processenactment.loaders.ModelLoaderFactory
+	 * @see promota.processenactment.loaders.ModelLoaderFactory
 	 */
 	public ModelLoaderFactory modelLoaderFactory() {
 		return mlf;
@@ -137,7 +137,7 @@ public class DiscovererFactory {
 	 * This will instantiate the given discoverer and configure it correctly.
 	 * @param discovererClass class to instantiate
 	 * @return an IDiscoverer correctly configured and ready to be used
-	 * @see ca.magic.processenactmet.discoverer.IDiscoverer
+	 * @see promota.processenactmet.discoverer.IDiscoverer
 	 */
 	public IDiscoverer createDiscoverer(java.lang.Class<? extends IDiscoverer> discovererClass) {
 		// Try to obtain the constructor for this class
@@ -254,7 +254,7 @@ public class DiscovererFactory {
 	 * positive result when asked.
 	 * @param target execution event that must be matched for the discoverer to be accepted
 	 * @return a list of discoverer IDs associated with their respective labels
-	 * @see ca.magic.processenactment.discoverer.IDiscovererMatcher
+	 * @see promota.processenactment.discoverer.IDiscovererMatcher
 	 */
 	public static Map<String,String> getAvailableDiscoverers(ExecutionEvent target) {
 		Map<String,String> result = new HashMap<>();
@@ -270,7 +270,7 @@ public class DiscovererFactory {
 	 * Create a brand new discoverer factory, with a new megamodel.
 	 * @param mlf model loader factory (if null, the default one will be taken)
 	 * @return the newly created factory
-	 * @see ca.magic.processenactment.loaders.ModelLoaderFactory
+	 * @see promota.processenactment.loaders.ModelLoaderFactory
 	 */
 	public static DiscovererFactory newFactory(ModelLoaderFactory mlf) {
 		MgMManager manager = new MgMManager();

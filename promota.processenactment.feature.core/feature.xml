@@ -1,6 +1,6 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <feature
-      id="ca.magic.processenactment.feature.core"
+      id="promota.processenactment.feature.core"
       label="Process Enactment Core"
       version="1.0.0.qualifier"
       provider-name="MAGIC">
@@ -19,7 +19,7 @@ This includes the basic engine as well as some basic loaders (Ecore, ATL and UML
    </license>
 
    <requires>
-      <import plugin="ca.magic.processenactment.megamodel" version="1.0.0" match="greaterOrEqual"/>
+      <import plugin="promota.processenactment.megamodel" version="1.0.0" match="greaterOrEqual"/>
       <import plugin="org.eclipse.equinox.registry"/>
       <import plugin="org.eclipse.osgi"/>
       <import plugin="org.eclipse.core.runtime" version="3.12.0" match="greaterOrEqual"/>
@@ -31,19 +31,19 @@ This includes the basic engine as well as some basic loaders (Ecore, ATL and UML
       <import plugin="org.eclipse.uml2.uml" version="5.2.3" match="greaterOrEqual"/>
       <import plugin="org.eclipse.equinox.common" version="3.8.0" match="greaterOrEqual"/>
       <import plugin="org.eclipse.core.resources" version="3.11.1" match="greaterOrEqual"/>
-      <import plugin="ca.magic.processenactment.discoverer" version="1.0.0" match="greaterOrEqual"/>
-      <import plugin="ca.magic.processenactment.loaders.uml" version="1.0.0" match="greaterOrEqual"/>
-      <import plugin="ca.magic.processenactment.loaders" version="1.0.0" match="greaterOrEqual"/>
-      <import plugin="ca.magic.processenactment.weave" version="1.0.0" match="greaterOrEqual"/>
-      <import plugin="ca.magic.processenactment.weave.activitydiagram" version="1.0.0" match="greaterOrEqual"/>
+      <import plugin="promota.processenactment.discoverer" version="1.0.0" match="greaterOrEqual"/>
+      <import plugin="promota.processenactment.loaders.uml" version="1.0.0" match="greaterOrEqual"/>
+      <import plugin="promota.processenactment.loaders" version="1.0.0" match="greaterOrEqual"/>
+      <import plugin="promota.processenactment.weave" version="1.0.0" match="greaterOrEqual"/>
+      <import plugin="promota.processenactment.weave.activitydiagram" version="1.0.0" match="greaterOrEqual"/>
       <import plugin="org.eclipse.ui.workbench"/>
       <import plugin="org.eclipse.jface"/>
       <import plugin="org.eclipse.papyrus.infra.core"/>
       <import plugin="org.eclipse.papyrus.infra.emf"/>
       <import plugin="org.eclipse.papyrus.infra.ui"/>
       <import plugin="org.eclipse.emf.ecore.xmi"/>
-      <import plugin="ca.magic.processenactment.enacter.core" version="1.0.0" match="greaterOrEqual"/>
-      <import plugin="ca.magic.processenactment.schedule" version="0.1.0" match="greaterOrEqual"/>
+      <import plugin="promota.processenactment.enacter.core" version="1.0.0" match="greaterOrEqual"/>
+      <import plugin="promota.processenactment.schedule" version="0.1.0" match="greaterOrEqual"/>
       <import plugin="org.eclipse.m2m.atl.common"/>
       <import plugin="org.eclipse.m2m.atl.core"/>
       <import plugin="org.eclipse.m2m.atl.core.emf"/>
@@ -53,7 +53,7 @@ This includes the basic engine as well as some basic loaders (Ecore, ATL and UML
       <import plugin="org.eclipse.debug.core"/>
       <import plugin="org.eclipse.debug.ui"/>
       <import plugin="org.eclipse.swt"/>
-      <import plugin="ca.magic.processenactment.loaders.ecore" version="1.0.0" match="greaterOrEqual"/>
+      <import plugin="promota.processenactment.loaders.ecore" version="1.0.0" match="greaterOrEqual"/>
       <import plugin="org.eclipse.m2m.atl.common" version="3.7.0" match="greaterOrEqual"/>
       <import plugin="org.eclipse.m2m.atl.core" version="3.7.0" match="greaterOrEqual"/>
       <import plugin="org.eclipse.m2m.atl.engine" version="3.7.0" match="greaterOrEqual"/>
@@ -68,133 +68,133 @@ This includes the basic engine as well as some basic loaders (Ecore, ATL and UML
    </requires>
 
    <plugin
-         id="ca.magic.processenactment.discoverer"
+         id="promota.processenactment.discoverer"
          download-size="0"
          install-size="0"
          version="0.0.0"
          unpack="false"/>
 
    <plugin
-         id="ca.magic.processenactment.discoverer.activitydiagram"
+         id="promota.processenactment.discoverer.activitydiagram"
          download-size="0"
          install-size="0"
          version="0.0.0"
          unpack="false"/>
 
    <plugin
-         id="ca.magic.processenactment.discoverer.workspace"
+         id="promota.processenactment.discoverer.workspace"
          download-size="0"
          install-size="0"
          version="0.0.0"
          unpack="false"/>
 
    <plugin
-         id="ca.magic.processenactment.enacter.core"
+         id="promota.processenactment.enacter.core"
          download-size="0"
          install-size="0"
          version="0.0.0"
          unpack="false"/>
 
    <plugin
-         id="ca.magic.processenactment.enacter.processmodel"
+         id="promota.processenactment.enacter.processmodel"
          download-size="0"
          install-size="0"
          version="0.0.0"
          unpack="false"/>
 
    <plugin
-         id="ca.magic.processenactment.enacter.processmodel.atlhandler"
+         id="promota.processenactment.enacter.processmodel.atlhandler"
          download-size="0"
          install-size="0"
          version="0.0.0"
          unpack="false"/>
 
    <plugin
-         id="ca.magic.processenactment.launcher"
+         id="promota.processenactment.launcher"
          download-size="0"
          install-size="0"
          version="0.0.0"
          unpack="false"/>
 
    <plugin
-         id="ca.magic.processenactment.loaders"
+         id="promota.processenactment.loaders"
          download-size="0"
          install-size="0"
          version="0.0.0"
          unpack="false"/>
 
    <plugin
-         id="ca.magic.processenactment.loaders.atl"
+         id="promota.processenactment.loaders.atl"
          download-size="0"
          install-size="0"
          version="0.0.0"
          unpack="false"/>
 
    <plugin
-         id="ca.magic.processenactment.loaders.ecore"
+         id="promota.processenactment.loaders.ecore"
          download-size="0"
          install-size="0"
          version="0.0.0"
          unpack="false"/>
 
    <plugin
-         id="ca.magic.processenactment.loaders.uml"
+         id="promota.processenactment.loaders.uml"
          download-size="0"
          install-size="0"
          version="0.0.0"
          unpack="false"/>
 
    <plugin
-         id="ca.magic.processenactment.logging"
+         id="promota.processenactment.logging"
          download-size="0"
          install-size="0"
          version="0.0.0"
          unpack="false"/>
 
    <plugin
-         id="ca.magic.processenactment.manager"
+         id="promota.processenactment.manager"
          download-size="0"
          install-size="0"
          version="0.0.0"
          unpack="false"/>
 
    <plugin
-         id="ca.magic.processenactment.megamodel"
+         id="promota.processenactment.megamodel"
          download-size="0"
          install-size="0"
          version="0.0.0"
          unpack="false"/>
 
    <plugin
-         id="ca.magic.processenactment.schedule"
+         id="promota.processenactment.schedule"
          download-size="0"
          install-size="0"
          version="0.0.0"
          unpack="false"/>
 
    <plugin
-         id="ca.magic.processenactment.translator.activity"
+         id="promota.processenactment.translator.activity"
          download-size="0"
          install-size="0"
          version="0.0.0"
          unpack="false"/>
 
    <plugin
-         id="ca.magic.processenactment.visualizers"
+         id="promota.processenactment.visualizers"
          download-size="0"
          install-size="0"
          version="0.0.0"
          unpack="false"/>
 
    <plugin
-         id="ca.magic.processenactment.weave"
+         id="promota.processenactment.weave"
          download-size="0"
          install-size="0"
          version="0.0.0"
          unpack="false"/>
 
    <plugin
-         id="ca.magic.processenactment.weave.activitydiagram"
+         id="promota.processenactment.weave.activitydiagram"
          download-size="0"
          install-size="0"
          version="0.0.0"

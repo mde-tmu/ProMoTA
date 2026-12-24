@@ -1,11 +1,11 @@
 /**
  */
-package ca.magic.processenactment.process.provider;
+package promota.processenactment.process.provider;
 
 
-import ca.magic.processenactment.process.Parameter;
-import ca.magic.processenactment.process.ProcessFactory;
-import ca.magic.processenactment.process.ProcessPackage;
+import promota.processenactment.process.Parameter;
+import promota.processenactment.process.ProcessFactory;
+import promota.processenactment.process.ProcessPackage;
 
 import java.util.Collection;
 import java.util.List;
@@ -27,7 +27,7 @@ import org.eclipse.emf.edit.provider.ItemProviderAdapter;
 import org.eclipse.emf.edit.provider.ViewerNotification;
 
 /**
- * This is the item provider adapter for a {@link ca.magic.processenactment.process.Parameter} object.
+ * This is the item provider adapter for a {@link promota.processenactment.process.Parameter} object.
  * <!-- begin-user-doc -->
  * <!-- end-user-doc -->
  * @generated

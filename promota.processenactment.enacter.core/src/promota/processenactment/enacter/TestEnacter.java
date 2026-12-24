@@ -4,7 +4,7 @@
  * 
  * @author Guillaume Dupont
  ******************************************************************************/
-package ca.magic.processenactment.enacter;
+package promota.processenactment.enacter;
 
 import java.io.IOException;
 import java.util.Collections;
@@ -15,13 +15,13 @@ import org.eclipse.emf.ecore.resource.ResourceSet;
 import org.eclipse.emf.ecore.resource.impl.ResourceSetImpl;
 import org.eclipse.emf.ecore.xmi.impl.XMIResourceFactoryImpl;
 
-import ca.magic.processenactment.enacter.errors.EnactmentException;
-import ca.magic.processenactment.enacter.errors.ParameterEnactmentException;
-import ca.magic.processenactment.enacter.handlers.HandlerFactoryException;
-import ca.magic.processenactment.enacter.handlers.IHandlerFactory;
-import ca.magic.processenactment.enacter.handlers.IScheduleHandler;
-import ca.magic.processenactment.enacter.handlers.ThreadedHandlerFactory;
-import ca.magic.processenactment.schedule.*;
+import promota.processenactment.enacter.errors.EnactmentException;
+import promota.processenactment.enacter.errors.ParameterEnactmentException;
+import promota.processenactment.enacter.handlers.HandlerFactoryException;
+import promota.processenactment.enacter.handlers.IHandlerFactory;
+import promota.processenactment.enacter.handlers.IScheduleHandler;
+import promota.processenactment.enacter.handlers.ThreadedHandlerFactory;
+import promota.processenactment.schedule.*;
 
 public class TestEnacter {
 	

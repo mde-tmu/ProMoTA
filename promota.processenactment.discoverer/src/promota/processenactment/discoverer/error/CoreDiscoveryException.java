@@ -4,7 +4,7 @@
  * 
  * @author Guillaume Dupont
  ******************************************************************************/
-package ca.magic.processenactment.discoverer.error;
+package promota.processenactment.discoverer.error;
 
 /**
  * A wrapper for CoreException as a discovery exception.

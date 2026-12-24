@@ -4,13 +4,13 @@
  * 
  * @author Guillaume Dupont
  ******************************************************************************/
-package ca.magic.processenactment.enacter.handlers;
+package promota.processenactment.enacter.handlers;
 
-import ca.magic.processenactment.schedule.Schedule;
+import promota.processenactment.schedule.Schedule;
 
 /**
  * Interface for a handler factory that can be used by the SequentialTokenEnacter class.
- * @see ca.magic.processenactment.enacter.SequentialTokenEnacter
+ * @see promota.processenactment.enacter.SequentialTokenEnacter
  */
 public interface IHandlerFactory {
 	/**
@@ -26,7 +26,7 @@ public interface IHandlerFactory {
 	 * @param handlerId ID of the handler for which to retrieve a ScheduleHandler
 	 * @return the corresponding IScheduleHandler
 	 * @throws HandlerFactoryException
-	 * @see ca.magic.processenactment.enacter.handlers.IScheduleHandler
+	 * @see promota.processenactment.enacter.handlers.IScheduleHandler
 	 */
 	IScheduleHandler get(String handlerId) throws HandlerFactoryException;
 }

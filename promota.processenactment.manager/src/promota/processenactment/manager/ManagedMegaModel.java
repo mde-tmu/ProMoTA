@@ -4,7 +4,7 @@
  * 
  * @author Guillaume Dupont
  ******************************************************************************/
-package ca.magic.processenactment.manager;
+package promota.processenactment.manager;
 
 import java.io.File;
 import java.io.IOException;
@@ -25,20 +25,20 @@ import org.eclipse.core.runtime.SubMonitor;
 import org.eclipse.jface.dialogs.MessageDialog;
 import org.eclipse.swt.widgets.Display;
 
-import ca.magic.processenactment.MgM.MgMManager;
-import ca.magic.processenactment.MgM.WeavingModel;
-import ca.magic.processenactment.discoverer.DiscovererFactory;
-import ca.magic.processenactment.discoverer.IDiscoverer;
-import ca.magic.processenactment.discoverer.ILoggable;
-import ca.magic.processenactment.discoverer.ILoggable.MessageType;
-import ca.magic.processenactment.discoverer.IProcessModelDiscoverer;
-import ca.magic.processenactment.discoverer.error.DiscoveryException;
-import ca.magic.processenactment.loaders.ModelLoaderException;
-import ca.magic.processenactment.loaders.ModelLoaderFactory;
-import ca.magic.processenactment.manager.activator.Activator;
-import ca.magic.processenactment.manager.utils.FileUtils;
-import ca.magic.processenactment.visualizers.MgM2Dot;
-import ca.magic.processenactment.weave.IWeaver;
+import promota.processenactment.MgM.MgMManager;
+import promota.processenactment.MgM.WeavingModel;
+import promota.processenactment.discoverer.DiscovererFactory;
+import promota.processenactment.discoverer.IDiscoverer;
+import promota.processenactment.discoverer.ILoggable;
+import promota.processenactment.discoverer.ILoggable.MessageType;
+import promota.processenactment.discoverer.IProcessModelDiscoverer;
+import promota.processenactment.discoverer.error.DiscoveryException;
+import promota.processenactment.loaders.ModelLoaderException;
+import promota.processenactment.loaders.ModelLoaderFactory;
+import promota.processenactment.manager.activator.Activator;
+import promota.processenactment.manager.utils.FileUtils;
+import promota.processenactment.visualizers.MgM2Dot;
+import promota.processenactment.weave.IWeaver;
 
 /**
  * Class representing a megamodel managed by the plug-in.

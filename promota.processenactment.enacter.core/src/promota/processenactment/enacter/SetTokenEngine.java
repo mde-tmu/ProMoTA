@@ -4,13 +4,13 @@
  * 
  * @author Guillaume Dupont
  ******************************************************************************/
-package ca.magic.processenactment.enacter;
+package promota.processenactment.enacter;
 
 import java.util.Collection;
 import java.util.HashSet;
 import java.util.Set;
 
-import ca.magic.processenactment.schedule.Node;
+import promota.processenactment.schedule.Node;
 
 /**
  * A simple set based token engine.

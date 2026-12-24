@@ -4,7 +4,7 @@
  * 
  * @author Guillaume Dupont
  ******************************************************************************/
-package ca.magic.processenactment.loaders;
+package promota.processenactment.loaders;
 
 import java.util.ArrayList;
 import java.util.List;
@@ -13,10 +13,10 @@ import org.eclipse.emf.common.util.URI;
 import org.eclipse.emf.ecore.resource.ResourceSet;
 import org.eclipse.emf.ecore.resource.impl.ResourceSetImpl;
 
-import ca.magic.processenactment.MgM.MetaModel;
-import ca.magic.processenactment.MgM.MgMManager;
-import ca.magic.processenactment.loaders.extensions.ExtensionReader;
-import ca.magic.processenactment.loaders.extensions.ExtensionReader.ExtensionReaderException;
+import promota.processenactment.MgM.MetaModel;
+import promota.processenactment.MgM.MgMManager;
+import promota.processenactment.loaders.extensions.ExtensionReader;
+import promota.processenactment.loaders.extensions.ExtensionReader.ExtensionReaderException;
 
 /**
  * Factory for managing, instantiating and configuring model loaders.

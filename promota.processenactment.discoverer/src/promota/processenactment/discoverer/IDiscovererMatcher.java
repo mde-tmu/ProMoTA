@@ -4,7 +4,7 @@
  * 
  * @author Guillaume Dupont
  ******************************************************************************/
-package ca.magic.processenactment.discoverer;
+package promota.processenactment.discoverer;
 
 import org.eclipse.core.commands.ExecutionEvent;
 

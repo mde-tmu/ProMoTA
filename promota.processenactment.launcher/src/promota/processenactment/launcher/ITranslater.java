@@ -4,14 +4,14 @@
  * 
  * @author Guillaume Dupont
  ******************************************************************************/
-package ca.magic.processenactment.launcher;
+package promota.processenactment.launcher;
 
 import org.eclipse.core.runtime.IProgressMonitor;
 
-import ca.magic.processenactment.MgM.MgMManager;
-import ca.magic.processenactment.MgM.ProcessModel;
-import ca.magic.processenactment.enacter.processmodel.handlers.ProcessModelHandlerFactory;
-import ca.magic.processenactment.schedule.Schedule;
+import promota.processenactment.MgM.MgMManager;
+import promota.processenactment.MgM.ProcessModel;
+import promota.processenactment.enacter.processmodel.handlers.ProcessModelHandlerFactory;
+import promota.processenactment.schedule.Schedule;
 
 /**
  * Interface of a translater, ie: the process that transforms a process model into a Schedule.

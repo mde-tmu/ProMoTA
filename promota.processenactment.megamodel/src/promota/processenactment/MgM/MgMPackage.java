@@ -6,7 +6,7 @@
  ******************************************************************************/
 /**
  */
-package ca.magic.processenactment.MgM;
+package promota.processenactment.MgM;
 
 import org.eclipse.emf.ecore.EAttribute;
 import org.eclipse.emf.ecore.EClass;
@@ -28,7 +28,7 @@ import org.eclipse.emf.ecore.EReference;
  *   <li>and each data type</li>
  * </ul>
  * <!-- end-user-doc -->
- * @see ca.magic.processenactment.MgM.MgMFactory
+ * @see promota.processenactment.MgM.MgMFactory
  * @model kind="package"
  *        annotation="http://www.eclipse.org/emf/2002/Ecore invocationDelegates='http://www.eclipse.org/emf/2002/Ecore/OCL/Pivot' settingDelegates='http://www.eclipse.org/emf/2002/Ecore/OCL/Pivot' validationDelegates='http://www.eclipse.org/emf/2002/Ecore/OCL/Pivot'"
  * @generated
@@ -64,14 +64,14 @@ public interface MgMPackage extends EPackage {
 	 * <!-- end-user-doc -->
 	 * @generated
 	 */
-	MgMPackage eINSTANCE = ca.magic.processenactment.MgM.impl.MgMPackageImpl.init();
+	MgMPackage eINSTANCE = promota.processenactment.MgM.impl.MgMPackageImpl.init();
 
 	/**
-	 * The meta object id for the '{@link ca.magic.processenactment.MgM.impl.OriginImpl <em>Origin</em>}' class.
+	 * The meta object id for the '{@link promota.processenactment.MgM.impl.OriginImpl <em>Origin</em>}' class.
 	 * <!-- begin-user-doc -->
 	 * <!-- end-user-doc -->
-	 * @see ca.magic.processenactment.MgM.impl.OriginImpl
-	 * @see ca.magic.processenactment.MgM.impl.MgMPackageImpl#getOrigin()
+	 * @see promota.processenactment.MgM.impl.OriginImpl
+	 * @see promota.processenactment.MgM.impl.MgMPackageImpl#getOrigin()
 	 * @generated
 	 */
 	int ORIGIN = 0;
@@ -104,11 +104,11 @@ public interface MgMPackage extends EPackage {
 	int ORIGIN_OPERATION_COUNT = 0;
 
 	/**
-	 * The meta object id for the '{@link ca.magic.processenactment.MgM.impl.UnknownImpl <em>Unknown</em>}' class.
+	 * The meta object id for the '{@link promota.processenactment.MgM.impl.UnknownImpl <em>Unknown</em>}' class.
 	 * <!-- begin-user-doc -->
 	 * <!-- end-user-doc -->
-	 * @see ca.magic.processenactment.MgM.impl.UnknownImpl
-	 * @see ca.magic.processenactment.MgM.impl.MgMPackageImpl#getUnknown()
+	 * @see promota.processenactment.MgM.impl.UnknownImpl
+	 * @see promota.processenactment.MgM.impl.MgMPackageImpl#getUnknown()
 	 * @generated
 	 */
 	int UNKNOWN = 1;
@@ -141,11 +141,11 @@ public interface MgMPackage extends EPackage {
 	int UNKNOWN_OPERATION_COUNT = ORIGIN_OPERATION_COUNT + 0;
 
 	/**
-	 * The meta object id for the '{@link ca.magic.processenactment.MgM.impl.UserProvidedImpl <em>User Provided</em>}' class.
+	 * The meta object id for the '{@link promota.processenactment.MgM.impl.UserProvidedImpl <em>User Provided</em>}' class.
 	 * <!-- begin-user-doc -->
 	 * <!-- end-user-doc -->
-	 * @see ca.magic.processenactment.MgM.impl.UserProvidedImpl
-	 * @see ca.magic.processenactment.MgM.impl.MgMPackageImpl#getUserProvided()
+	 * @see promota.processenactment.MgM.impl.UserProvidedImpl
+	 * @see promota.processenactment.MgM.impl.MgMPackageImpl#getUserProvided()
 	 * @generated
 	 */
 	int USER_PROVIDED = 2;
@@ -178,11 +178,11 @@ public interface MgMPackage extends EPackage {
 	int USER_PROVIDED_OPERATION_COUNT = ORIGIN_OPERATION_COUNT + 0;
 
 	/**
-	 * The meta object id for the '{@link ca.magic.processenactment.MgM.impl.DerivedImpl <em>Derived</em>}' class.
+	 * The meta object id for the '{@link promota.processenactment.MgM.impl.DerivedImpl <em>Derived</em>}' class.
 	 * <!-- begin-user-doc -->
 	 * <!-- end-user-doc -->
-	 * @see ca.magic.processenactment.MgM.impl.DerivedImpl
-	 * @see ca.magic.processenactment.MgM.impl.MgMPackageImpl#getDerived()
+	 * @see promota.processenactment.MgM.impl.DerivedImpl
+	 * @see promota.processenactment.MgM.impl.MgMPackageImpl#getDerived()
 	 * @generated
 	 */
 	int DERIVED = 3;
@@ -215,11 +215,11 @@ public interface MgMPackage extends EPackage {
 	int DERIVED_OPERATION_COUNT = ORIGIN_OPERATION_COUNT + 0;
 
 	/**
-	 * The meta object id for the '{@link ca.magic.processenactment.MgM.impl.TransformationResultImpl <em>Transformation Result</em>}' class.
+	 * The meta object id for the '{@link promota.processenactment.MgM.impl.TransformationResultImpl <em>Transformation Result</em>}' class.
 	 * <!-- begin-user-doc -->
 	 * <!-- end-user-doc -->
-	 * @see ca.magic.processenactment.MgM.impl.TransformationResultImpl
-	 * @see ca.magic.processenactment.MgM.impl.MgMPackageImpl#getTransformationResult()
+	 * @see promota.processenactment.MgM.impl.TransformationResultImpl
+	 * @see promota.processenactment.MgM.impl.MgMPackageImpl#getTransformationResult()
 	 * @generated
 	 */
 	int TRANSFORMATION_RESULT = 4;
@@ -279,11 +279,11 @@ public interface MgMPackage extends EPackage {
 	int TRANSFORMATION_RESULT_OPERATION_COUNT = DERIVED_OPERATION_COUNT + 0;
 
 	/**
-	 * The meta object id for the '{@link ca.magic.processenactment.MgM.impl.DiscoveredImpl <em>Discovered</em>}' class.
+	 * The meta object id for the '{@link promota.processenactment.MgM.impl.DiscoveredImpl <em>Discovered</em>}' class.
 	 * <!-- begin-user-doc -->
 	 * <!-- end-user-doc -->
-	 * @see ca.magic.processenactment.MgM.impl.DiscoveredImpl
-	 * @see ca.magic.processenactment.MgM.impl.MgMPackageImpl#getDiscovered()
+	 * @see promota.processenactment.MgM.impl.DiscoveredImpl
+	 * @see promota.processenactment.MgM.impl.MgMPackageImpl#getDiscovered()
 	 * @generated
 	 */
 	int DISCOVERED = 5;
@@ -316,11 +316,11 @@ public interface MgMPackage extends EPackage {
 	int DISCOVERED_OPERATION_COUNT = DERIVED_OPERATION_COUNT + 0;
 
 	/**
-	 * The meta object id for the '{@link ca.magic.processenactment.MgM.impl.ResourceImpl <em>Resource</em>}' class.
+	 * The meta object id for the '{@link promota.processenactment.MgM.impl.ResourceImpl <em>Resource</em>}' class.
 	 * <!-- begin-user-doc -->
 	 * <!-- end-user-doc -->
-	 * @see ca.magic.processenactment.MgM.impl.ResourceImpl
-	 * @see ca.magic.processenactment.MgM.impl.MgMPackageImpl#getResource()
+	 * @see promota.processenactment.MgM.impl.ResourceImpl
+	 * @see promota.processenactment.MgM.impl.MgMPackageImpl#getResource()
 	 * @generated
 	 */
 	int RESOURCE = 6;
@@ -416,11 +416,11 @@ public interface MgMPackage extends EPackage {
 	int RESOURCE_OPERATION_COUNT = 1;
 
 	/**
-	 * The meta object id for the '{@link ca.magic.processenactment.MgM.impl.MetaDataImpl <em>Meta Data</em>}' class.
+	 * The meta object id for the '{@link promota.processenactment.MgM.impl.MetaDataImpl <em>Meta Data</em>}' class.
 	 * <!-- begin-user-doc -->
 	 * <!-- end-user-doc -->
-	 * @see ca.magic.processenactment.MgM.impl.MetaDataImpl
-	 * @see ca.magic.processenactment.MgM.impl.MgMPackageImpl#getMetaData()
+	 * @see promota.processenactment.MgM.impl.MetaDataImpl
+	 * @see promota.processenactment.MgM.impl.MgMPackageImpl#getMetaData()
 	 * @generated
 	 */
 	int META_DATA = 7;
@@ -471,11 +471,11 @@ public interface MgMPackage extends EPackage {
 	int META_DATA_OPERATION_COUNT = 0;
 
 	/**
-	 * The meta object id for the '{@link ca.magic.processenactment.MgM.impl.MegaModelImpl <em>Mega Model</em>}' class.
+	 * The meta object id for the '{@link promota.processenactment.MgM.impl.MegaModelImpl <em>Mega Model</em>}' class.
 	 * <!-- begin-user-doc -->
 	 * <!-- end-user-doc -->
-	 * @see ca.magic.processenactment.MgM.impl.MegaModelImpl
-	 * @see ca.magic.processenactment.MgM.impl.MgMPackageImpl#getMegaModel()
+	 * @see promota.processenactment.MgM.impl.MegaModelImpl
+	 * @see promota.processenactment.MgM.impl.MgMPackageImpl#getMegaModel()
 	 * @generated
 	 */
 	int MEGA_MODEL = 8;
@@ -526,11 +526,11 @@ public interface MgMPackage extends EPackage {
 	int MEGA_MODEL_OPERATION_COUNT = 1;
 
 	/**
-	 * The meta object id for the '{@link ca.magic.processenactment.MgM.impl.HistoryImpl <em>History</em>}' class.
+	 * The meta object id for the '{@link promota.processenactment.MgM.impl.HistoryImpl <em>History</em>}' class.
 	 * <!-- begin-user-doc -->
 	 * <!-- end-user-doc -->
-	 * @see ca.magic.processenactment.MgM.impl.HistoryImpl
-	 * @see ca.magic.processenactment.MgM.impl.MgMPackageImpl#getHistory()
+	 * @see promota.processenactment.MgM.impl.HistoryImpl
+	 * @see promota.processenactment.MgM.impl.MgMPackageImpl#getHistory()
 	 * @generated
 	 */
 	int HISTORY = 9;
@@ -581,11 +581,11 @@ public interface MgMPackage extends EPackage {
 	int HISTORY_OPERATION_COUNT = 1;
 
 	/**
-	 * The meta object id for the '{@link ca.magic.processenactment.MgM.impl.ModelImpl <em>Model</em>}' class.
+	 * The meta object id for the '{@link promota.processenactment.MgM.impl.ModelImpl <em>Model</em>}' class.
 	 * <!-- begin-user-doc -->
 	 * <!-- end-user-doc -->
-	 * @see ca.magic.processenactment.MgM.impl.ModelImpl
-	 * @see ca.magic.processenactment.MgM.impl.MgMPackageImpl#getModel()
+	 * @see promota.processenactment.MgM.impl.ModelImpl
+	 * @see promota.processenactment.MgM.impl.MgMPackageImpl#getModel()
 	 * @generated
 	 */
 	int MODEL = 11;
@@ -690,11 +690,11 @@ public interface MgMPackage extends EPackage {
 	int MODEL_OPERATION_COUNT = RESOURCE_OPERATION_COUNT + 0;
 
 	/**
-	 * The meta object id for the '{@link ca.magic.processenactment.MgM.impl.TransformationImpl <em>Transformation</em>}' class.
+	 * The meta object id for the '{@link promota.processenactment.MgM.impl.TransformationImpl <em>Transformation</em>}' class.
 	 * <!-- begin-user-doc -->
 	 * <!-- end-user-doc -->
-	 * @see ca.magic.processenactment.MgM.impl.TransformationImpl
-	 * @see ca.magic.processenactment.MgM.impl.MgMPackageImpl#getTransformation()
+	 * @see promota.processenactment.MgM.impl.TransformationImpl
+	 * @see promota.processenactment.MgM.impl.MgMPackageImpl#getTransformation()
 	 * @generated
 	 */
 	int TRANSFORMATION = 10;
@@ -826,11 +826,11 @@ public interface MgMPackage extends EPackage {
 	int TRANSFORMATION_OPERATION_COUNT = MODEL_OPERATION_COUNT + 1;
 
 	/**
-	 * The meta object id for the '{@link ca.magic.processenactment.MgM.impl.UMLModelImpl <em>UML Model</em>}' class.
+	 * The meta object id for the '{@link promota.processenactment.MgM.impl.UMLModelImpl <em>UML Model</em>}' class.
 	 * <!-- begin-user-doc -->
 	 * <!-- end-user-doc -->
-	 * @see ca.magic.processenactment.MgM.impl.UMLModelImpl
-	 * @see ca.magic.processenactment.MgM.impl.MgMPackageImpl#getUMLModel()
+	 * @see promota.processenactment.MgM.impl.UMLModelImpl
+	 * @see promota.processenactment.MgM.impl.MgMPackageImpl#getUMLModel()
 	 * @generated
 	 */
 	int UML_MODEL = 12;
@@ -944,11 +944,11 @@ public interface MgMPackage extends EPackage {
 	int UML_MODEL_OPERATION_COUNT = MODEL_OPERATION_COUNT + 0;
 
 	/**
-	 * The meta object id for the '{@link ca.magic.processenactment.MgM.impl.MetaModelImpl <em>Meta Model</em>}' class.
+	 * The meta object id for the '{@link promota.processenactment.MgM.impl.MetaModelImpl <em>Meta Model</em>}' class.
 	 * <!-- begin-user-doc -->
 	 * <!-- end-user-doc -->
-	 * @see ca.magic.processenactment.MgM.impl.MetaModelImpl
-	 * @see ca.magic.processenactment.MgM.impl.MgMPackageImpl#getMetaModel()
+	 * @see promota.processenactment.MgM.impl.MetaModelImpl
+	 * @see promota.processenactment.MgM.impl.MgMPackageImpl#getMetaModel()
 	 * @generated
 	 */
 	int META_MODEL = 13;
@@ -1062,11 +1062,11 @@ public interface MgMPackage extends EPackage {
 	int META_MODEL_OPERATION_COUNT = MODEL_OPERATION_COUNT + 0;
 
 	/**
-	 * The meta object id for the '{@link ca.magic.processenactment.MgM.impl.ProfileImpl <em>Profile</em>}' class.
+	 * The meta object id for the '{@link promota.processenactment.MgM.impl.ProfileImpl <em>Profile</em>}' class.
 	 * <!-- begin-user-doc -->
 	 * <!-- end-user-doc -->
-	 * @see ca.magic.processenactment.MgM.impl.ProfileImpl
-	 * @see ca.magic.processenactment.MgM.impl.MgMPackageImpl#getProfile()
+	 * @see promota.processenactment.MgM.impl.ProfileImpl
+	 * @see promota.processenactment.MgM.impl.MgMPackageImpl#getProfile()
 	 * @generated
 	 */
 	int PROFILE = 14;
@@ -1198,11 +1198,11 @@ public interface MgMPackage extends EPackage {
 	int PROFILE_OPERATION_COUNT = META_MODEL_OPERATION_COUNT + 0;
 
 	/**
-	 * The meta object id for the '{@link ca.magic.processenactment.MgM.impl.ProcessModelImpl <em>Process Model</em>}' class.
+	 * The meta object id for the '{@link promota.processenactment.MgM.impl.ProcessModelImpl <em>Process Model</em>}' class.
 	 * <!-- begin-user-doc -->
 	 * <!-- end-user-doc -->
-	 * @see ca.magic.processenactment.MgM.impl.ProcessModelImpl
-	 * @see ca.magic.processenactment.MgM.impl.MgMPackageImpl#getProcessModel()
+	 * @see promota.processenactment.MgM.impl.ProcessModelImpl
+	 * @see promota.processenactment.MgM.impl.MgMPackageImpl#getProcessModel()
 	 * @generated
 	 */
 	int PROCESS_MODEL = 15;
@@ -1316,11 +1316,11 @@ public interface MgMPackage extends EPackage {
 	int PROCESS_MODEL_OPERATION_COUNT = MODEL_OPERATION_COUNT + 0;
 
 	/**
-	 * The meta object id for the '{@link ca.magic.processenactment.MgM.impl.WeavingModelImpl <em>Weaving Model</em>}' class.
+	 * The meta object id for the '{@link promota.processenactment.MgM.impl.WeavingModelImpl <em>Weaving Model</em>}' class.
 	 * <!-- begin-user-doc -->
 	 * <!-- end-user-doc -->
-	 * @see ca.magic.processenactment.MgM.impl.WeavingModelImpl
-	 * @see ca.magic.processenactment.MgM.impl.MgMPackageImpl#getWeavingModel()
+	 * @see promota.processenactment.MgM.impl.WeavingModelImpl
+	 * @see promota.processenactment.MgM.impl.MgMPackageImpl#getWeavingModel()
 	 * @generated
 	 */
 	int WEAVING_MODEL = 16;
@@ -1425,11 +1425,11 @@ public interface MgMPackage extends EPackage {
 	int WEAVING_MODEL_OPERATION_COUNT = MODEL_OPERATION_COUNT + 0;
 
 	/**
-	 * The meta object id for the '{@link ca.magic.processenactment.MgM.impl.TransformationInOutImpl <em>Transformation In Out</em>}' class.
+	 * The meta object id for the '{@link promota.processenactment.MgM.impl.TransformationInOutImpl <em>Transformation In Out</em>}' class.
 	 * <!-- begin-user-doc -->
 	 * <!-- end-user-doc -->
-	 * @see ca.magic.processenactment.MgM.impl.TransformationInOutImpl
-	 * @see ca.magic.processenactment.MgM.impl.MgMPackageImpl#getTransformationInOut()
+	 * @see promota.processenactment.MgM.impl.TransformationInOutImpl
+	 * @see promota.processenactment.MgM.impl.MgMPackageImpl#getTransformationInOut()
 	 * @generated
 	 */
 	int TRANSFORMATION_IN_OUT = 17;
@@ -1507,11 +1507,11 @@ public interface MgMPackage extends EPackage {
 	int TRANSFORMATION_IN_OUT_OPERATION_COUNT = 0;
 
 	/**
-	 * The meta object id for the '{@link ca.magic.processenactment.MgM.impl.TransformationConfigurationImpl <em>Transformation Configuration</em>}' class.
+	 * The meta object id for the '{@link promota.processenactment.MgM.impl.TransformationConfigurationImpl <em>Transformation Configuration</em>}' class.
 	 * <!-- begin-user-doc -->
 	 * <!-- end-user-doc -->
-	 * @see ca.magic.processenactment.MgM.impl.TransformationConfigurationImpl
-	 * @see ca.magic.processenactment.MgM.impl.MgMPackageImpl#getTransformationConfiguration()
+	 * @see promota.processenactment.MgM.impl.TransformationConfigurationImpl
+	 * @see promota.processenactment.MgM.impl.MgMPackageImpl#getTransformationConfiguration()
 	 * @generated
 	 */
 	int TRANSFORMATION_CONFIGURATION = 18;
@@ -1553,11 +1553,11 @@ public interface MgMPackage extends EPackage {
 	int TRANSFORMATION_CONFIGURATION_OPERATION_COUNT = 0;
 
 	/**
-	 * The meta object id for the '{@link ca.magic.processenactment.MgM.impl.TransformationExecutionImpl <em>Transformation Execution</em>}' class.
+	 * The meta object id for the '{@link promota.processenactment.MgM.impl.TransformationExecutionImpl <em>Transformation Execution</em>}' class.
 	 * <!-- begin-user-doc -->
 	 * <!-- end-user-doc -->
-	 * @see ca.magic.processenactment.MgM.impl.TransformationExecutionImpl
-	 * @see ca.magic.processenactment.MgM.impl.MgMPackageImpl#getTransformationExecution()
+	 * @see promota.processenactment.MgM.impl.TransformationExecutionImpl
+	 * @see promota.processenactment.MgM.impl.MgMPackageImpl#getTransformationExecution()
 	 * @generated
 	 */
 	int TRANSFORMATION_EXECUTION = 19;
@@ -1599,11 +1599,11 @@ public interface MgMPackage extends EPackage {
 	int TRANSFORMATION_EXECUTION_OPERATION_COUNT = 0;
 
 	/**
-	 * The meta object id for the '{@link ca.magic.processenactment.MgM.Direction <em>Direction</em>}' enum.
+	 * The meta object id for the '{@link promota.processenactment.MgM.Direction <em>Direction</em>}' enum.
 	 * <!-- begin-user-doc -->
 	 * <!-- end-user-doc -->
-	 * @see ca.magic.processenactment.MgM.Direction
-	 * @see ca.magic.processenactment.MgM.impl.MgMPackageImpl#getDirection()
+	 * @see promota.processenactment.MgM.Direction
+	 * @see promota.processenactment.MgM.impl.MgMPackageImpl#getDirection()
 	 * @generated
 	 */
 	int DIRECTION = 20;
@@ -1613,7 +1613,7 @@ public interface MgMPackage extends EPackage {
 	 * <!-- begin-user-doc -->
 	 * <!-- end-user-doc -->
 	 * @see org.eclipse.emf.common.util.URI
-	 * @see ca.magic.processenactment.MgM.impl.MgMPackageImpl#getURI()
+	 * @see promota.processenactment.MgM.impl.MgMPackageImpl#getURI()
 	 * @generated
 	 */
 	int URI = 21;
@@ -1623,644 +1623,644 @@ public interface MgMPackage extends EPackage {
 	 * The meta object id for the '<em>Timestamp</em>' data type.
 	 * <!-- begin-user-doc -->
 	 * <!-- end-user-doc -->
-	 * @see ca.magic.processenactment.MgM.Timestamp
-	 * @see ca.magic.processenactment.MgM.impl.MgMPackageImpl#getTimestamp()
+	 * @see promota.processenactment.MgM.Timestamp
+	 * @see promota.processenactment.MgM.impl.MgMPackageImpl#getTimestamp()
 	 * @generated
 	 */
 	int TIMESTAMP = 22;
 
 
 	/**
-	 * Returns the meta object for class '{@link ca.magic.processenactment.MgM.Origin <em>Origin</em>}'.
+	 * Returns the meta object for class '{@link promota.processenactment.MgM.Origin <em>Origin</em>}'.
 	 * <!-- begin-user-doc -->
 	 * <!-- end-user-doc -->
 	 * @return the meta object for class '<em>Origin</em>'.
-	 * @see ca.magic.processenactment.MgM.Origin
+	 * @see promota.processenactment.MgM.Origin
 	 * @generated
 	 */
 	EClass getOrigin();
 
 	/**
-	 * Returns the meta object for the container reference '{@link ca.magic.processenactment.MgM.Origin#getOf <em>Of</em>}'.
+	 * Returns the meta object for the container reference '{@link promota.processenactment.MgM.Origin#getOf <em>Of</em>}'.
 	 * <!-- begin-user-doc -->
 	 * <!-- end-user-doc -->
 	 * @return the meta object for the container reference '<em>Of</em>'.
-	 * @see ca.magic.processenactment.MgM.Origin#getOf()
+	 * @see promota.processenactment.MgM.Origin#getOf()
 	 * @see #getOrigin()
 	 * @generated
 	 */
 	EReference getOrigin_Of();
 
 	/**
-	 * Returns the meta object for class '{@link ca.magic.processenactment.MgM.Unknown <em>Unknown</em>}'.
+	 * Returns the meta object for class '{@link promota.processenactment.MgM.Unknown <em>Unknown</em>}'.
 	 * <!-- begin-user-doc -->
 	 * <!-- end-user-doc -->
 	 * @return the meta object for class '<em>Unknown</em>'.
-	 * @see ca.magic.processenactment.MgM.Unknown
+	 * @see promota.processenactment.MgM.Unknown
 	 * @generated
 	 */
 	EClass getUnknown();
 
 	/**
-	 * Returns the meta object for class '{@link ca.magic.processenactment.MgM.UserProvided <em>User Provided</em>}'.
+	 * Returns the meta object for class '{@link promota.processenactment.MgM.UserProvided <em>User Provided</em>}'.
 	 * <!-- begin-user-doc -->
 	 * <!-- end-user-doc -->
 	 * @return the meta object for class '<em>User Provided</em>'.
-	 * @see ca.magic.processenactment.MgM.UserProvided
+	 * @see promota.processenactment.MgM.UserProvided
 	 * @generated
 	 */
 	EClass getUserProvided();
 
 	/**
-	 * Returns the meta object for class '{@link ca.magic.processenactment.MgM.Derived <em>Derived</em>}'.
+	 * Returns the meta object for class '{@link promota.processenactment.MgM.Derived <em>Derived</em>}'.
 	 * <!-- begin-user-doc -->
 	 * <!-- end-user-doc -->
 	 * @return the meta object for class '<em>Derived</em>'.
-	 * @see ca.magic.processenactment.MgM.Derived
+	 * @see promota.processenactment.MgM.Derived
 	 * @generated
 	 */
 	EClass getDerived();
 
 	/**
-	 * Returns the meta object for class '{@link ca.magic.processenactment.MgM.TransformationResult <em>Transformation Result</em>}'.
+	 * Returns the meta object for class '{@link promota.processenactment.MgM.TransformationResult <em>Transformation Result</em>}'.
 	 * <!-- begin-user-doc -->
 	 * <!-- end-user-doc -->
 	 * @return the meta object for class '<em>Transformation Result</em>'.
-	 * @see ca.magic.processenactment.MgM.TransformationResult
+	 * @see promota.processenactment.MgM.TransformationResult
 	 * @generated
 	 */
 	EClass getTransformationResult();
 
 	/**
-	 * Returns the meta object for the reference '{@link ca.magic.processenactment.MgM.TransformationResult#getTransformation <em>Transformation</em>}'.
+	 * Returns the meta object for the reference '{@link promota.processenactment.MgM.TransformationResult#getTransformation <em>Transformation</em>}'.
 	 * <!-- begin-user-doc -->
 	 * <!-- end-user-doc -->
 	 * @return the meta object for the reference '<em>Transformation</em>'.
-	 * @see ca.magic.processenactment.MgM.TransformationResult#getTransformation()
+	 * @see promota.processenactment.MgM.TransformationResult#getTransformation()
 	 * @see #getTransformationResult()
 	 * @generated
 	 */
 	EReference getTransformationResult_Transformation();
 
 	/**
-	 * Returns the meta object for the reference '{@link ca.magic.processenactment.MgM.TransformationResult#getConfiguration <em>Configuration</em>}'.
+	 * Returns the meta object for the reference '{@link promota.processenactment.MgM.TransformationResult#getConfiguration <em>Configuration</em>}'.
 	 * <!-- begin-user-doc -->
 	 * <!-- end-user-doc -->
 	 * @return the meta object for the reference '<em>Configuration</em>'.
-	 * @see ca.magic.processenactment.MgM.TransformationResult#getConfiguration()
+	 * @see promota.processenactment.MgM.TransformationResult#getConfiguration()
 	 * @see #getTransformationResult()
 	 * @generated
 	 */
 	EReference getTransformationResult_Configuration();
 
 	/**
-	 * Returns the meta object for the reference '{@link ca.magic.processenactment.MgM.TransformationResult#getExecution <em>Execution</em>}'.
+	 * Returns the meta object for the reference '{@link promota.processenactment.MgM.TransformationResult#getExecution <em>Execution</em>}'.
 	 * <!-- begin-user-doc -->
 	 * <!-- end-user-doc -->
 	 * @return the meta object for the reference '<em>Execution</em>'.
-	 * @see ca.magic.processenactment.MgM.TransformationResult#getExecution()
+	 * @see promota.processenactment.MgM.TransformationResult#getExecution()
 	 * @see #getTransformationResult()
 	 * @generated
 	 */
 	EReference getTransformationResult_Execution();
 
 	/**
-	 * Returns the meta object for class '{@link ca.magic.processenactment.MgM.Discovered <em>Discovered</em>}'.
+	 * Returns the meta object for class '{@link promota.processenactment.MgM.Discovered <em>Discovered</em>}'.
 	 * <!-- begin-user-doc -->
 	 * <!-- end-user-doc -->
 	 * @return the meta object for class '<em>Discovered</em>'.
-	 * @see ca.magic.processenactment.MgM.Discovered
+	 * @see promota.processenactment.MgM.Discovered
 	 * @generated
 	 */
 	EClass getDiscovered();
 
 	/**
-	 * Returns the meta object for class '{@link ca.magic.processenactment.MgM.Resource <em>Resource</em>}'.
+	 * Returns the meta object for class '{@link promota.processenactment.MgM.Resource <em>Resource</em>}'.
 	 * <!-- begin-user-doc -->
 	 * <!-- end-user-doc -->
 	 * @return the meta object for class '<em>Resource</em>'.
-	 * @see ca.magic.processenactment.MgM.Resource
+	 * @see promota.processenactment.MgM.Resource
 	 * @generated
 	 */
 	EClass getResource();
 
 	/**
-	 * Returns the meta object for the attribute '{@link ca.magic.processenactment.MgM.Resource#getName <em>Name</em>}'.
+	 * Returns the meta object for the attribute '{@link promota.processenactment.MgM.Resource#getName <em>Name</em>}'.
 	 * <!-- begin-user-doc -->
 	 * <!-- end-user-doc -->
 	 * @return the meta object for the attribute '<em>Name</em>'.
-	 * @see ca.magic.processenactment.MgM.Resource#getName()
+	 * @see promota.processenactment.MgM.Resource#getName()
 	 * @see #getResource()
 	 * @generated
 	 */
 	EAttribute getResource_Name();
 
 	/**
-	 * Returns the meta object for the attribute '{@link ca.magic.processenactment.MgM.Resource#getUri <em>Uri</em>}'.
+	 * Returns the meta object for the attribute '{@link promota.processenactment.MgM.Resource#getUri <em>Uri</em>}'.
 	 * <!-- begin-user-doc -->
 	 * <!-- end-user-doc -->
 	 * @return the meta object for the attribute '<em>Uri</em>'.
-	 * @see ca.magic.processenactment.MgM.Resource#getUri()
+	 * @see promota.processenactment.MgM.Resource#getUri()
 	 * @see #getResource()
 	 * @generated
 	 */
 	EAttribute getResource_Uri();
 
 	/**
-	 * Returns the meta object for the containment reference '{@link ca.magic.processenactment.MgM.Resource#getOrigin <em>Origin</em>}'.
+	 * Returns the meta object for the containment reference '{@link promota.processenactment.MgM.Resource#getOrigin <em>Origin</em>}'.
 	 * <!-- begin-user-doc -->
 	 * <!-- end-user-doc -->
 	 * @return the meta object for the containment reference '<em>Origin</em>'.
-	 * @see ca.magic.processenactment.MgM.Resource#getOrigin()
+	 * @see promota.processenactment.MgM.Resource#getOrigin()
 	 * @see #getResource()
 	 * @generated
 	 */
 	EReference getResource_Origin();
 
 	/**
-	 * Returns the meta object for the reference '{@link ca.magic.processenactment.MgM.Resource#getHistory <em>History</em>}'.
+	 * Returns the meta object for the reference '{@link promota.processenactment.MgM.Resource#getHistory <em>History</em>}'.
 	 * <!-- begin-user-doc -->
 	 * <!-- end-user-doc -->
 	 * @return the meta object for the reference '<em>History</em>'.
-	 * @see ca.magic.processenactment.MgM.Resource#getHistory()
+	 * @see promota.processenactment.MgM.Resource#getHistory()
 	 * @see #getResource()
 	 * @generated
 	 */
 	EReference getResource_History();
 
 	/**
-	 * Returns the meta object for the containment reference '{@link ca.magic.processenactment.MgM.Resource#getMetadata <em>Metadata</em>}'.
+	 * Returns the meta object for the containment reference '{@link promota.processenactment.MgM.Resource#getMetadata <em>Metadata</em>}'.
 	 * <!-- begin-user-doc -->
 	 * <!-- end-user-doc -->
 	 * @return the meta object for the containment reference '<em>Metadata</em>'.
-	 * @see ca.magic.processenactment.MgM.Resource#getMetadata()
+	 * @see promota.processenactment.MgM.Resource#getMetadata()
 	 * @see #getResource()
 	 * @generated
 	 */
 	EReference getResource_Metadata();
 
 	/**
-	 * Returns the meta object for the container reference '{@link ca.magic.processenactment.MgM.Resource#getMegamodel <em>Megamodel</em>}'.
+	 * Returns the meta object for the container reference '{@link promota.processenactment.MgM.Resource#getMegamodel <em>Megamodel</em>}'.
 	 * <!-- begin-user-doc -->
 	 * <!-- end-user-doc -->
 	 * @return the meta object for the container reference '<em>Megamodel</em>'.
-	 * @see ca.magic.processenactment.MgM.Resource#getMegamodel()
+	 * @see promota.processenactment.MgM.Resource#getMegamodel()
 	 * @see #getResource()
 	 * @generated
 	 */
 	EReference getResource_Megamodel();
 
 	/**
-	 * Returns the meta object for the attribute '{@link ca.magic.processenactment.MgM.Resource#isExists <em>Exists</em>}'.
+	 * Returns the meta object for the attribute '{@link promota.processenactment.MgM.Resource#isExists <em>Exists</em>}'.
 	 * <!-- begin-user-doc -->
 	 * <!-- end-user-doc -->
 	 * @return the meta object for the attribute '<em>Exists</em>'.
-	 * @see ca.magic.processenactment.MgM.Resource#isExists()
+	 * @see promota.processenactment.MgM.Resource#isExists()
 	 * @see #getResource()
 	 * @generated
 	 */
 	EAttribute getResource_Exists();
 
 	/**
-	 * Returns the meta object for the '{@link ca.magic.processenactment.MgM.Resource#clone() <em>Clone</em>}' operation.
+	 * Returns the meta object for the '{@link promota.processenactment.MgM.Resource#clone() <em>Clone</em>}' operation.
 	 * <!-- begin-user-doc -->
 	 * <!-- end-user-doc -->
 	 * @return the meta object for the '<em>Clone</em>' operation.
-	 * @see ca.magic.processenactment.MgM.Resource#clone()
+	 * @see promota.processenactment.MgM.Resource#clone()
 	 * @generated
 	 */
 	EOperation getResource__Clone();
 
 	/**
-	 * Returns the meta object for class '{@link ca.magic.processenactment.MgM.MetaData <em>Meta Data</em>}'.
+	 * Returns the meta object for class '{@link promota.processenactment.MgM.MetaData <em>Meta Data</em>}'.
 	 * <!-- begin-user-doc -->
 	 * <!-- end-user-doc -->
 	 * @return the meta object for class '<em>Meta Data</em>'.
-	 * @see ca.magic.processenactment.MgM.MetaData
+	 * @see promota.processenactment.MgM.MetaData
 	 * @generated
 	 */
 	EClass getMetaData();
 
 	/**
-	 * Returns the meta object for the attribute '{@link ca.magic.processenactment.MgM.MetaData#getVersion <em>Version</em>}'.
+	 * Returns the meta object for the attribute '{@link promota.processenactment.MgM.MetaData#getVersion <em>Version</em>}'.
 	 * <!-- begin-user-doc -->
 	 * <!-- end-user-doc -->
 	 * @return the meta object for the attribute '<em>Version</em>'.
-	 * @see ca.magic.processenactment.MgM.MetaData#getVersion()
+	 * @see promota.processenactment.MgM.MetaData#getVersion()
 	 * @see #getMetaData()
 	 * @generated
 	 */
 	EAttribute getMetaData_Version();
 
 	/**
-	 * Returns the meta object for the attribute '{@link ca.magic.processenactment.MgM.MetaData#getTimestamp <em>Timestamp</em>}'.
+	 * Returns the meta object for the attribute '{@link promota.processenactment.MgM.MetaData#getTimestamp <em>Timestamp</em>}'.
 	 * <!-- begin-user-doc -->
 	 * <!-- end-user-doc -->
 	 * @return the meta object for the attribute '<em>Timestamp</em>'.
-	 * @see ca.magic.processenactment.MgM.MetaData#getTimestamp()
+	 * @see promota.processenactment.MgM.MetaData#getTimestamp()
 	 * @see #getMetaData()
 	 * @generated
 	 */
 	EAttribute getMetaData_Timestamp();
 
 	/**
-	 * Returns the meta object for the container reference '{@link ca.magic.processenactment.MgM.MetaData#getResource <em>Resource</em>}'.
+	 * Returns the meta object for the container reference '{@link promota.processenactment.MgM.MetaData#getResource <em>Resource</em>}'.
 	 * <!-- begin-user-doc -->
 	 * <!-- end-user-doc -->
 	 * @return the meta object for the container reference '<em>Resource</em>'.
-	 * @see ca.magic.processenactment.MgM.MetaData#getResource()
+	 * @see promota.processenactment.MgM.MetaData#getResource()
 	 * @see #getMetaData()
 	 * @generated
 	 */
 	EReference getMetaData_Resource();
 
 	/**
-	 * Returns the meta object for class '{@link ca.magic.processenactment.MgM.MegaModel <em>Mega Model</em>}'.
+	 * Returns the meta object for class '{@link promota.processenactment.MgM.MegaModel <em>Mega Model</em>}'.
 	 * <!-- begin-user-doc -->
 	 * <!-- end-user-doc -->
 	 * @return the meta object for class '<em>Mega Model</em>'.
-	 * @see ca.magic.processenactment.MgM.MegaModel
+	 * @see promota.processenactment.MgM.MegaModel
 	 * @generated
 	 */
 	EClass getMegaModel();
 
 	/**
-	 * Returns the meta object for the containment reference list '{@link ca.magic.processenactment.MgM.MegaModel#getResources <em>Resources</em>}'.
+	 * Returns the meta object for the containment reference list '{@link promota.processenactment.MgM.MegaModel#getResources <em>Resources</em>}'.
 	 * <!-- begin-user-doc -->
 	 * <!-- end-user-doc -->
 	 * @return the meta object for the containment reference list '<em>Resources</em>'.
-	 * @see ca.magic.processenactment.MgM.MegaModel#getResources()
+	 * @see promota.processenactment.MgM.MegaModel#getResources()
 	 * @see #getMegaModel()
 	 * @generated
 	 */
 	EReference getMegaModel_Resources();
 
 	/**
-	 * Returns the meta object for the containment reference list '{@link ca.magic.processenactment.MgM.MegaModel#getHistories <em>Histories</em>}'.
+	 * Returns the meta object for the containment reference list '{@link promota.processenactment.MgM.MegaModel#getHistories <em>Histories</em>}'.
 	 * <!-- begin-user-doc -->
 	 * <!-- end-user-doc -->
 	 * @return the meta object for the containment reference list '<em>Histories</em>'.
-	 * @see ca.magic.processenactment.MgM.MegaModel#getHistories()
+	 * @see promota.processenactment.MgM.MegaModel#getHistories()
 	 * @see #getMegaModel()
 	 * @generated
 	 */
 	EReference getMegaModel_Histories();
 
 	/**
-	 * Returns the meta object for the '{@link ca.magic.processenactment.MgM.MegaModel#get(java.lang.String, ca.magic.processenactment.MgM.MetaData, boolean) <em>Get</em>}' operation.
+	 * Returns the meta object for the '{@link promota.processenactment.MgM.MegaModel#get(java.lang.String, promota.processenactment.MgM.MetaData, boolean) <em>Get</em>}' operation.
 	 * <!-- begin-user-doc -->
 	 * <!-- end-user-doc -->
 	 * @return the meta object for the '<em>Get</em>' operation.
-	 * @see ca.magic.processenactment.MgM.MegaModel#get(java.lang.String, ca.magic.processenactment.MgM.MetaData, boolean)
+	 * @see promota.processenactment.MgM.MegaModel#get(java.lang.String, promota.processenactment.MgM.MetaData, boolean)
 	 * @generated
 	 */
 	EOperation getMegaModel__Get__String_MetaData_boolean();
 
 	/**
-	 * Returns the meta object for class '{@link ca.magic.processenactment.MgM.History <em>History</em>}'.
+	 * Returns the meta object for class '{@link promota.processenactment.MgM.History <em>History</em>}'.
 	 * <!-- begin-user-doc -->
 	 * <!-- end-user-doc -->
 	 * @return the meta object for class '<em>History</em>'.
-	 * @see ca.magic.processenactment.MgM.History
+	 * @see promota.processenactment.MgM.History
 	 * @generated
 	 */
 	EClass getHistory();
 
 	/**
-	 * Returns the meta object for the reference list '{@link ca.magic.processenactment.MgM.History#getVersions <em>Versions</em>}'.
+	 * Returns the meta object for the reference list '{@link promota.processenactment.MgM.History#getVersions <em>Versions</em>}'.
 	 * <!-- begin-user-doc -->
 	 * <!-- end-user-doc -->
 	 * @return the meta object for the reference list '<em>Versions</em>'.
-	 * @see ca.magic.processenactment.MgM.History#getVersions()
+	 * @see promota.processenactment.MgM.History#getVersions()
 	 * @see #getHistory()
 	 * @generated
 	 */
 	EReference getHistory_Versions();
 
 	/**
-	 * Returns the meta object for the container reference '{@link ca.magic.processenactment.MgM.History#getMegamodel <em>Megamodel</em>}'.
+	 * Returns the meta object for the container reference '{@link promota.processenactment.MgM.History#getMegamodel <em>Megamodel</em>}'.
 	 * <!-- begin-user-doc -->
 	 * <!-- end-user-doc -->
 	 * @return the meta object for the container reference '<em>Megamodel</em>'.
-	 * @see ca.magic.processenactment.MgM.History#getMegamodel()
+	 * @see promota.processenactment.MgM.History#getMegamodel()
 	 * @see #getHistory()
 	 * @generated
 	 */
 	EReference getHistory_Megamodel();
 
 	/**
-	 * Returns the meta object for the '{@link ca.magic.processenactment.MgM.History#latest(boolean) <em>Latest</em>}' operation.
+	 * Returns the meta object for the '{@link promota.processenactment.MgM.History#latest(boolean) <em>Latest</em>}' operation.
 	 * <!-- begin-user-doc -->
 	 * <!-- end-user-doc -->
 	 * @return the meta object for the '<em>Latest</em>' operation.
-	 * @see ca.magic.processenactment.MgM.History#latest(boolean)
+	 * @see promota.processenactment.MgM.History#latest(boolean)
 	 * @generated
 	 */
 	EOperation getHistory__Latest__boolean();
 
 	/**
-	 * Returns the meta object for class '{@link ca.magic.processenactment.MgM.Transformation <em>Transformation</em>}'.
+	 * Returns the meta object for class '{@link promota.processenactment.MgM.Transformation <em>Transformation</em>}'.
 	 * <!-- begin-user-doc -->
 	 * <!-- end-user-doc -->
 	 * @return the meta object for class '<em>Transformation</em>'.
-	 * @see ca.magic.processenactment.MgM.Transformation
+	 * @see promota.processenactment.MgM.Transformation
 	 * @generated
 	 */
 	EClass getTransformation();
 
 	/**
-	 * Returns the meta object for the containment reference list '{@link ca.magic.processenactment.MgM.Transformation#getInouts <em>Inouts</em>}'.
+	 * Returns the meta object for the containment reference list '{@link promota.processenactment.MgM.Transformation#getInouts <em>Inouts</em>}'.
 	 * <!-- begin-user-doc -->
 	 * <!-- end-user-doc -->
 	 * @return the meta object for the containment reference list '<em>Inouts</em>'.
-	 * @see ca.magic.processenactment.MgM.Transformation#getInouts()
+	 * @see promota.processenactment.MgM.Transformation#getInouts()
 	 * @see #getTransformation()
 	 * @generated
 	 */
 	EReference getTransformation_Inouts();
 
 	/**
-	 * Returns the meta object for the containment reference list '{@link ca.magic.processenactment.MgM.Transformation#getTrace <em>Trace</em>}'.
+	 * Returns the meta object for the containment reference list '{@link promota.processenactment.MgM.Transformation#getTrace <em>Trace</em>}'.
 	 * <!-- begin-user-doc -->
 	 * <!-- end-user-doc -->
 	 * @return the meta object for the containment reference list '<em>Trace</em>'.
-	 * @see ca.magic.processenactment.MgM.Transformation#getTrace()
+	 * @see promota.processenactment.MgM.Transformation#getTrace()
 	 * @see #getTransformation()
 	 * @generated
 	 */
 	EReference getTransformation_Trace();
 
 	/**
-	 * Returns the meta object for the '{@link ca.magic.processenactment.MgM.Transformation#execute(ca.magic.processenactment.MgM.TransformationExecution) <em>Execute</em>}' operation.
+	 * Returns the meta object for the '{@link promota.processenactment.MgM.Transformation#execute(promota.processenactment.MgM.TransformationExecution) <em>Execute</em>}' operation.
 	 * <!-- begin-user-doc -->
 	 * <!-- end-user-doc -->
 	 * @return the meta object for the '<em>Execute</em>' operation.
-	 * @see ca.magic.processenactment.MgM.Transformation#execute(ca.magic.processenactment.MgM.TransformationExecution)
+	 * @see promota.processenactment.MgM.Transformation#execute(promota.processenactment.MgM.TransformationExecution)
 	 * @generated
 	 */
 	EOperation getTransformation__Execute__TransformationExecution();
 
 	/**
-	 * Returns the meta object for class '{@link ca.magic.processenactment.MgM.Model <em>Model</em>}'.
+	 * Returns the meta object for class '{@link promota.processenactment.MgM.Model <em>Model</em>}'.
 	 * <!-- begin-user-doc -->
 	 * <!-- end-user-doc -->
 	 * @return the meta object for class '<em>Model</em>'.
-	 * @see ca.magic.processenactment.MgM.Model
+	 * @see promota.processenactment.MgM.Model
 	 * @generated
 	 */
 	EClass getModel();
 
 	/**
-	 * Returns the meta object for the reference '{@link ca.magic.processenactment.MgM.Model#getConformsTo <em>Conforms To</em>}'.
+	 * Returns the meta object for the reference '{@link promota.processenactment.MgM.Model#getConformsTo <em>Conforms To</em>}'.
 	 * <!-- begin-user-doc -->
 	 * <!-- end-user-doc -->
 	 * @return the meta object for the reference '<em>Conforms To</em>'.
-	 * @see ca.magic.processenactment.MgM.Model#getConformsTo()
+	 * @see promota.processenactment.MgM.Model#getConformsTo()
 	 * @see #getModel()
 	 * @generated
 	 */
 	EReference getModel_ConformsTo();
 
 	/**
-	 * Returns the meta object for class '{@link ca.magic.processenactment.MgM.UMLModel <em>UML Model</em>}'.
+	 * Returns the meta object for class '{@link promota.processenactment.MgM.UMLModel <em>UML Model</em>}'.
 	 * <!-- begin-user-doc -->
 	 * <!-- end-user-doc -->
 	 * @return the meta object for class '<em>UML Model</em>'.
-	 * @see ca.magic.processenactment.MgM.UMLModel
+	 * @see promota.processenactment.MgM.UMLModel
 	 * @generated
 	 */
 	EClass getUMLModel();
 
 	/**
-	 * Returns the meta object for the reference list '{@link ca.magic.processenactment.MgM.UMLModel#getProfiles <em>Profiles</em>}'.
+	 * Returns the meta object for the reference list '{@link promota.processenactment.MgM.UMLModel#getProfiles <em>Profiles</em>}'.
 	 * <!-- begin-user-doc -->
 	 * <!-- end-user-doc -->
 	 * @return the meta object for the reference list '<em>Profiles</em>'.
-	 * @see ca.magic.processenactment.MgM.UMLModel#getProfiles()
+	 * @see promota.processenactment.MgM.UMLModel#getProfiles()
 	 * @see #getUMLModel()
 	 * @generated
 	 */
 	EReference getUMLModel_Profiles();
 
 	/**
-	 * Returns the meta object for class '{@link ca.magic.processenactment.MgM.MetaModel <em>Meta Model</em>}'.
+	 * Returns the meta object for class '{@link promota.processenactment.MgM.MetaModel <em>Meta Model</em>}'.
 	 * <!-- begin-user-doc -->
 	 * <!-- end-user-doc -->
 	 * @return the meta object for class '<em>Meta Model</em>'.
-	 * @see ca.magic.processenactment.MgM.MetaModel
+	 * @see promota.processenactment.MgM.MetaModel
 	 * @generated
 	 */
 	EClass getMetaModel();
 
 	/**
-	 * Returns the meta object for the reference list '{@link ca.magic.processenactment.MgM.MetaModel#getInstances <em>Instances</em>}'.
+	 * Returns the meta object for the reference list '{@link promota.processenactment.MgM.MetaModel#getInstances <em>Instances</em>}'.
 	 * <!-- begin-user-doc -->
 	 * <!-- end-user-doc -->
 	 * @return the meta object for the reference list '<em>Instances</em>'.
-	 * @see ca.magic.processenactment.MgM.MetaModel#getInstances()
+	 * @see promota.processenactment.MgM.MetaModel#getInstances()
 	 * @see #getMetaModel()
 	 * @generated
 	 */
 	EReference getMetaModel_Instances();
 
 	/**
-	 * Returns the meta object for class '{@link ca.magic.processenactment.MgM.Profile <em>Profile</em>}'.
+	 * Returns the meta object for class '{@link promota.processenactment.MgM.Profile <em>Profile</em>}'.
 	 * <!-- begin-user-doc -->
 	 * <!-- end-user-doc -->
 	 * @return the meta object for class '<em>Profile</em>'.
-	 * @see ca.magic.processenactment.MgM.Profile
+	 * @see promota.processenactment.MgM.Profile
 	 * @generated
 	 */
 	EClass getProfile();
 
 	/**
-	 * Returns the meta object for the reference list '{@link ca.magic.processenactment.MgM.Profile#getProfileinstances <em>Profileinstances</em>}'.
+	 * Returns the meta object for the reference list '{@link promota.processenactment.MgM.Profile#getProfileinstances <em>Profileinstances</em>}'.
 	 * <!-- begin-user-doc -->
 	 * <!-- end-user-doc -->
 	 * @return the meta object for the reference list '<em>Profileinstances</em>'.
-	 * @see ca.magic.processenactment.MgM.Profile#getProfileinstances()
+	 * @see promota.processenactment.MgM.Profile#getProfileinstances()
 	 * @see #getProfile()
 	 * @generated
 	 */
 	EReference getProfile_Profileinstances();
 
 	/**
-	 * Returns the meta object for class '{@link ca.magic.processenactment.MgM.ProcessModel <em>Process Model</em>}'.
+	 * Returns the meta object for class '{@link promota.processenactment.MgM.ProcessModel <em>Process Model</em>}'.
 	 * <!-- begin-user-doc -->
 	 * <!-- end-user-doc -->
 	 * @return the meta object for class '<em>Process Model</em>'.
-	 * @see ca.magic.processenactment.MgM.ProcessModel
+	 * @see promota.processenactment.MgM.ProcessModel
 	 * @generated
 	 */
 	EClass getProcessModel();
 
 	/**
-	 * Returns the meta object for the reference '{@link ca.magic.processenactment.MgM.ProcessModel#getWeave <em>Weave</em>}'.
+	 * Returns the meta object for the reference '{@link promota.processenactment.MgM.ProcessModel#getWeave <em>Weave</em>}'.
 	 * <!-- begin-user-doc -->
 	 * <!-- end-user-doc -->
 	 * @return the meta object for the reference '<em>Weave</em>'.
-	 * @see ca.magic.processenactment.MgM.ProcessModel#getWeave()
+	 * @see promota.processenactment.MgM.ProcessModel#getWeave()
 	 * @see #getProcessModel()
 	 * @generated
 	 */
 	EReference getProcessModel_Weave();
 
 	/**
-	 * Returns the meta object for class '{@link ca.magic.processenactment.MgM.WeavingModel <em>Weaving Model</em>}'.
+	 * Returns the meta object for class '{@link promota.processenactment.MgM.WeavingModel <em>Weaving Model</em>}'.
 	 * <!-- begin-user-doc -->
 	 * <!-- end-user-doc -->
 	 * @return the meta object for class '<em>Weaving Model</em>'.
-	 * @see ca.magic.processenactment.MgM.WeavingModel
+	 * @see promota.processenactment.MgM.WeavingModel
 	 * @generated
 	 */
 	EClass getWeavingModel();
 
 	/**
-	 * Returns the meta object for class '{@link ca.magic.processenactment.MgM.TransformationInOut <em>Transformation In Out</em>}'.
+	 * Returns the meta object for class '{@link promota.processenactment.MgM.TransformationInOut <em>Transformation In Out</em>}'.
 	 * <!-- begin-user-doc -->
 	 * <!-- end-user-doc -->
 	 * @return the meta object for class '<em>Transformation In Out</em>'.
-	 * @see ca.magic.processenactment.MgM.TransformationInOut
+	 * @see promota.processenactment.MgM.TransformationInOut
 	 * @generated
 	 */
 	EClass getTransformationInOut();
 
 	/**
-	 * Returns the meta object for the attribute '{@link ca.magic.processenactment.MgM.TransformationInOut#getReference <em>Reference</em>}'.
+	 * Returns the meta object for the attribute '{@link promota.processenactment.MgM.TransformationInOut#getReference <em>Reference</em>}'.
 	 * <!-- begin-user-doc -->
 	 * <!-- end-user-doc -->
 	 * @return the meta object for the attribute '<em>Reference</em>'.
-	 * @see ca.magic.processenactment.MgM.TransformationInOut#getReference()
+	 * @see promota.processenactment.MgM.TransformationInOut#getReference()
 	 * @see #getTransformationInOut()
 	 * @generated
 	 */
 	EAttribute getTransformationInOut_Reference();
 
 	/**
-	 * Returns the meta object for the attribute '{@link ca.magic.processenactment.MgM.TransformationInOut#getMetamodelReference <em>Metamodel Reference</em>}'.
+	 * Returns the meta object for the attribute '{@link promota.processenactment.MgM.TransformationInOut#getMetamodelReference <em>Metamodel Reference</em>}'.
 	 * <!-- begin-user-doc -->
 	 * <!-- end-user-doc -->
 	 * @return the meta object for the attribute '<em>Metamodel Reference</em>'.
-	 * @see ca.magic.processenactment.MgM.TransformationInOut#getMetamodelReference()
+	 * @see promota.processenactment.MgM.TransformationInOut#getMetamodelReference()
 	 * @see #getTransformationInOut()
 	 * @generated
 	 */
 	EAttribute getTransformationInOut_MetamodelReference();
 
 	/**
-	 * Returns the meta object for the attribute '{@link ca.magic.processenactment.MgM.TransformationInOut#getDirection <em>Direction</em>}'.
+	 * Returns the meta object for the attribute '{@link promota.processenactment.MgM.TransformationInOut#getDirection <em>Direction</em>}'.
 	 * <!-- begin-user-doc -->
 	 * <!-- end-user-doc -->
 	 * @return the meta object for the attribute '<em>Direction</em>'.
-	 * @see ca.magic.processenactment.MgM.TransformationInOut#getDirection()
+	 * @see promota.processenactment.MgM.TransformationInOut#getDirection()
 	 * @see #getTransformationInOut()
 	 * @generated
 	 */
 	EAttribute getTransformationInOut_Direction();
 
 	/**
-	 * Returns the meta object for the reference '{@link ca.magic.processenactment.MgM.TransformationInOut#getMetamodel <em>Metamodel</em>}'.
+	 * Returns the meta object for the reference '{@link promota.processenactment.MgM.TransformationInOut#getMetamodel <em>Metamodel</em>}'.
 	 * <!-- begin-user-doc -->
 	 * <!-- end-user-doc -->
 	 * @return the meta object for the reference '<em>Metamodel</em>'.
-	 * @see ca.magic.processenactment.MgM.TransformationInOut#getMetamodel()
+	 * @see promota.processenactment.MgM.TransformationInOut#getMetamodel()
 	 * @see #getTransformationInOut()
 	 * @generated
 	 */
 	EReference getTransformationInOut_Metamodel();
 
 	/**
-	 * Returns the meta object for the reference list '{@link ca.magic.processenactment.MgM.TransformationInOut#getProfiles <em>Profiles</em>}'.
+	 * Returns the meta object for the reference list '{@link promota.processenactment.MgM.TransformationInOut#getProfiles <em>Profiles</em>}'.
 	 * <!-- begin-user-doc -->
 	 * <!-- end-user-doc -->
 	 * @return the meta object for the reference list '<em>Profiles</em>'.
-	 * @see ca.magic.processenactment.MgM.TransformationInOut#getProfiles()
+	 * @see promota.processenactment.MgM.TransformationInOut#getProfiles()
 	 * @see #getTransformationInOut()
 	 * @generated
 	 */
 	EReference getTransformationInOut_Profiles();
 
 	/**
-	 * Returns the meta object for the container reference '{@link ca.magic.processenactment.MgM.TransformationInOut#getTransformation <em>Transformation</em>}'.
+	 * Returns the meta object for the container reference '{@link promota.processenactment.MgM.TransformationInOut#getTransformation <em>Transformation</em>}'.
 	 * <!-- begin-user-doc -->
 	 * <!-- end-user-doc -->
 	 * @return the meta object for the container reference '<em>Transformation</em>'.
-	 * @see ca.magic.processenactment.MgM.TransformationInOut#getTransformation()
+	 * @see promota.processenactment.MgM.TransformationInOut#getTransformation()
 	 * @see #getTransformationInOut()
 	 * @generated
 	 */
 	EReference getTransformationInOut_Transformation();
 
 	/**
-	 * Returns the meta object for class '{@link ca.magic.processenactment.MgM.TransformationConfiguration <em>Transformation Configuration</em>}'.
+	 * Returns the meta object for class '{@link promota.processenactment.MgM.TransformationConfiguration <em>Transformation Configuration</em>}'.
 	 * <!-- begin-user-doc -->
 	 * <!-- end-user-doc -->
 	 * @return the meta object for class '<em>Transformation Configuration</em>'.
-	 * @see ca.magic.processenactment.MgM.TransformationConfiguration
+	 * @see promota.processenactment.MgM.TransformationConfiguration
 	 * @generated
 	 */
 	EClass getTransformationConfiguration();
 
 	/**
-	 * Returns the meta object for the reference '{@link ca.magic.processenactment.MgM.TransformationConfiguration#getInout <em>Inout</em>}'.
+	 * Returns the meta object for the reference '{@link promota.processenactment.MgM.TransformationConfiguration#getInout <em>Inout</em>}'.
 	 * <!-- begin-user-doc -->
 	 * <!-- end-user-doc -->
 	 * @return the meta object for the reference '<em>Inout</em>'.
-	 * @see ca.magic.processenactment.MgM.TransformationConfiguration#getInout()
+	 * @see promota.processenactment.MgM.TransformationConfiguration#getInout()
 	 * @see #getTransformationConfiguration()
 	 * @generated
 	 */
 	EReference getTransformationConfiguration_Inout();
 
 	/**
-	 * Returns the meta object for the reference '{@link ca.magic.processenactment.MgM.TransformationConfiguration#getModel <em>Model</em>}'.
+	 * Returns the meta object for the reference '{@link promota.processenactment.MgM.TransformationConfiguration#getModel <em>Model</em>}'.
 	 * <!-- begin-user-doc -->
 	 * <!-- end-user-doc -->
 	 * @return the meta object for the reference '<em>Model</em>'.
-	 * @see ca.magic.processenactment.MgM.TransformationConfiguration#getModel()
+	 * @see promota.processenactment.MgM.TransformationConfiguration#getModel()
 	 * @see #getTransformationConfiguration()
 	 * @generated
 	 */
 	EReference getTransformationConfiguration_Model();
 
 	/**
-	 * Returns the meta object for class '{@link ca.magic.processenactment.MgM.TransformationExecution <em>Transformation Execution</em>}'.
+	 * Returns the meta object for class '{@link promota.processenactment.MgM.TransformationExecution <em>Transformation Execution</em>}'.
 	 * <!-- begin-user-doc -->
 	 * <!-- end-user-doc -->
 	 * @return the meta object for class '<em>Transformation Execution</em>'.
-	 * @see ca.magic.processenactment.MgM.TransformationExecution
+	 * @see promota.processenactment.MgM.TransformationExecution
 	 * @generated
 	 */
 	EClass getTransformationExecution();
 
 	/**
-	 * Returns the meta object for the containment reference list '{@link ca.magic.processenactment.MgM.TransformationExecution#getConfigurations <em>Configurations</em>}'.
+	 * Returns the meta object for the containment reference list '{@link promota.processenactment.MgM.TransformationExecution#getConfigurations <em>Configurations</em>}'.
 	 * <!-- begin-user-doc -->
 	 * <!-- end-user-doc -->
 	 * @return the meta object for the containment reference list '<em>Configurations</em>'.
-	 * @see ca.magic.processenactment.MgM.TransformationExecution#getConfigurations()
+	 * @see promota.processenactment.MgM.TransformationExecution#getConfigurations()
 	 * @see #getTransformationExecution()
 	 * @generated
 	 */
 	EReference getTransformationExecution_Configurations();
 
 	/**
-	 * Returns the meta object for the attribute '{@link ca.magic.processenactment.MgM.TransformationExecution#getTime <em>Time</em>}'.
+	 * Returns the meta object for the attribute '{@link promota.processenactment.MgM.TransformationExecution#getTime <em>Time</em>}'.
 	 * <!-- begin-user-doc -->
 	 * <!-- end-user-doc -->
 	 * @return the meta object for the attribute '<em>Time</em>'.
-	 * @see ca.magic.processenactment.MgM.TransformationExecution#getTime()
+	 * @see promota.processenactment.MgM.TransformationExecution#getTime()
 	 * @see #getTransformationExecution()
 	 * @generated
 	 */
 	EAttribute getTransformationExecution_Time();
 
 	/**
-	 * Returns the meta object for enum '{@link ca.magic.processenactment.MgM.Direction <em>Direction</em>}'.
+	 * Returns the meta object for enum '{@link promota.processenactment.MgM.Direction <em>Direction</em>}'.
 	 * <!-- begin-user-doc -->
 	 * <!-- end-user-doc -->
 	 * @return the meta object for enum '<em>Direction</em>'.
-	 * @see ca.magic.processenactment.MgM.Direction
+	 * @see promota.processenactment.MgM.Direction
 	 * @generated
 	 */
 	EEnum getDirection();
@@ -2277,12 +2277,12 @@ public interface MgMPackage extends EPackage {
 	EDataType getURI();
 
 	/**
-	 * Returns the meta object for data type '{@link ca.magic.processenactment.MgM.Timestamp <em>Timestamp</em>}'.
+	 * Returns the meta object for data type '{@link promota.processenactment.MgM.Timestamp <em>Timestamp</em>}'.
 	 * <!-- begin-user-doc -->
 	 * <!-- end-user-doc -->
 	 * @return the meta object for data type '<em>Timestamp</em>'.
-	 * @see ca.magic.processenactment.MgM.Timestamp
-	 * @model instanceClass="ca.magic.processenactment.MgM.Timestamp"
+	 * @see promota.processenactment.MgM.Timestamp
+	 * @model instanceClass="promota.processenactment.MgM.Timestamp"
 	 * @generated
 	 */
 	EDataType getTimestamp();
@@ -2311,11 +2311,11 @@ public interface MgMPackage extends EPackage {
 	 */
 	interface Literals {
 		/**
-		 * The meta object literal for the '{@link ca.magic.processenactment.MgM.impl.OriginImpl <em>Origin</em>}' class.
+		 * The meta object literal for the '{@link promota.processenactment.MgM.impl.OriginImpl <em>Origin</em>}' class.
 		 * <!-- begin-user-doc -->
 		 * <!-- end-user-doc -->
-		 * @see ca.magic.processenactment.MgM.impl.OriginImpl
-		 * @see ca.magic.processenactment.MgM.impl.MgMPackageImpl#getOrigin()
+		 * @see promota.processenactment.MgM.impl.OriginImpl
+		 * @see promota.processenactment.MgM.impl.MgMPackageImpl#getOrigin()
 		 * @generated
 		 */
 		EClass ORIGIN = eINSTANCE.getOrigin();
@@ -2329,41 +2329,41 @@ public interface MgMPackage extends EPackage {
 		EReference ORIGIN__OF = eINSTANCE.getOrigin_Of();
 
 		/**
-		 * The meta object literal for the '{@link ca.magic.processenactment.MgM.impl.UnknownImpl <em>Unknown</em>}' class.
+		 * The meta object literal for the '{@link promota.processenactment.MgM.impl.UnknownImpl <em>Unknown</em>}' class.
 		 * <!-- begin-user-doc -->
 		 * <!-- end-user-doc -->
-		 * @see ca.magic.processenactment.MgM.impl.UnknownImpl
-		 * @see ca.magic.processenactment.MgM.impl.MgMPackageImpl#getUnknown()
+		 * @see promota.processenactment.MgM.impl.UnknownImpl
+		 * @see promota.processenactment.MgM.impl.MgMPackageImpl#getUnknown()
 		 * @generated
 		 */
 		EClass UNKNOWN = eINSTANCE.getUnknown();
 
 		/**
-		 * The meta object literal for the '{@link ca.magic.processenactment.MgM.impl.UserProvidedImpl <em>User Provided</em>}' class.
+		 * The meta object literal for the '{@link promota.processenactment.MgM.impl.UserProvidedImpl <em>User Provided</em>}' class.
 		 * <!-- begin-user-doc -->
 		 * <!-- end-user-doc -->
-		 * @see ca.magic.processenactment.MgM.impl.UserProvidedImpl
-		 * @see ca.magic.processenactment.MgM.impl.MgMPackageImpl#getUserProvided()
+		 * @see promota.processenactment.MgM.impl.UserProvidedImpl
+		 * @see promota.processenactment.MgM.impl.MgMPackageImpl#getUserProvided()
 		 * @generated
 		 */
 		EClass USER_PROVIDED = eINSTANCE.getUserProvided();
 
 		/**
-		 * The meta object literal for the '{@link ca.magic.processenactment.MgM.impl.DerivedImpl <em>Derived</em>}' class.
+		 * The meta object literal for the '{@link promota.processenactment.MgM.impl.DerivedImpl <em>Derived</em>}' class.
 		 * <!-- begin-user-doc -->
 		 * <!-- end-user-doc -->
-		 * @see ca.magic.processenactment.MgM.impl.DerivedImpl
-		 * @see ca.magic.processenactment.MgM.impl.MgMPackageImpl#getDerived()
+		 * @see promota.processenactment.MgM.impl.DerivedImpl
+		 * @see promota.processenactment.MgM.impl.MgMPackageImpl#getDerived()
 		 * @generated
 		 */
 		EClass DERIVED = eINSTANCE.getDerived();
 
 		/**
-		 * The meta object literal for the '{@link ca.magic.processenactment.MgM.impl.TransformationResultImpl <em>Transformation Result</em>}' class.
+		 * The meta object literal for the '{@link promota.processenactment.MgM.impl.TransformationResultImpl <em>Transformation Result</em>}' class.
 		 * <!-- begin-user-doc -->
 		 * <!-- end-user-doc -->
-		 * @see ca.magic.processenactment.MgM.impl.TransformationResultImpl
-		 * @see ca.magic.processenactment.MgM.impl.MgMPackageImpl#getTransformationResult()
+		 * @see promota.processenactment.MgM.impl.TransformationResultImpl
+		 * @see promota.processenactment.MgM.impl.MgMPackageImpl#getTransformationResult()
 		 * @generated
 		 */
 		EClass TRANSFORMATION_RESULT = eINSTANCE.getTransformationResult();
@@ -2393,21 +2393,21 @@ public interface MgMPackage extends EPackage {
 		EReference TRANSFORMATION_RESULT__EXECUTION = eINSTANCE.getTransformationResult_Execution();
 
 		/**
-		 * The meta object literal for the '{@link ca.magic.processenactment.MgM.impl.DiscoveredImpl <em>Discovered</em>}' class.
+		 * The meta object literal for the '{@link promota.processenactment.MgM.impl.DiscoveredImpl <em>Discovered</em>}' class.
 		 * <!-- begin-user-doc -->
 		 * <!-- end-user-doc -->
-		 * @see ca.magic.processenactment.MgM.impl.DiscoveredImpl
-		 * @see ca.magic.processenactment.MgM.impl.MgMPackageImpl#getDiscovered()
+		 * @see promota.processenactment.MgM.impl.DiscoveredImpl
+		 * @see promota.processenactment.MgM.impl.MgMPackageImpl#getDiscovered()
 		 * @generated
 		 */
 		EClass DISCOVERED = eINSTANCE.getDiscovered();
 
 		/**
-		 * The meta object literal for the '{@link ca.magic.processenactment.MgM.impl.ResourceImpl <em>Resource</em>}' class.
+		 * The meta object literal for the '{@link promota.processenactment.MgM.impl.ResourceImpl <em>Resource</em>}' class.
 		 * <!-- begin-user-doc -->
 		 * <!-- end-user-doc -->
-		 * @see ca.magic.processenactment.MgM.impl.ResourceImpl
-		 * @see ca.magic.processenactment.MgM.impl.MgMPackageImpl#getResource()
+		 * @see promota.processenactment.MgM.impl.ResourceImpl
+		 * @see promota.processenactment.MgM.impl.MgMPackageImpl#getResource()
 		 * @generated
 		 */
 		EClass RESOURCE = eINSTANCE.getResource();
@@ -2477,11 +2477,11 @@ public interface MgMPackage extends EPackage {
 		EOperation RESOURCE___CLONE = eINSTANCE.getResource__Clone();
 
 		/**
-		 * The meta object literal for the '{@link ca.magic.processenactment.MgM.impl.MetaDataImpl <em>Meta Data</em>}' class.
+		 * The meta object literal for the '{@link promota.processenactment.MgM.impl.MetaDataImpl <em>Meta Data</em>}' class.
 		 * <!-- begin-user-doc -->
 		 * <!-- end-user-doc -->
-		 * @see ca.magic.processenactment.MgM.impl.MetaDataImpl
-		 * @see ca.magic.processenactment.MgM.impl.MgMPackageImpl#getMetaData()
+		 * @see promota.processenactment.MgM.impl.MetaDataImpl
+		 * @see promota.processenactment.MgM.impl.MgMPackageImpl#getMetaData()
 		 * @generated
 		 */
 		EClass META_DATA = eINSTANCE.getMetaData();
@@ -2511,11 +2511,11 @@ public interface MgMPackage extends EPackage {
 		EReference META_DATA__RESOURCE = eINSTANCE.getMetaData_Resource();
 
 		/**
-		 * The meta object literal for the '{@link ca.magic.processenactment.MgM.impl.MegaModelImpl <em>Mega Model</em>}' class.
+		 * The meta object literal for the '{@link promota.processenactment.MgM.impl.MegaModelImpl <em>Mega Model</em>}' class.
 		 * <!-- begin-user-doc -->
 		 * <!-- end-user-doc -->
-		 * @see ca.magic.processenactment.MgM.impl.MegaModelImpl
-		 * @see ca.magic.processenactment.MgM.impl.MgMPackageImpl#getMegaModel()
+		 * @see promota.processenactment.MgM.impl.MegaModelImpl
+		 * @see promota.processenactment.MgM.impl.MgMPackageImpl#getMegaModel()
 		 * @generated
 		 */
 		EClass MEGA_MODEL = eINSTANCE.getMegaModel();
@@ -2545,11 +2545,11 @@ public interface MgMPackage extends EPackage {
 		EOperation MEGA_MODEL___GET__STRING_METADATA_BOOLEAN = eINSTANCE.getMegaModel__Get__String_MetaData_boolean();
 
 		/**
-		 * The meta object literal for the '{@link ca.magic.processenactment.MgM.impl.HistoryImpl <em>History</em>}' class.
+		 * The meta object literal for the '{@link promota.processenactment.MgM.impl.HistoryImpl <em>History</em>}' class.
 		 * <!-- begin-user-doc -->
 		 * <!-- end-user-doc -->
-		 * @see ca.magic.processenactment.MgM.impl.HistoryImpl
-		 * @see ca.magic.processenactment.MgM.impl.MgMPackageImpl#getHistory()
+		 * @see promota.processenactment.MgM.impl.HistoryImpl
+		 * @see promota.processenactment.MgM.impl.MgMPackageImpl#getHistory()
 		 * @generated
 		 */
 		EClass HISTORY = eINSTANCE.getHistory();
@@ -2579,11 +2579,11 @@ public interface MgMPackage extends EPackage {
 		EOperation HISTORY___LATEST__BOOLEAN = eINSTANCE.getHistory__Latest__boolean();
 
 		/**
-		 * The meta object literal for the '{@link ca.magic.processenactment.MgM.impl.TransformationImpl <em>Transformation</em>}' class.
+		 * The meta object literal for the '{@link promota.processenactment.MgM.impl.TransformationImpl <em>Transformation</em>}' class.
 		 * <!-- begin-user-doc -->
 		 * <!-- end-user-doc -->
-		 * @see ca.magic.processenactment.MgM.impl.TransformationImpl
-		 * @see ca.magic.processenactment.MgM.impl.MgMPackageImpl#getTransformation()
+		 * @see promota.processenactment.MgM.impl.TransformationImpl
+		 * @see promota.processenactment.MgM.impl.MgMPackageImpl#getTransformation()
 		 * @generated
 		 */
 		EClass TRANSFORMATION = eINSTANCE.getTransformation();
@@ -2613,11 +2613,11 @@ public interface MgMPackage extends EPackage {
 		EOperation TRANSFORMATION___EXECUTE__TRANSFORMATIONEXECUTION = eINSTANCE.getTransformation__Execute__TransformationExecution();
 
 		/**
-		 * The meta object literal for the '{@link ca.magic.processenactment.MgM.impl.ModelImpl <em>Model</em>}' class.
+		 * The meta object literal for the '{@link promota.processenactment.MgM.impl.ModelImpl <em>Model</em>}' class.
 		 * <!-- begin-user-doc -->
 		 * <!-- end-user-doc -->
-		 * @see ca.magic.processenactment.MgM.impl.ModelImpl
-		 * @see ca.magic.processenactment.MgM.impl.MgMPackageImpl#getModel()
+		 * @see promota.processenactment.MgM.impl.ModelImpl
+		 * @see promota.processenactment.MgM.impl.MgMPackageImpl#getModel()
 		 * @generated
 		 */
 		EClass MODEL = eINSTANCE.getModel();
@@ -2631,11 +2631,11 @@ public interface MgMPackage extends EPackage {
 		EReference MODEL__CONFORMS_TO = eINSTANCE.getModel_ConformsTo();
 
 		/**
-		 * The meta object literal for the '{@link ca.magic.processenactment.MgM.impl.UMLModelImpl <em>UML Model</em>}' class.
+		 * The meta object literal for the '{@link promota.processenactment.MgM.impl.UMLModelImpl <em>UML Model</em>}' class.
 		 * <!-- begin-user-doc -->
 		 * <!-- end-user-doc -->
-		 * @see ca.magic.processenactment.MgM.impl.UMLModelImpl
-		 * @see ca.magic.processenactment.MgM.impl.MgMPackageImpl#getUMLModel()
+		 * @see promota.processenactment.MgM.impl.UMLModelImpl
+		 * @see promota.processenactment.MgM.impl.MgMPackageImpl#getUMLModel()
 		 * @generated
 		 */
 		EClass UML_MODEL = eINSTANCE.getUMLModel();
@@ -2649,11 +2649,11 @@ public interface MgMPackage extends EPackage {
 		EReference UML_MODEL__PROFILES = eINSTANCE.getUMLModel_Profiles();
 
 		/**
-		 * The meta object literal for the '{@link ca.magic.processenactment.MgM.impl.MetaModelImpl <em>Meta Model</em>}' class.
+		 * The meta object literal for the '{@link promota.processenactment.MgM.impl.MetaModelImpl <em>Meta Model</em>}' class.
 		 * <!-- begin-user-doc -->
 		 * <!-- end-user-doc -->
-		 * @see ca.magic.processenactment.MgM.impl.MetaModelImpl
-		 * @see ca.magic.processenactment.MgM.impl.MgMPackageImpl#getMetaModel()
+		 * @see promota.processenactment.MgM.impl.MetaModelImpl
+		 * @see promota.processenactment.MgM.impl.MgMPackageImpl#getMetaModel()
 		 * @generated
 		 */
 		EClass META_MODEL = eINSTANCE.getMetaModel();
@@ -2667,11 +2667,11 @@ public interface MgMPackage extends EPackage {
 		EReference META_MODEL__INSTANCES = eINSTANCE.getMetaModel_Instances();
 
 		/**
-		 * The meta object literal for the '{@link ca.magic.processenactment.MgM.impl.ProfileImpl <em>Profile</em>}' class.
+		 * The meta object literal for the '{@link promota.processenactment.MgM.impl.ProfileImpl <em>Profile</em>}' class.
 		 * <!-- begin-user-doc -->
 		 * <!-- end-user-doc -->
-		 * @see ca.magic.processenactment.MgM.impl.ProfileImpl
-		 * @see ca.magic.processenactment.MgM.impl.MgMPackageImpl#getProfile()
+		 * @see promota.processenactment.MgM.impl.ProfileImpl
+		 * @see promota.processenactment.MgM.impl.MgMPackageImpl#getProfile()
 		 * @generated
 		 */
 		EClass PROFILE = eINSTANCE.getProfile();
@@ -2685,11 +2685,11 @@ public interface MgMPackage extends EPackage {
 		EReference PROFILE__PROFILEINSTANCES = eINSTANCE.getProfile_Profileinstances();
 
 		/**
-		 * The meta object literal for the '{@link ca.magic.processenactment.MgM.impl.ProcessModelImpl <em>Process Model</em>}' class.
+		 * The meta object literal for the '{@link promota.processenactment.MgM.impl.ProcessModelImpl <em>Process Model</em>}' class.
 		 * <!-- begin-user-doc -->
 		 * <!-- end-user-doc -->
-		 * @see ca.magic.processenactment.MgM.impl.ProcessModelImpl
-		 * @see ca.magic.processenactment.MgM.impl.MgMPackageImpl#getProcessModel()
+		 * @see promota.processenactment.MgM.impl.ProcessModelImpl
+		 * @see promota.processenactment.MgM.impl.MgMPackageImpl#getProcessModel()
 		 * @generated
 		 */
 		EClass PROCESS_MODEL = eINSTANCE.getProcessModel();
@@ -2703,21 +2703,21 @@ public interface MgMPackage extends EPackage {
 		EReference PROCESS_MODEL__WEAVE = eINSTANCE.getProcessModel_Weave();
 
 		/**
-		 * The meta object literal for the '{@link ca.magic.processenactment.MgM.impl.WeavingModelImpl <em>Weaving Model</em>}' class.
+		 * The meta object literal for the '{@link promota.processenactment.MgM.impl.WeavingModelImpl <em>Weaving Model</em>}' class.
 		 * <!-- begin-user-doc -->
 		 * <!-- end-user-doc -->
-		 * @see ca.magic.processenactment.MgM.impl.WeavingModelImpl
-		 * @see ca.magic.processenactment.MgM.impl.MgMPackageImpl#getWeavingModel()
+		 * @see promota.processenactment.MgM.impl.WeavingModelImpl
+		 * @see promota.processenactment.MgM.impl.MgMPackageImpl#getWeavingModel()
 		 * @generated
 		 */
 		EClass WEAVING_MODEL = eINSTANCE.getWeavingModel();
 
 		/**
-		 * The meta object literal for the '{@link ca.magic.processenactment.MgM.impl.TransformationInOutImpl <em>Transformation In Out</em>}' class.
+		 * The meta object literal for the '{@link promota.processenactment.MgM.impl.TransformationInOutImpl <em>Transformation In Out</em>}' class.
 		 * <!-- begin-user-doc -->
 		 * <!-- end-user-doc -->
-		 * @see ca.magic.processenactment.MgM.impl.TransformationInOutImpl
-		 * @see ca.magic.processenactment.MgM.impl.MgMPackageImpl#getTransformationInOut()
+		 * @see promota.processenactment.MgM.impl.TransformationInOutImpl
+		 * @see promota.processenactment.MgM.impl.MgMPackageImpl#getTransformationInOut()
 		 * @generated
 		 */
 		EClass TRANSFORMATION_IN_OUT = eINSTANCE.getTransformationInOut();
@@ -2771,11 +2771,11 @@ public interface MgMPackage extends EPackage {
 		EReference TRANSFORMATION_IN_OUT__TRANSFORMATION = eINSTANCE.getTransformationInOut_Transformation();
 
 		/**
-		 * The meta object literal for the '{@link ca.magic.processenactment.MgM.impl.TransformationConfigurationImpl <em>Transformation Configuration</em>}' class.
+		 * The meta object literal for the '{@link promota.processenactment.MgM.impl.TransformationConfigurationImpl <em>Transformation Configuration</em>}' class.
 		 * <!-- begin-user-doc -->
 		 * <!-- end-user-doc -->
-		 * @see ca.magic.processenactment.MgM.impl.TransformationConfigurationImpl
-		 * @see ca.magic.processenactment.MgM.impl.MgMPackageImpl#getTransformationConfiguration()
+		 * @see promota.processenactment.MgM.impl.TransformationConfigurationImpl
+		 * @see promota.processenactment.MgM.impl.MgMPackageImpl#getTransformationConfiguration()
 		 * @generated
 		 */
 		EClass TRANSFORMATION_CONFIGURATION = eINSTANCE.getTransformationConfiguration();
@@ -2797,11 +2797,11 @@ public interface MgMPackage extends EPackage {
 		EReference TRANSFORMATION_CONFIGURATION__MODEL = eINSTANCE.getTransformationConfiguration_Model();
 
 		/**
-		 * The meta object literal for the '{@link ca.magic.processenactment.MgM.impl.TransformationExecutionImpl <em>Transformation Execution</em>}' class.
+		 * The meta object literal for the '{@link promota.processenactment.MgM.impl.TransformationExecutionImpl <em>Transformation Execution</em>}' class.
 		 * <!-- begin-user-doc -->
 		 * <!-- end-user-doc -->
-		 * @see ca.magic.processenactment.MgM.impl.TransformationExecutionImpl
-		 * @see ca.magic.processenactment.MgM.impl.MgMPackageImpl#getTransformationExecution()
+		 * @see promota.processenactment.MgM.impl.TransformationExecutionImpl
+		 * @see promota.processenactment.MgM.impl.MgMPackageImpl#getTransformationExecution()
 		 * @generated
 		 */
 		EClass TRANSFORMATION_EXECUTION = eINSTANCE.getTransformationExecution();
@@ -2823,11 +2823,11 @@ public interface MgMPackage extends EPackage {
 		EAttribute TRANSFORMATION_EXECUTION__TIME = eINSTANCE.getTransformationExecution_Time();
 
 		/**
-		 * The meta object literal for the '{@link ca.magic.processenactment.MgM.Direction <em>Direction</em>}' enum.
+		 * The meta object literal for the '{@link promota.processenactment.MgM.Direction <em>Direction</em>}' enum.
 		 * <!-- begin-user-doc -->
 		 * <!-- end-user-doc -->
-		 * @see ca.magic.processenactment.MgM.Direction
-		 * @see ca.magic.processenactment.MgM.impl.MgMPackageImpl#getDirection()
+		 * @see promota.processenactment.MgM.Direction
+		 * @see promota.processenactment.MgM.impl.MgMPackageImpl#getDirection()
 		 * @generated
 		 */
 		EEnum DIRECTION = eINSTANCE.getDirection();
@@ -2837,7 +2837,7 @@ public interface MgMPackage extends EPackage {
 		 * <!-- begin-user-doc -->
 		 * <!-- end-user-doc -->
 		 * @see org.eclipse.emf.common.util.URI
-		 * @see ca.magic.processenactment.MgM.impl.MgMPackageImpl#getURI()
+		 * @see promota.processenactment.MgM.impl.MgMPackageImpl#getURI()
 		 * @generated
 		 */
 		EDataType URI = eINSTANCE.getURI();
@@ -2846,8 +2846,8 @@ public interface MgMPackage extends EPackage {
 		 * The meta object literal for the '<em>Timestamp</em>' data type.
 		 * <!-- begin-user-doc -->
 		 * <!-- end-user-doc -->
-		 * @see ca.magic.processenactment.MgM.Timestamp
-		 * @see ca.magic.processenactment.MgM.impl.MgMPackageImpl#getTimestamp()
+		 * @see promota.processenactment.MgM.Timestamp
+		 * @see promota.processenactment.MgM.impl.MgMPackageImpl#getTimestamp()
 		 * @generated
 		 */
 		EDataType TIMESTAMP = eINSTANCE.getTimestamp();

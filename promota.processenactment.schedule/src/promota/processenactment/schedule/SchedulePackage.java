@@ -6,7 +6,7 @@
  ******************************************************************************/
 /**
  */
-package ca.magic.processenactment.schedule;
+package promota.processenactment.schedule;
 
 import org.eclipse.emf.ecore.EAttribute;
 import org.eclipse.emf.ecore.EClass;
@@ -27,7 +27,7 @@ import org.eclipse.emf.ecore.EReference;
  *   <li>and each data type</li>
  * </ul>
  * <!-- end-user-doc -->
- * @see ca.magic.processenactment.schedule.ScheduleFactory
+ * @see promota.processenactment.schedule.ScheduleFactory
  * @model kind="package"
  *        annotation="http://www.eclipse.org/OCL/Import ecore='http://www.eclipse.org/emf/2002/Ecore'"
  *        annotation="http://www.eclipse.org/emf/2002/Ecore invocationDelegates='http://www.eclipse.org/emf/2002/Ecore/OCL/Pivot' settingDelegates='http://www.eclipse.org/emf/2002/Ecore/OCL/Pivot' validationDelegates='http://www.eclipse.org/emf/2002/Ecore/OCL/Pivot'"
@@ -69,14 +69,14 @@ public interface SchedulePackage extends EPackage {
 	 * <!-- end-user-doc -->
 	 * @generated
 	 */
-	SchedulePackage eINSTANCE = ca.magic.processenactment.schedule.impl.SchedulePackageImpl.init();
+	SchedulePackage eINSTANCE = promota.processenactment.schedule.impl.SchedulePackageImpl.init();
 
 	/**
-	 * The meta object id for the '{@link ca.magic.processenactment.schedule.impl.ScheduleImpl <em>Schedule</em>}' class.
+	 * The meta object id for the '{@link promota.processenactment.schedule.impl.ScheduleImpl <em>Schedule</em>}' class.
 	 * <!-- begin-user-doc -->
 	 * <!-- end-user-doc -->
-	 * @see ca.magic.processenactment.schedule.impl.ScheduleImpl
-	 * @see ca.magic.processenactment.schedule.impl.SchedulePackageImpl#getSchedule()
+	 * @see promota.processenactment.schedule.impl.ScheduleImpl
+	 * @see promota.processenactment.schedule.impl.SchedulePackageImpl#getSchedule()
 	 * @generated
 	 */
 	int SCHEDULE = 0;
@@ -118,11 +118,11 @@ public interface SchedulePackage extends EPackage {
 	int SCHEDULE_OPERATION_COUNT = 0;
 
 	/**
-	 * The meta object id for the '{@link ca.magic.processenactment.schedule.impl.NodeImpl <em>Node</em>}' class.
+	 * The meta object id for the '{@link promota.processenactment.schedule.impl.NodeImpl <em>Node</em>}' class.
 	 * <!-- begin-user-doc -->
 	 * <!-- end-user-doc -->
-	 * @see ca.magic.processenactment.schedule.impl.NodeImpl
-	 * @see ca.magic.processenactment.schedule.impl.SchedulePackageImpl#getNode()
+	 * @see promota.processenactment.schedule.impl.NodeImpl
+	 * @see promota.processenactment.schedule.impl.SchedulePackageImpl#getNode()
 	 * @generated
 	 */
 	int NODE = 1;
@@ -182,11 +182,11 @@ public interface SchedulePackage extends EPackage {
 	int NODE_OPERATION_COUNT = 1;
 
 	/**
-	 * The meta object id for the '{@link ca.magic.processenactment.schedule.impl.ControlImpl <em>Control</em>}' class.
+	 * The meta object id for the '{@link promota.processenactment.schedule.impl.ControlImpl <em>Control</em>}' class.
 	 * <!-- begin-user-doc -->
 	 * <!-- end-user-doc -->
-	 * @see ca.magic.processenactment.schedule.impl.ControlImpl
-	 * @see ca.magic.processenactment.schedule.impl.SchedulePackageImpl#getControl()
+	 * @see promota.processenactment.schedule.impl.ControlImpl
+	 * @see promota.processenactment.schedule.impl.SchedulePackageImpl#getControl()
 	 * @generated
 	 */
 	int CONTROL = 2;
@@ -246,11 +246,11 @@ public interface SchedulePackage extends EPackage {
 	int CONTROL_OPERATION_COUNT = NODE_OPERATION_COUNT + 0;
 
 	/**
-	 * The meta object id for the '{@link ca.magic.processenactment.schedule.impl.ActionImpl <em>Action</em>}' class.
+	 * The meta object id for the '{@link promota.processenactment.schedule.impl.ActionImpl <em>Action</em>}' class.
 	 * <!-- begin-user-doc -->
 	 * <!-- end-user-doc -->
-	 * @see ca.magic.processenactment.schedule.impl.ActionImpl
-	 * @see ca.magic.processenactment.schedule.impl.SchedulePackageImpl#getAction()
+	 * @see promota.processenactment.schedule.impl.ActionImpl
+	 * @see promota.processenactment.schedule.impl.SchedulePackageImpl#getAction()
 	 * @generated
 	 */
 	int ACTION = 3;
@@ -337,11 +337,11 @@ public interface SchedulePackage extends EPackage {
 	int ACTION_OPERATION_COUNT = NODE_OPERATION_COUNT + 0;
 
 	/**
-	 * The meta object id for the '{@link ca.magic.processenactment.schedule.impl.DecisionImpl <em>Decision</em>}' class.
+	 * The meta object id for the '{@link promota.processenactment.schedule.impl.DecisionImpl <em>Decision</em>}' class.
 	 * <!-- begin-user-doc -->
 	 * <!-- end-user-doc -->
-	 * @see ca.magic.processenactment.schedule.impl.DecisionImpl
-	 * @see ca.magic.processenactment.schedule.impl.SchedulePackageImpl#getDecision()
+	 * @see promota.processenactment.schedule.impl.DecisionImpl
+	 * @see promota.processenactment.schedule.impl.SchedulePackageImpl#getDecision()
 	 * @generated
 	 */
 	int DECISION = 4;
@@ -410,11 +410,11 @@ public interface SchedulePackage extends EPackage {
 	int DECISION_OPERATION_COUNT = CONTROL_OPERATION_COUNT + 0;
 
 	/**
-	 * The meta object id for the '{@link ca.magic.processenactment.schedule.impl.MergeImpl <em>Merge</em>}' class.
+	 * The meta object id for the '{@link promota.processenactment.schedule.impl.MergeImpl <em>Merge</em>}' class.
 	 * <!-- begin-user-doc -->
 	 * <!-- end-user-doc -->
-	 * @see ca.magic.processenactment.schedule.impl.MergeImpl
-	 * @see ca.magic.processenactment.schedule.impl.SchedulePackageImpl#getMerge()
+	 * @see promota.processenactment.schedule.impl.MergeImpl
+	 * @see promota.processenactment.schedule.impl.SchedulePackageImpl#getMerge()
 	 * @generated
 	 */
 	int MERGE = 5;
@@ -474,11 +474,11 @@ public interface SchedulePackage extends EPackage {
 	int MERGE_OPERATION_COUNT = CONTROL_OPERATION_COUNT + 0;
 
 	/**
-	 * The meta object id for the '{@link ca.magic.processenactment.schedule.impl.JoinImpl <em>Join</em>}' class.
+	 * The meta object id for the '{@link promota.processenactment.schedule.impl.JoinImpl <em>Join</em>}' class.
 	 * <!-- begin-user-doc -->
 	 * <!-- end-user-doc -->
-	 * @see ca.magic.processenactment.schedule.impl.JoinImpl
-	 * @see ca.magic.processenactment.schedule.impl.SchedulePackageImpl#getJoin()
+	 * @see promota.processenactment.schedule.impl.JoinImpl
+	 * @see promota.processenactment.schedule.impl.SchedulePackageImpl#getJoin()
 	 * @generated
 	 */
 	int JOIN = 6;
@@ -538,11 +538,11 @@ public interface SchedulePackage extends EPackage {
 	int JOIN_OPERATION_COUNT = CONTROL_OPERATION_COUNT + 0;
 
 	/**
-	 * The meta object id for the '{@link ca.magic.processenactment.schedule.impl.ForkImpl <em>Fork</em>}' class.
+	 * The meta object id for the '{@link promota.processenactment.schedule.impl.ForkImpl <em>Fork</em>}' class.
 	 * <!-- begin-user-doc -->
 	 * <!-- end-user-doc -->
-	 * @see ca.magic.processenactment.schedule.impl.ForkImpl
-	 * @see ca.magic.processenactment.schedule.impl.SchedulePackageImpl#getFork()
+	 * @see promota.processenactment.schedule.impl.ForkImpl
+	 * @see promota.processenactment.schedule.impl.SchedulePackageImpl#getFork()
 	 * @generated
 	 */
 	int FORK = 7;
@@ -602,11 +602,11 @@ public interface SchedulePackage extends EPackage {
 	int FORK_OPERATION_COUNT = CONTROL_OPERATION_COUNT + 0;
 
 	/**
-	 * The meta object id for the '{@link ca.magic.processenactment.schedule.impl.ParameterImpl <em>Parameter</em>}' class.
+	 * The meta object id for the '{@link promota.processenactment.schedule.impl.ParameterImpl <em>Parameter</em>}' class.
 	 * <!-- begin-user-doc -->
 	 * <!-- end-user-doc -->
-	 * @see ca.magic.processenactment.schedule.impl.ParameterImpl
-	 * @see ca.magic.processenactment.schedule.impl.SchedulePackageImpl#getParameter()
+	 * @see promota.processenactment.schedule.impl.ParameterImpl
+	 * @see promota.processenactment.schedule.impl.SchedulePackageImpl#getParameter()
 	 * @generated
 	 */
 	int PARAMETER = 8;
@@ -648,11 +648,11 @@ public interface SchedulePackage extends EPackage {
 	int PARAMETER_OPERATION_COUNT = 0;
 
 	/**
-	 * The meta object id for the '{@link ca.magic.processenactment.schedule.impl.ParameterValueImpl <em>Parameter Value</em>}' class.
+	 * The meta object id for the '{@link promota.processenactment.schedule.impl.ParameterValueImpl <em>Parameter Value</em>}' class.
 	 * <!-- begin-user-doc -->
 	 * <!-- end-user-doc -->
-	 * @see ca.magic.processenactment.schedule.impl.ParameterValueImpl
-	 * @see ca.magic.processenactment.schedule.impl.SchedulePackageImpl#getParameterValue()
+	 * @see promota.processenactment.schedule.impl.ParameterValueImpl
+	 * @see promota.processenactment.schedule.impl.SchedulePackageImpl#getParameterValue()
 	 * @generated
 	 */
 	int PARAMETER_VALUE = 9;
@@ -694,11 +694,11 @@ public interface SchedulePackage extends EPackage {
 	int PARAMETER_VALUE_OPERATION_COUNT = 1;
 
 	/**
-	 * The meta object id for the '{@link ca.magic.processenactment.schedule.impl.StringParameterValueImpl <em>String Parameter Value</em>}' class.
+	 * The meta object id for the '{@link promota.processenactment.schedule.impl.StringParameterValueImpl <em>String Parameter Value</em>}' class.
 	 * <!-- begin-user-doc -->
 	 * <!-- end-user-doc -->
-	 * @see ca.magic.processenactment.schedule.impl.StringParameterValueImpl
-	 * @see ca.magic.processenactment.schedule.impl.SchedulePackageImpl#getStringParameterValue()
+	 * @see promota.processenactment.schedule.impl.StringParameterValueImpl
+	 * @see promota.processenactment.schedule.impl.SchedulePackageImpl#getStringParameterValue()
 	 * @generated
 	 */
 	int STRING_PARAMETER_VALUE = 10;
@@ -749,11 +749,11 @@ public interface SchedulePackage extends EPackage {
 	int STRING_PARAMETER_VALUE_OPERATION_COUNT = PARAMETER_VALUE_OPERATION_COUNT + 0;
 
 	/**
-	 * The meta object id for the '{@link ca.magic.processenactment.schedule.impl.URIParameterValueImpl <em>URI Parameter Value</em>}' class.
+	 * The meta object id for the '{@link promota.processenactment.schedule.impl.URIParameterValueImpl <em>URI Parameter Value</em>}' class.
 	 * <!-- begin-user-doc -->
 	 * <!-- end-user-doc -->
-	 * @see ca.magic.processenactment.schedule.impl.URIParameterValueImpl
-	 * @see ca.magic.processenactment.schedule.impl.SchedulePackageImpl#getURIParameterValue()
+	 * @see promota.processenactment.schedule.impl.URIParameterValueImpl
+	 * @see promota.processenactment.schedule.impl.SchedulePackageImpl#getURIParameterValue()
 	 * @generated
 	 */
 	int URI_PARAMETER_VALUE = 11;
@@ -804,11 +804,11 @@ public interface SchedulePackage extends EPackage {
 	int URI_PARAMETER_VALUE_OPERATION_COUNT = PARAMETER_VALUE_OPERATION_COUNT + 0;
 
 	/**
-	 * The meta object id for the '{@link ca.magic.processenactment.schedule.impl.EObjectParameterValueImpl <em>EObject Parameter Value</em>}' class.
+	 * The meta object id for the '{@link promota.processenactment.schedule.impl.EObjectParameterValueImpl <em>EObject Parameter Value</em>}' class.
 	 * <!-- begin-user-doc -->
 	 * <!-- end-user-doc -->
-	 * @see ca.magic.processenactment.schedule.impl.EObjectParameterValueImpl
-	 * @see ca.magic.processenactment.schedule.impl.SchedulePackageImpl#getEObjectParameterValue()
+	 * @see promota.processenactment.schedule.impl.EObjectParameterValueImpl
+	 * @see promota.processenactment.schedule.impl.SchedulePackageImpl#getEObjectParameterValue()
 	 * @generated
 	 */
 	int EOBJECT_PARAMETER_VALUE = 12;
@@ -859,11 +859,11 @@ public interface SchedulePackage extends EPackage {
 	int EOBJECT_PARAMETER_VALUE_OPERATION_COUNT = PARAMETER_VALUE_OPERATION_COUNT + 0;
 
 	/**
-	 * The meta object id for the '{@link ca.magic.processenactment.schedule.impl.ReferenceParameterValueImpl <em>Reference Parameter Value</em>}' class.
+	 * The meta object id for the '{@link promota.processenactment.schedule.impl.ReferenceParameterValueImpl <em>Reference Parameter Value</em>}' class.
 	 * <!-- begin-user-doc -->
 	 * <!-- end-user-doc -->
-	 * @see ca.magic.processenactment.schedule.impl.ReferenceParameterValueImpl
-	 * @see ca.magic.processenactment.schedule.impl.SchedulePackageImpl#getReferenceParameterValue()
+	 * @see promota.processenactment.schedule.impl.ReferenceParameterValueImpl
+	 * @see promota.processenactment.schedule.impl.SchedulePackageImpl#getReferenceParameterValue()
 	 * @generated
 	 */
 	int REFERENCE_PARAMETER_VALUE = 13;
@@ -917,8 +917,8 @@ public interface SchedulePackage extends EPackage {
 	 * The meta object id for the '<em>Condition</em>' data type.
 	 * <!-- begin-user-doc -->
 	 * <!-- end-user-doc -->
-	 * @see ca.magic.processenactment.schedule.Condition
-	 * @see ca.magic.processenactment.schedule.impl.SchedulePackageImpl#getCondition()
+	 * @see promota.processenactment.schedule.Condition
+	 * @see promota.processenactment.schedule.impl.SchedulePackageImpl#getCondition()
 	 * @generated
 	 */
 	int CONDITION = 14;
@@ -929,355 +929,355 @@ public interface SchedulePackage extends EPackage {
 	 * <!-- begin-user-doc -->
 	 * <!-- end-user-doc -->
 	 * @see org.eclipse.emf.common.util.URI
-	 * @see ca.magic.processenactment.schedule.impl.SchedulePackageImpl#getURI()
+	 * @see promota.processenactment.schedule.impl.SchedulePackageImpl#getURI()
 	 * @generated
 	 */
 	int URI = 15;
 
 
 	/**
-	 * Returns the meta object for class '{@link ca.magic.processenactment.schedule.Schedule <em>Schedule</em>}'.
+	 * Returns the meta object for class '{@link promota.processenactment.schedule.Schedule <em>Schedule</em>}'.
 	 * <!-- begin-user-doc -->
 	 * <!-- end-user-doc -->
 	 * @return the meta object for class '<em>Schedule</em>'.
-	 * @see ca.magic.processenactment.schedule.Schedule
+	 * @see promota.processenactment.schedule.Schedule
 	 * @generated
 	 */
 	EClass getSchedule();
 
 	/**
-	 * Returns the meta object for the containment reference list '{@link ca.magic.processenactment.schedule.Schedule#getNodes <em>Nodes</em>}'.
+	 * Returns the meta object for the containment reference list '{@link promota.processenactment.schedule.Schedule#getNodes <em>Nodes</em>}'.
 	 * <!-- begin-user-doc -->
 	 * <!-- end-user-doc -->
 	 * @return the meta object for the containment reference list '<em>Nodes</em>'.
-	 * @see ca.magic.processenactment.schedule.Schedule#getNodes()
+	 * @see promota.processenactment.schedule.Schedule#getNodes()
 	 * @see #getSchedule()
 	 * @generated
 	 */
 	EReference getSchedule_Nodes();
 
 	/**
-	 * Returns the meta object for the containment reference list '{@link ca.magic.processenactment.schedule.Schedule#getParameters <em>Parameters</em>}'.
+	 * Returns the meta object for the containment reference list '{@link promota.processenactment.schedule.Schedule#getParameters <em>Parameters</em>}'.
 	 * <!-- begin-user-doc -->
 	 * <!-- end-user-doc -->
 	 * @return the meta object for the containment reference list '<em>Parameters</em>'.
-	 * @see ca.magic.processenactment.schedule.Schedule#getParameters()
+	 * @see promota.processenactment.schedule.Schedule#getParameters()
 	 * @see #getSchedule()
 	 * @generated
 	 */
 	EReference getSchedule_Parameters();
 
 	/**
-	 * Returns the meta object for class '{@link ca.magic.processenactment.schedule.Node <em>Node</em>}'.
+	 * Returns the meta object for class '{@link promota.processenactment.schedule.Node <em>Node</em>}'.
 	 * <!-- begin-user-doc -->
 	 * <!-- end-user-doc -->
 	 * @return the meta object for class '<em>Node</em>'.
-	 * @see ca.magic.processenactment.schedule.Node
+	 * @see promota.processenactment.schedule.Node
 	 * @generated
 	 */
 	EClass getNode();
 
 	/**
-	 * Returns the meta object for the container reference '{@link ca.magic.processenactment.schedule.Node#getSchedule <em>Schedule</em>}'.
+	 * Returns the meta object for the container reference '{@link promota.processenactment.schedule.Node#getSchedule <em>Schedule</em>}'.
 	 * <!-- begin-user-doc -->
 	 * <!-- end-user-doc -->
 	 * @return the meta object for the container reference '<em>Schedule</em>'.
-	 * @see ca.magic.processenactment.schedule.Node#getSchedule()
+	 * @see promota.processenactment.schedule.Node#getSchedule()
 	 * @see #getNode()
 	 * @generated
 	 */
 	EReference getNode_Schedule();
 
 	/**
-	 * Returns the meta object for the reference list '{@link ca.magic.processenactment.schedule.Node#getPrevious <em>Previous</em>}'.
+	 * Returns the meta object for the reference list '{@link promota.processenactment.schedule.Node#getPrevious <em>Previous</em>}'.
 	 * <!-- begin-user-doc -->
 	 * <!-- end-user-doc -->
 	 * @return the meta object for the reference list '<em>Previous</em>'.
-	 * @see ca.magic.processenactment.schedule.Node#getPrevious()
+	 * @see promota.processenactment.schedule.Node#getPrevious()
 	 * @see #getNode()
 	 * @generated
 	 */
 	EReference getNode_Previous();
 
 	/**
-	 * Returns the meta object for the reference list '{@link ca.magic.processenactment.schedule.Node#getNext <em>Next</em>}'.
+	 * Returns the meta object for the reference list '{@link promota.processenactment.schedule.Node#getNext <em>Next</em>}'.
 	 * <!-- begin-user-doc -->
 	 * <!-- end-user-doc -->
 	 * @return the meta object for the reference list '<em>Next</em>'.
-	 * @see ca.magic.processenactment.schedule.Node#getNext()
+	 * @see promota.processenactment.schedule.Node#getNext()
 	 * @see #getNode()
 	 * @generated
 	 */
 	EReference getNode_Next();
 
 	/**
-	 * Returns the meta object for the '{@link ca.magic.processenactment.schedule.Node#isComplete() <em>Is Complete</em>}' operation.
+	 * Returns the meta object for the '{@link promota.processenactment.schedule.Node#isComplete() <em>Is Complete</em>}' operation.
 	 * <!-- begin-user-doc -->
 	 * <!-- end-user-doc -->
 	 * @return the meta object for the '<em>Is Complete</em>' operation.
-	 * @see ca.magic.processenactment.schedule.Node#isComplete()
+	 * @see promota.processenactment.schedule.Node#isComplete()
 	 * @generated
 	 */
 	EOperation getNode__IsComplete();
 
 	/**
-	 * Returns the meta object for class '{@link ca.magic.processenactment.schedule.Control <em>Control</em>}'.
+	 * Returns the meta object for class '{@link promota.processenactment.schedule.Control <em>Control</em>}'.
 	 * <!-- begin-user-doc -->
 	 * <!-- end-user-doc -->
 	 * @return the meta object for class '<em>Control</em>'.
-	 * @see ca.magic.processenactment.schedule.Control
+	 * @see promota.processenactment.schedule.Control
 	 * @generated
 	 */
 	EClass getControl();
 
 	/**
-	 * Returns the meta object for class '{@link ca.magic.processenactment.schedule.Action <em>Action</em>}'.
+	 * Returns the meta object for class '{@link promota.processenactment.schedule.Action <em>Action</em>}'.
 	 * <!-- begin-user-doc -->
 	 * <!-- end-user-doc -->
 	 * @return the meta object for class '<em>Action</em>'.
-	 * @see ca.magic.processenactment.schedule.Action
+	 * @see promota.processenactment.schedule.Action
 	 * @generated
 	 */
 	EClass getAction();
 
 	/**
-	 * Returns the meta object for the attribute '{@link ca.magic.processenactment.schedule.Action#getHandlerClass <em>Handler Class</em>}'.
+	 * Returns the meta object for the attribute '{@link promota.processenactment.schedule.Action#getHandlerClass <em>Handler Class</em>}'.
 	 * <!-- begin-user-doc -->
 	 * <!-- end-user-doc -->
 	 * @return the meta object for the attribute '<em>Handler Class</em>'.
-	 * @see ca.magic.processenactment.schedule.Action#getHandlerClass()
+	 * @see promota.processenactment.schedule.Action#getHandlerClass()
 	 * @see #getAction()
 	 * @generated
 	 */
 	EAttribute getAction_HandlerClass();
 
 	/**
-	 * Returns the meta object for the containment reference list '{@link ca.magic.processenactment.schedule.Action#getParameters <em>Parameters</em>}'.
+	 * Returns the meta object for the containment reference list '{@link promota.processenactment.schedule.Action#getParameters <em>Parameters</em>}'.
 	 * <!-- begin-user-doc -->
 	 * <!-- end-user-doc -->
 	 * @return the meta object for the containment reference list '<em>Parameters</em>'.
-	 * @see ca.magic.processenactment.schedule.Action#getParameters()
+	 * @see promota.processenactment.schedule.Action#getParameters()
 	 * @see #getAction()
 	 * @generated
 	 */
 	EReference getAction_Parameters();
 
 	/**
-	 * Returns the meta object for the attribute '{@link ca.magic.processenactment.schedule.Action#isProcessing <em>Processing</em>}'.
+	 * Returns the meta object for the attribute '{@link promota.processenactment.schedule.Action#isProcessing <em>Processing</em>}'.
 	 * <!-- begin-user-doc -->
 	 * <!-- end-user-doc -->
 	 * @return the meta object for the attribute '<em>Processing</em>'.
-	 * @see ca.magic.processenactment.schedule.Action#isProcessing()
+	 * @see promota.processenactment.schedule.Action#isProcessing()
 	 * @see #getAction()
 	 * @generated
 	 */
 	EAttribute getAction_Processing();
 
 	/**
-	 * Returns the meta object for class '{@link ca.magic.processenactment.schedule.Decision <em>Decision</em>}'.
+	 * Returns the meta object for class '{@link promota.processenactment.schedule.Decision <em>Decision</em>}'.
 	 * <!-- begin-user-doc -->
 	 * <!-- end-user-doc -->
 	 * @return the meta object for class '<em>Decision</em>'.
-	 * @see ca.magic.processenactment.schedule.Decision
+	 * @see promota.processenactment.schedule.Decision
 	 * @generated
 	 */
 	EClass getDecision();
 
 	/**
-	 * Returns the meta object for the attribute '{@link ca.magic.processenactment.schedule.Decision#getCondition <em>Condition</em>}'.
+	 * Returns the meta object for the attribute '{@link promota.processenactment.schedule.Decision#getCondition <em>Condition</em>}'.
 	 * <!-- begin-user-doc -->
 	 * <!-- end-user-doc -->
 	 * @return the meta object for the attribute '<em>Condition</em>'.
-	 * @see ca.magic.processenactment.schedule.Decision#getCondition()
+	 * @see promota.processenactment.schedule.Decision#getCondition()
 	 * @see #getDecision()
 	 * @generated
 	 */
 	EAttribute getDecision_Condition();
 
 	/**
-	 * Returns the meta object for class '{@link ca.magic.processenactment.schedule.Merge <em>Merge</em>}'.
+	 * Returns the meta object for class '{@link promota.processenactment.schedule.Merge <em>Merge</em>}'.
 	 * <!-- begin-user-doc -->
 	 * <!-- end-user-doc -->
 	 * @return the meta object for class '<em>Merge</em>'.
-	 * @see ca.magic.processenactment.schedule.Merge
+	 * @see promota.processenactment.schedule.Merge
 	 * @generated
 	 */
 	EClass getMerge();
 
 	/**
-	 * Returns the meta object for class '{@link ca.magic.processenactment.schedule.Join <em>Join</em>}'.
+	 * Returns the meta object for class '{@link promota.processenactment.schedule.Join <em>Join</em>}'.
 	 * <!-- begin-user-doc -->
 	 * <!-- end-user-doc -->
 	 * @return the meta object for class '<em>Join</em>'.
-	 * @see ca.magic.processenactment.schedule.Join
+	 * @see promota.processenactment.schedule.Join
 	 * @generated
 	 */
 	EClass getJoin();
 
 	/**
-	 * Returns the meta object for class '{@link ca.magic.processenactment.schedule.Fork <em>Fork</em>}'.
+	 * Returns the meta object for class '{@link promota.processenactment.schedule.Fork <em>Fork</em>}'.
 	 * <!-- begin-user-doc -->
 	 * <!-- end-user-doc -->
 	 * @return the meta object for class '<em>Fork</em>'.
-	 * @see ca.magic.processenactment.schedule.Fork
+	 * @see promota.processenactment.schedule.Fork
 	 * @generated
 	 */
 	EClass getFork();
 
 	/**
-	 * Returns the meta object for class '{@link ca.magic.processenactment.schedule.Parameter <em>Parameter</em>}'.
+	 * Returns the meta object for class '{@link promota.processenactment.schedule.Parameter <em>Parameter</em>}'.
 	 * <!-- begin-user-doc -->
 	 * <!-- end-user-doc -->
 	 * @return the meta object for class '<em>Parameter</em>'.
-	 * @see ca.magic.processenactment.schedule.Parameter
+	 * @see promota.processenactment.schedule.Parameter
 	 * @generated
 	 */
 	EClass getParameter();
 
 	/**
-	 * Returns the meta object for the attribute '{@link ca.magic.processenactment.schedule.Parameter#getKey <em>Key</em>}'.
+	 * Returns the meta object for the attribute '{@link promota.processenactment.schedule.Parameter#getKey <em>Key</em>}'.
 	 * <!-- begin-user-doc -->
 	 * <!-- end-user-doc -->
 	 * @return the meta object for the attribute '<em>Key</em>'.
-	 * @see ca.magic.processenactment.schedule.Parameter#getKey()
+	 * @see promota.processenactment.schedule.Parameter#getKey()
 	 * @see #getParameter()
 	 * @generated
 	 */
 	EAttribute getParameter_Key();
 
 	/**
-	 * Returns the meta object for the containment reference '{@link ca.magic.processenactment.schedule.Parameter#getValue <em>Value</em>}'.
+	 * Returns the meta object for the containment reference '{@link promota.processenactment.schedule.Parameter#getValue <em>Value</em>}'.
 	 * <!-- begin-user-doc -->
 	 * <!-- end-user-doc -->
 	 * @return the meta object for the containment reference '<em>Value</em>'.
-	 * @see ca.magic.processenactment.schedule.Parameter#getValue()
+	 * @see promota.processenactment.schedule.Parameter#getValue()
 	 * @see #getParameter()
 	 * @generated
 	 */
 	EReference getParameter_Value();
 
 	/**
-	 * Returns the meta object for class '{@link ca.magic.processenactment.schedule.ParameterValue <em>Parameter Value</em>}'.
+	 * Returns the meta object for class '{@link promota.processenactment.schedule.ParameterValue <em>Parameter Value</em>}'.
 	 * <!-- begin-user-doc -->
 	 * <!-- end-user-doc -->
 	 * @return the meta object for class '<em>Parameter Value</em>'.
-	 * @see ca.magic.processenactment.schedule.ParameterValue
+	 * @see promota.processenactment.schedule.ParameterValue
 	 * @generated
 	 */
 	EClass getParameterValue();
 
 	/**
-	 * Returns the meta object for the container reference '{@link ca.magic.processenactment.schedule.ParameterValue#getParameter <em>Parameter</em>}'.
+	 * Returns the meta object for the container reference '{@link promota.processenactment.schedule.ParameterValue#getParameter <em>Parameter</em>}'.
 	 * <!-- begin-user-doc -->
 	 * <!-- end-user-doc -->
 	 * @return the meta object for the container reference '<em>Parameter</em>'.
-	 * @see ca.magic.processenactment.schedule.ParameterValue#getParameter()
+	 * @see promota.processenactment.schedule.ParameterValue#getParameter()
 	 * @see #getParameterValue()
 	 * @generated
 	 */
 	EReference getParameterValue_Parameter();
 
 	/**
-	 * Returns the meta object for the '{@link ca.magic.processenactment.schedule.ParameterValue#value() <em>Value</em>}' operation.
+	 * Returns the meta object for the '{@link promota.processenactment.schedule.ParameterValue#value() <em>Value</em>}' operation.
 	 * <!-- begin-user-doc -->
 	 * <!-- end-user-doc -->
 	 * @return the meta object for the '<em>Value</em>' operation.
-	 * @see ca.magic.processenactment.schedule.ParameterValue#value()
+	 * @see promota.processenactment.schedule.ParameterValue#value()
 	 * @generated
 	 */
 	EOperation getParameterValue__Value();
 
 	/**
-	 * Returns the meta object for class '{@link ca.magic.processenactment.schedule.StringParameterValue <em>String Parameter Value</em>}'.
+	 * Returns the meta object for class '{@link promota.processenactment.schedule.StringParameterValue <em>String Parameter Value</em>}'.
 	 * <!-- begin-user-doc -->
 	 * <!-- end-user-doc -->
 	 * @return the meta object for class '<em>String Parameter Value</em>'.
-	 * @see ca.magic.processenactment.schedule.StringParameterValue
+	 * @see promota.processenactment.schedule.StringParameterValue
 	 * @generated
 	 */
 	EClass getStringParameterValue();
 
 	/**
-	 * Returns the meta object for the attribute '{@link ca.magic.processenactment.schedule.StringParameterValue#getValue <em>Value</em>}'.
+	 * Returns the meta object for the attribute '{@link promota.processenactment.schedule.StringParameterValue#getValue <em>Value</em>}'.
 	 * <!-- begin-user-doc -->
 	 * <!-- end-user-doc -->
 	 * @return the meta object for the attribute '<em>Value</em>'.
-	 * @see ca.magic.processenactment.schedule.StringParameterValue#getValue()
+	 * @see promota.processenactment.schedule.StringParameterValue#getValue()
 	 * @see #getStringParameterValue()
 	 * @generated
 	 */
 	EAttribute getStringParameterValue_Value();
 
 	/**
-	 * Returns the meta object for class '{@link ca.magic.processenactment.schedule.URIParameterValue <em>URI Parameter Value</em>}'.
+	 * Returns the meta object for class '{@link promota.processenactment.schedule.URIParameterValue <em>URI Parameter Value</em>}'.
 	 * <!-- begin-user-doc -->
 	 * <!-- end-user-doc -->
 	 * @return the meta object for class '<em>URI Parameter Value</em>'.
-	 * @see ca.magic.processenactment.schedule.URIParameterValue
+	 * @see promota.processenactment.schedule.URIParameterValue
 	 * @generated
 	 */
 	EClass getURIParameterValue();
 
 	/**
-	 * Returns the meta object for the attribute '{@link ca.magic.processenactment.schedule.URIParameterValue#getValue <em>Value</em>}'.
+	 * Returns the meta object for the attribute '{@link promota.processenactment.schedule.URIParameterValue#getValue <em>Value</em>}'.
 	 * <!-- begin-user-doc -->
 	 * <!-- end-user-doc -->
 	 * @return the meta object for the attribute '<em>Value</em>'.
-	 * @see ca.magic.processenactment.schedule.URIParameterValue#getValue()
+	 * @see promota.processenactment.schedule.URIParameterValue#getValue()
 	 * @see #getURIParameterValue()
 	 * @generated
 	 */
 	EAttribute getURIParameterValue_Value();
 
 	/**
-	 * Returns the meta object for class '{@link ca.magic.processenactment.schedule.EObjectParameterValue <em>EObject Parameter Value</em>}'.
+	 * Returns the meta object for class '{@link promota.processenactment.schedule.EObjectParameterValue <em>EObject Parameter Value</em>}'.
 	 * <!-- begin-user-doc -->
 	 * <!-- end-user-doc -->
 	 * @return the meta object for class '<em>EObject Parameter Value</em>'.
-	 * @see ca.magic.processenactment.schedule.EObjectParameterValue
+	 * @see promota.processenactment.schedule.EObjectParameterValue
 	 * @generated
 	 */
 	EClass getEObjectParameterValue();
 
 	/**
-	 * Returns the meta object for the reference '{@link ca.magic.processenactment.schedule.EObjectParameterValue#getValue <em>Value</em>}'.
+	 * Returns the meta object for the reference '{@link promota.processenactment.schedule.EObjectParameterValue#getValue <em>Value</em>}'.
 	 * <!-- begin-user-doc -->
 	 * <!-- end-user-doc -->
 	 * @return the meta object for the reference '<em>Value</em>'.
-	 * @see ca.magic.processenactment.schedule.EObjectParameterValue#getValue()
+	 * @see promota.processenactment.schedule.EObjectParameterValue#getValue()
 	 * @see #getEObjectParameterValue()
 	 * @generated
 	 */
 	EReference getEObjectParameterValue_Value();
 
 	/**
-	 * Returns the meta object for class '{@link ca.magic.processenactment.schedule.ReferenceParameterValue <em>Reference Parameter Value</em>}'.
+	 * Returns the meta object for class '{@link promota.processenactment.schedule.ReferenceParameterValue <em>Reference Parameter Value</em>}'.
 	 * <!-- begin-user-doc -->
 	 * <!-- end-user-doc -->
 	 * @return the meta object for class '<em>Reference Parameter Value</em>'.
-	 * @see ca.magic.processenactment.schedule.ReferenceParameterValue
+	 * @see promota.processenactment.schedule.ReferenceParameterValue
 	 * @generated
 	 */
 	EClass getReferenceParameterValue();
 
 	/**
-	 * Returns the meta object for the reference '{@link ca.magic.processenactment.schedule.ReferenceParameterValue#getReference <em>Reference</em>}'.
+	 * Returns the meta object for the reference '{@link promota.processenactment.schedule.ReferenceParameterValue#getReference <em>Reference</em>}'.
 	 * <!-- begin-user-doc -->
 	 * <!-- end-user-doc -->
 	 * @return the meta object for the reference '<em>Reference</em>'.
-	 * @see ca.magic.processenactment.schedule.ReferenceParameterValue#getReference()
+	 * @see promota.processenactment.schedule.ReferenceParameterValue#getReference()
 	 * @see #getReferenceParameterValue()
 	 * @generated
 	 */
 	EReference getReferenceParameterValue_Reference();
 
 	/**
-	 * Returns the meta object for data type '{@link ca.magic.processenactment.schedule.Condition <em>Condition</em>}'.
+	 * Returns the meta object for data type '{@link promota.processenactment.schedule.Condition <em>Condition</em>}'.
 	 * <!-- begin-user-doc -->
 	 * <!-- end-user-doc -->
 	 * @return the meta object for data type '<em>Condition</em>'.
-	 * @see ca.magic.processenactment.schedule.Condition
-	 * @model instanceClass="ca.magic.processenactment.schedule.Condition"
+	 * @see promota.processenactment.schedule.Condition
+	 * @model instanceClass="promota.processenactment.schedule.Condition"
 	 * @generated
 	 */
 	EDataType getCondition();
@@ -1317,11 +1317,11 @@ public interface SchedulePackage extends EPackage {
 	 */
 	interface Literals {
 		/**
-		 * The meta object literal for the '{@link ca.magic.processenactment.schedule.impl.ScheduleImpl <em>Schedule</em>}' class.
+		 * The meta object literal for the '{@link promota.processenactment.schedule.impl.ScheduleImpl <em>Schedule</em>}' class.
 		 * <!-- begin-user-doc -->
 		 * <!-- end-user-doc -->
-		 * @see ca.magic.processenactment.schedule.impl.ScheduleImpl
-		 * @see ca.magic.processenactment.schedule.impl.SchedulePackageImpl#getSchedule()
+		 * @see promota.processenactment.schedule.impl.ScheduleImpl
+		 * @see promota.processenactment.schedule.impl.SchedulePackageImpl#getSchedule()
 		 * @generated
 		 */
 		EClass SCHEDULE = eINSTANCE.getSchedule();
@@ -1343,11 +1343,11 @@ public interface SchedulePackage extends EPackage {
 		EReference SCHEDULE__PARAMETERS = eINSTANCE.getSchedule_Parameters();
 
 		/**
-		 * The meta object literal for the '{@link ca.magic.processenactment.schedule.impl.NodeImpl <em>Node</em>}' class.
+		 * The meta object literal for the '{@link promota.processenactment.schedule.impl.NodeImpl <em>Node</em>}' class.
 		 * <!-- begin-user-doc -->
 		 * <!-- end-user-doc -->
-		 * @see ca.magic.processenactment.schedule.impl.NodeImpl
-		 * @see ca.magic.processenactment.schedule.impl.SchedulePackageImpl#getNode()
+		 * @see promota.processenactment.schedule.impl.NodeImpl
+		 * @see promota.processenactment.schedule.impl.SchedulePackageImpl#getNode()
 		 * @generated
 		 */
 		EClass NODE = eINSTANCE.getNode();
@@ -1385,21 +1385,21 @@ public interface SchedulePackage extends EPackage {
 		EOperation NODE___IS_COMPLETE = eINSTANCE.getNode__IsComplete();
 
 		/**
-		 * The meta object literal for the '{@link ca.magic.processenactment.schedule.impl.ControlImpl <em>Control</em>}' class.
+		 * The meta object literal for the '{@link promota.processenactment.schedule.impl.ControlImpl <em>Control</em>}' class.
 		 * <!-- begin-user-doc -->
 		 * <!-- end-user-doc -->
-		 * @see ca.magic.processenactment.schedule.impl.ControlImpl
-		 * @see ca.magic.processenactment.schedule.impl.SchedulePackageImpl#getControl()
+		 * @see promota.processenactment.schedule.impl.ControlImpl
+		 * @see promota.processenactment.schedule.impl.SchedulePackageImpl#getControl()
 		 * @generated
 		 */
 		EClass CONTROL = eINSTANCE.getControl();
 
 		/**
-		 * The meta object literal for the '{@link ca.magic.processenactment.schedule.impl.ActionImpl <em>Action</em>}' class.
+		 * The meta object literal for the '{@link promota.processenactment.schedule.impl.ActionImpl <em>Action</em>}' class.
 		 * <!-- begin-user-doc -->
 		 * <!-- end-user-doc -->
-		 * @see ca.magic.processenactment.schedule.impl.ActionImpl
-		 * @see ca.magic.processenactment.schedule.impl.SchedulePackageImpl#getAction()
+		 * @see promota.processenactment.schedule.impl.ActionImpl
+		 * @see promota.processenactment.schedule.impl.SchedulePackageImpl#getAction()
 		 * @generated
 		 */
 		EClass ACTION = eINSTANCE.getAction();
@@ -1429,11 +1429,11 @@ public interface SchedulePackage extends EPackage {
 		EAttribute ACTION__PROCESSING = eINSTANCE.getAction_Processing();
 
 		/**
-		 * The meta object literal for the '{@link ca.magic.processenactment.schedule.impl.DecisionImpl <em>Decision</em>}' class.
+		 * The meta object literal for the '{@link promota.processenactment.schedule.impl.DecisionImpl <em>Decision</em>}' class.
 		 * <!-- begin-user-doc -->
 		 * <!-- end-user-doc -->
-		 * @see ca.magic.processenactment.schedule.impl.DecisionImpl
-		 * @see ca.magic.processenactment.schedule.impl.SchedulePackageImpl#getDecision()
+		 * @see promota.processenactment.schedule.impl.DecisionImpl
+		 * @see promota.processenactment.schedule.impl.SchedulePackageImpl#getDecision()
 		 * @generated
 		 */
 		EClass DECISION = eINSTANCE.getDecision();
@@ -1447,41 +1447,41 @@ public interface SchedulePackage extends EPackage {
 		EAttribute DECISION__CONDITION = eINSTANCE.getDecision_Condition();
 
 		/**
-		 * The meta object literal for the '{@link ca.magic.processenactment.schedule.impl.MergeImpl <em>Merge</em>}' class.
+		 * The meta object literal for the '{@link promota.processenactment.schedule.impl.MergeImpl <em>Merge</em>}' class.
 		 * <!-- begin-user-doc -->
 		 * <!-- end-user-doc -->
-		 * @see ca.magic.processenactment.schedule.impl.MergeImpl
-		 * @see ca.magic.processenactment.schedule.impl.SchedulePackageImpl#getMerge()
+		 * @see promota.processenactment.schedule.impl.MergeImpl
+		 * @see promota.processenactment.schedule.impl.SchedulePackageImpl#getMerge()
 		 * @generated
 		 */
 		EClass MERGE = eINSTANCE.getMerge();
 
 		/**
-		 * The meta object literal for the '{@link ca.magic.processenactment.schedule.impl.JoinImpl <em>Join</em>}' class.
+		 * The meta object literal for the '{@link promota.processenactment.schedule.impl.JoinImpl <em>Join</em>}' class.
 		 * <!-- begin-user-doc -->
 		 * <!-- end-user-doc -->
-		 * @see ca.magic.processenactment.schedule.impl.JoinImpl
-		 * @see ca.magic.processenactment.schedule.impl.SchedulePackageImpl#getJoin()
+		 * @see promota.processenactment.schedule.impl.JoinImpl
+		 * @see promota.processenactment.schedule.impl.SchedulePackageImpl#getJoin()
 		 * @generated
 		 */
 		EClass JOIN = eINSTANCE.getJoin();
 
 		/**
-		 * The meta object literal for the '{@link ca.magic.processenactment.schedule.impl.ForkImpl <em>Fork</em>}' class.
+		 * The meta object literal for the '{@link promota.processenactment.schedule.impl.ForkImpl <em>Fork</em>}' class.
 		 * <!-- begin-user-doc -->
 		 * <!-- end-user-doc -->
-		 * @see ca.magic.processenactment.schedule.impl.ForkImpl
-		 * @see ca.magic.processenactment.schedule.impl.SchedulePackageImpl#getFork()
+		 * @see promota.processenactment.schedule.impl.ForkImpl
+		 * @see promota.processenactment.schedule.impl.SchedulePackageImpl#getFork()
 		 * @generated
 		 */
 		EClass FORK = eINSTANCE.getFork();
 
 		/**
-		 * The meta object literal for the '{@link ca.magic.processenactment.schedule.impl.ParameterImpl <em>Parameter</em>}' class.
+		 * The meta object literal for the '{@link promota.processenactment.schedule.impl.ParameterImpl <em>Parameter</em>}' class.
 		 * <!-- begin-user-doc -->
 		 * <!-- end-user-doc -->
-		 * @see ca.magic.processenactment.schedule.impl.ParameterImpl
-		 * @see ca.magic.processenactment.schedule.impl.SchedulePackageImpl#getParameter()
+		 * @see promota.processenactment.schedule.impl.ParameterImpl
+		 * @see promota.processenactment.schedule.impl.SchedulePackageImpl#getParameter()
 		 * @generated
 		 */
 		EClass PARAMETER = eINSTANCE.getParameter();
@@ -1503,11 +1503,11 @@ public interface SchedulePackage extends EPackage {
 		EReference PARAMETER__VALUE = eINSTANCE.getParameter_Value();
 
 		/**
-		 * The meta object literal for the '{@link ca.magic.processenactment.schedule.impl.ParameterValueImpl <em>Parameter Value</em>}' class.
+		 * The meta object literal for the '{@link promota.processenactment.schedule.impl.ParameterValueImpl <em>Parameter Value</em>}' class.
 		 * <!-- begin-user-doc -->
 		 * <!-- end-user-doc -->
-		 * @see ca.magic.processenactment.schedule.impl.ParameterValueImpl
-		 * @see ca.magic.processenactment.schedule.impl.SchedulePackageImpl#getParameterValue()
+		 * @see promota.processenactment.schedule.impl.ParameterValueImpl
+		 * @see promota.processenactment.schedule.impl.SchedulePackageImpl#getParameterValue()
 		 * @generated
 		 */
 		EClass PARAMETER_VALUE = eINSTANCE.getParameterValue();
@@ -1529,11 +1529,11 @@ public interface SchedulePackage extends EPackage {
 		EOperation PARAMETER_VALUE___VALUE = eINSTANCE.getParameterValue__Value();
 
 		/**
-		 * The meta object literal for the '{@link ca.magic.processenactment.schedule.impl.StringParameterValueImpl <em>String Parameter Value</em>}' class.
+		 * The meta object literal for the '{@link promota.processenactment.schedule.impl.StringParameterValueImpl <em>String Parameter Value</em>}' class.
 		 * <!-- begin-user-doc -->
 		 * <!-- end-user-doc -->
-		 * @see ca.magic.processenactment.schedule.impl.StringParameterValueImpl
-		 * @see ca.magic.processenactment.schedule.impl.SchedulePackageImpl#getStringParameterValue()
+		 * @see promota.processenactment.schedule.impl.StringParameterValueImpl
+		 * @see promota.processenactment.schedule.impl.SchedulePackageImpl#getStringParameterValue()
 		 * @generated
 		 */
 		EClass STRING_PARAMETER_VALUE = eINSTANCE.getStringParameterValue();
@@ -1547,11 +1547,11 @@ public interface SchedulePackage extends EPackage {
 		EAttribute STRING_PARAMETER_VALUE__VALUE = eINSTANCE.getStringParameterValue_Value();
 
 		/**
-		 * The meta object literal for the '{@link ca.magic.processenactment.schedule.impl.URIParameterValueImpl <em>URI Parameter Value</em>}' class.
+		 * The meta object literal for the '{@link promota.processenactment.schedule.impl.URIParameterValueImpl <em>URI Parameter Value</em>}' class.
 		 * <!-- begin-user-doc -->
 		 * <!-- end-user-doc -->
-		 * @see ca.magic.processenactment.schedule.impl.URIParameterValueImpl
-		 * @see ca.magic.processenactment.schedule.impl.SchedulePackageImpl#getURIParameterValue()
+		 * @see promota.processenactment.schedule.impl.URIParameterValueImpl
+		 * @see promota.processenactment.schedule.impl.SchedulePackageImpl#getURIParameterValue()
 		 * @generated
 		 */
 		EClass URI_PARAMETER_VALUE = eINSTANCE.getURIParameterValue();
@@ -1565,11 +1565,11 @@ public interface SchedulePackage extends EPackage {
 		EAttribute URI_PARAMETER_VALUE__VALUE = eINSTANCE.getURIParameterValue_Value();
 
 		/**
-		 * The meta object literal for the '{@link ca.magic.processenactment.schedule.impl.EObjectParameterValueImpl <em>EObject Parameter Value</em>}' class.
+		 * The meta object literal for the '{@link promota.processenactment.schedule.impl.EObjectParameterValueImpl <em>EObject Parameter Value</em>}' class.
 		 * <!-- begin-user-doc -->
 		 * <!-- end-user-doc -->
-		 * @see ca.magic.processenactment.schedule.impl.EObjectParameterValueImpl
-		 * @see ca.magic.processenactment.schedule.impl.SchedulePackageImpl#getEObjectParameterValue()
+		 * @see promota.processenactment.schedule.impl.EObjectParameterValueImpl
+		 * @see promota.processenactment.schedule.impl.SchedulePackageImpl#getEObjectParameterValue()
 		 * @generated
 		 */
 		EClass EOBJECT_PARAMETER_VALUE = eINSTANCE.getEObjectParameterValue();
@@ -1583,11 +1583,11 @@ public interface SchedulePackage extends EPackage {
 		EReference EOBJECT_PARAMETER_VALUE__VALUE = eINSTANCE.getEObjectParameterValue_Value();
 
 		/**
-		 * The meta object literal for the '{@link ca.magic.processenactment.schedule.impl.ReferenceParameterValueImpl <em>Reference Parameter Value</em>}' class.
+		 * The meta object literal for the '{@link promota.processenactment.schedule.impl.ReferenceParameterValueImpl <em>Reference Parameter Value</em>}' class.
 		 * <!-- begin-user-doc -->
 		 * <!-- end-user-doc -->
-		 * @see ca.magic.processenactment.schedule.impl.ReferenceParameterValueImpl
-		 * @see ca.magic.processenactment.schedule.impl.SchedulePackageImpl#getReferenceParameterValue()
+		 * @see promota.processenactment.schedule.impl.ReferenceParameterValueImpl
+		 * @see promota.processenactment.schedule.impl.SchedulePackageImpl#getReferenceParameterValue()
 		 * @generated
 		 */
 		EClass REFERENCE_PARAMETER_VALUE = eINSTANCE.getReferenceParameterValue();
@@ -1604,8 +1604,8 @@ public interface SchedulePackage extends EPackage {
 		 * The meta object literal for the '<em>Condition</em>' data type.
 		 * <!-- begin-user-doc -->
 		 * <!-- end-user-doc -->
-		 * @see ca.magic.processenactment.schedule.Condition
-		 * @see ca.magic.processenactment.schedule.impl.SchedulePackageImpl#getCondition()
+		 * @see promota.processenactment.schedule.Condition
+		 * @see promota.processenactment.schedule.impl.SchedulePackageImpl#getCondition()
 		 * @generated
 		 */
 		EDataType CONDITION = eINSTANCE.getCondition();
@@ -1615,7 +1615,7 @@ public interface SchedulePackage extends EPackage {
 		 * <!-- begin-user-doc -->
 		 * <!-- end-user-doc -->
 		 * @see org.eclipse.emf.common.util.URI
-		 * @see ca.magic.processenactment.schedule.impl.SchedulePackageImpl#getURI()
+		 * @see promota.processenactment.schedule.impl.SchedulePackageImpl#getURI()
 		 * @generated
 		 */
 		EDataType URI = eINSTANCE.getURI();

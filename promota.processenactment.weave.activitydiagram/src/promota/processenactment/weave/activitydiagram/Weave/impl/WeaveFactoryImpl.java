@@ -6,9 +6,9 @@
  ******************************************************************************/
 /**
  */
-package ca.magic.processenactment.weave.activitydiagram.Weave.impl;
+package promota.processenactment.weave.activitydiagram.Weave.impl;
 
-import ca.magic.processenactment.weave.activitydiagram.Weave.*;
+import promota.processenactment.weave.activitydiagram.Weave.*;
 
 import org.eclipse.emf.ecore.EClass;
 import org.eclipse.emf.ecore.EObject;

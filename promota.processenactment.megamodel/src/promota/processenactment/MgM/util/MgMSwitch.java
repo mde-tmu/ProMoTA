@@ -6,9 +6,9 @@
  ******************************************************************************/
 /**
  */
-package ca.magic.processenactment.MgM.util;
+package promota.processenactment.MgM.util;
 
-import ca.magic.processenactment.MgM.*;
+import promota.processenactment.MgM.*;
 
 import org.eclipse.emf.ecore.EObject;
 import org.eclipse.emf.ecore.EPackage;
@@ -25,7 +25,7 @@ import org.eclipse.emf.ecore.util.Switch;
  * until a non-null result is returned,
  * which is the result of the switch.
  * <!-- end-user-doc -->
- * @see ca.magic.processenactment.MgM.MgMPackage
+ * @see promota.processenactment.MgM.MgMPackage
  * @generated
  */
 public class MgMSwitch<T> extends Switch<T> {

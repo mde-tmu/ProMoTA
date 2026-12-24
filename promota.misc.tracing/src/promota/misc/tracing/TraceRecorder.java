@@ -4,7 +4,7 @@
  * @author Guillaume Dupont
  * @version 1.0
  */
-package ca.magic.misc.tracing;
+package promota.misc.tracing;
 
 import java.util.ArrayDeque;
 import java.util.Deque;

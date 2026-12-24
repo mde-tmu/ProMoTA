@@ -4,16 +4,16 @@
  * 
  * @author Guillaume Dupont
  ******************************************************************************/
-package ca.magic.processenactment.launcher;
+package promota.processenactment.launcher;
 
 import java.util.ArrayList;
 import java.util.Collection;
 import java.util.HashMap;
 import java.util.Map;
 
-import ca.magic.processenactment.MgM.ProcessModel;
-import ca.magic.processenactment.launcher.ExtensionReader.ExtensionReaderException;
-import ca.magic.processenactment.launcher.activator.Activator;
+import promota.processenactment.MgM.ProcessModel;
+import promota.processenactment.launcher.ExtensionReader.ExtensionReaderException;
+import promota.processenactment.launcher.activator.Activator;
 
 /**
  * Factory for creating and configuring translaters.

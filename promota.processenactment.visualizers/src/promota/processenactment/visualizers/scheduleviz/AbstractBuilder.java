@@ -4,7 +4,7 @@
  * 
  * @author Guillaume Dupont
  ******************************************************************************/
-package ca.magic.processenactment.visualizers.scheduleviz;
+package promota.processenactment.visualizers.scheduleviz;
 
 public abstract class AbstractBuilder {
 	protected StringBuffer builder = new StringBuffer();

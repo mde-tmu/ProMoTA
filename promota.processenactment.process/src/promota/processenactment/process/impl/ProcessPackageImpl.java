@@ -1,17 +1,17 @@
 /**
  */
-package ca.magic.processenactment.process.impl;
+package promota.processenactment.process.impl;
 
-import ca.magic.processenactment.process.CompositionException;
-import ca.magic.processenactment.process.Direction;
-import ca.magic.processenactment.process.FixedValue;
-import ca.magic.processenactment.process.KeyedParameter;
-import ca.magic.processenactment.process.ModelValue;
-import ca.magic.processenactment.process.OrderedParameter;
-import ca.magic.processenactment.process.Parameter;
-import ca.magic.processenactment.process.ProcessFactory;
-import ca.magic.processenactment.process.ProcessPackage;
-import ca.magic.processenactment.process.Value;
+import promota.processenactment.process.CompositionException;
+import promota.processenactment.process.Direction;
+import promota.processenactment.process.FixedValue;
+import promota.processenactment.process.KeyedParameter;
+import promota.processenactment.process.ModelValue;
+import promota.processenactment.process.OrderedParameter;
+import promota.processenactment.process.Parameter;
+import promota.processenactment.process.ProcessFactory;
+import promota.processenactment.process.ProcessPackage;
+import promota.processenactment.process.Value;
 
 import org.eclipse.emf.ecore.EAttribute;
 import org.eclipse.emf.ecore.EClass;
@@ -111,7 +111,7 @@ public class ProcessPackageImpl extends EPackageImpl implements ProcessPackage {
 	 * <!-- begin-user-doc -->
 	 * <!-- end-user-doc -->
 	 * @see org.eclipse.emf.ecore.EPackage.Registry
-	 * @see ca.magic.processenactment.process.ProcessPackage#eNS_URI
+	 * @see promota.processenactment.process.ProcessPackage#eNS_URI
 	 * @see #init()
 	 * @generated
 	 */
@@ -505,10 +505,10 @@ public class ProcessPackageImpl extends EPackageImpl implements ProcessPackage {
 		modelValueEClass.getESuperTypes().add(this.getValue());
 
 		// Initialize classes, features, and operations; add parameters
-		initEClass(processEClass, ca.magic.processenactment.process.Process.class, "Process", !IS_ABSTRACT, !IS_INTERFACE, IS_GENERATED_INSTANCE_CLASS);
-		initEAttribute(getProcess_Command(), ecorePackage.getEString(), "command", null, 0, -1, ca.magic.processenactment.process.Process.class, !IS_TRANSIENT, !IS_VOLATILE, IS_CHANGEABLE, !IS_UNSETTABLE, !IS_ID, IS_UNIQUE, !IS_DERIVED, IS_ORDERED);
-		initEReference(getProcess_Parameters(), this.getParameter(), this.getParameter_Process(), "parameters", null, 0, -1, ca.magic.processenactment.process.Process.class, !IS_TRANSIENT, !IS_VOLATILE, IS_CHANGEABLE, IS_COMPOSITE, !IS_RESOLVE_PROXIES, !IS_UNSETTABLE, IS_UNIQUE, !IS_DERIVED, IS_ORDERED);
-		initEAttribute(getProcess_Name(), ecorePackage.getEString(), "name", null, 0, 1, ca.magic.processenactment.process.Process.class, !IS_TRANSIENT, !IS_VOLATILE, IS_CHANGEABLE, !IS_UNSETTABLE, !IS_ID, IS_UNIQUE, !IS_DERIVED, IS_ORDERED);
+		initEClass(processEClass, promota.processenactment.process.Process.class, "Process", !IS_ABSTRACT, !IS_INTERFACE, IS_GENERATED_INSTANCE_CLASS);
+		initEAttribute(getProcess_Command(), ecorePackage.getEString(), "command", null, 0, -1, promota.processenactment.process.Process.class, !IS_TRANSIENT, !IS_VOLATILE, IS_CHANGEABLE, !IS_UNSETTABLE, !IS_ID, IS_UNIQUE, !IS_DERIVED, IS_ORDERED);
+		initEReference(getProcess_Parameters(), this.getParameter(), this.getParameter_Process(), "parameters", null, 0, -1, promota.processenactment.process.Process.class, !IS_TRANSIENT, !IS_VOLATILE, IS_CHANGEABLE, IS_COMPOSITE, !IS_RESOLVE_PROXIES, !IS_UNSETTABLE, IS_UNIQUE, !IS_DERIVED, IS_ORDERED);
+		initEAttribute(getProcess_Name(), ecorePackage.getEString(), "name", null, 0, 1, promota.processenactment.process.Process.class, !IS_TRANSIENT, !IS_VOLATILE, IS_CHANGEABLE, !IS_UNSETTABLE, !IS_ID, IS_UNIQUE, !IS_DERIVED, IS_ORDERED);
 
 		EOperation op = initEOperation(getProcess__Compose(), ecorePackage.getEString(), "compose", 0, -1, IS_UNIQUE, IS_ORDERED);
 		addEException(op, this.getCompositionException());

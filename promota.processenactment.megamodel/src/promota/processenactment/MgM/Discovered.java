@@ -6,7 +6,7 @@
  ******************************************************************************/
 /**
  */
-package ca.magic.processenactment.MgM;
+package promota.processenactment.MgM;
 
 
 /**
@@ -15,7 +15,7 @@ package ca.magic.processenactment.MgM;
  * <!-- end-user-doc -->
  *
  *
- * @see ca.magic.processenactment.MgM.MgMPackage#getDiscovered()
+ * @see promota.processenactment.MgM.MgMPackage#getDiscovered()
  * @model
  * @generated
  */

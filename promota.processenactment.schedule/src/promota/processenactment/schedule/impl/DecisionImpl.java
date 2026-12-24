@@ -6,12 +6,12 @@
  ******************************************************************************/
 /**
  */
-package ca.magic.processenactment.schedule.impl;
+package promota.processenactment.schedule.impl;
 
-import ca.magic.processenactment.schedule.Condition;
-import ca.magic.processenactment.schedule.Decision;
-import ca.magic.processenactment.schedule.Node;
-import ca.magic.processenactment.schedule.SchedulePackage;
+import promota.processenactment.schedule.Condition;
+import promota.processenactment.schedule.Decision;
+import promota.processenactment.schedule.Node;
+import promota.processenactment.schedule.SchedulePackage;
 
 import org.eclipse.emf.common.notify.Notification;
 
@@ -27,7 +27,7 @@ import org.eclipse.emf.ecore.impl.ENotificationImpl;
  * The following features are implemented:
  * </p>
  * <ul>
- *   <li>{@link ca.magic.processenactment.schedule.impl.DecisionImpl#getCondition <em>Condition</em>}</li>
+ *   <li>{@link promota.processenactment.schedule.impl.DecisionImpl#getCondition <em>Condition</em>}</li>
  * </ul>
  *
  * @generated

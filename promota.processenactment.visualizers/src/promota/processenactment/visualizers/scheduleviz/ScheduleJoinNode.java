@@ -4,10 +4,10 @@
  * 
  * @author Guillaume Dupont
  ******************************************************************************/
-package ca.magic.processenactment.visualizers.scheduleviz;
+package promota.processenactment.visualizers.scheduleviz;
 
-import ca.magic.processenactment.schedule.Join;
-import ca.magic.processenactment.visualizers.scheduleviz.DotAttribute.DelimitersType;
+import promota.processenactment.schedule.Join;
+import promota.processenactment.visualizers.scheduleviz.DotAttribute.DelimitersType;
 
 public class ScheduleJoinNode extends DotNode {
 	private final static double NodeHeight = 0.1d;

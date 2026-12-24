@@ -40,7 +40,7 @@
     <eStructuralFeatures xsi:type="ecore:EAttribute" name="direction" eType="#//Direction"/>
   </eClassifiers>
   <eClassifiers xsi:type="ecore:EDataType" name="URI" instanceClassName="org.eclipse.emf.common.util.URI"/>
-  <eClassifiers xsi:type="ecore:EDataType" name="CompositionException" instanceClassName="ca.magic.processenactment.process.CompositionException"/>
+  <eClassifiers xsi:type="ecore:EDataType" name="CompositionException" instanceClassName="promota.processenactment.process.CompositionException"/>
   <eClassifiers xsi:type="ecore:EEnum" name="Direction">
     <eLiterals name="Input"/>
     <eLiterals name="Output"/>

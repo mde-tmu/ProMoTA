@@ -1,9 +1,9 @@
 /**
  */
-package ca.magic.processenactment.process.impl;
+package promota.processenactment.process.impl;
 
-import ca.magic.processenactment.process.FixedValue;
-import ca.magic.processenactment.process.ProcessPackage;
+import promota.processenactment.process.FixedValue;
+import promota.processenactment.process.ProcessPackage;
 
 import org.eclipse.emf.common.notify.Notification;
 
@@ -19,7 +19,7 @@ import org.eclipse.emf.ecore.impl.ENotificationImpl;
  * The following features are implemented:
  * </p>
  * <ul>
- *   <li>{@link ca.magic.processenactment.process.impl.FixedValueImpl#getValue <em>Value</em>}</li>
+ *   <li>{@link promota.processenactment.process.impl.FixedValueImpl#getValue <em>Value</em>}</li>
  * </ul>
  *
  * @generated

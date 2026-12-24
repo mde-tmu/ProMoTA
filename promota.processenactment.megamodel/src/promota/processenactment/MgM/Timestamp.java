@@ -4,7 +4,7 @@
  * 
  * @author Guillaume Dupont
  ******************************************************************************/
-package ca.magic.processenactment.MgM;
+package promota.processenactment.MgM;
 
 import java.io.IOException;
 import java.io.Serializable;

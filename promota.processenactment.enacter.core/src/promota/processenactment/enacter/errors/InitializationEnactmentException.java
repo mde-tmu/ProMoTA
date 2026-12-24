@@ -4,7 +4,7 @@
  * 
  * @author Guillaume Dupont
  ******************************************************************************/
-package ca.magic.processenactment.enacter.errors;
+package promota.processenactment.enacter.errors;
 
 /**
  * Exception that can be raised during the initialization of the enacter.

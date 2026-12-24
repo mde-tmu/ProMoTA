@@ -4,7 +4,7 @@
  * 
  * @author Guillaume Dupont
  ******************************************************************************/
-package ca.magic.processenactment.schedule;
+package promota.processenactment.schedule;
 
 import java.io.Serializable;
 

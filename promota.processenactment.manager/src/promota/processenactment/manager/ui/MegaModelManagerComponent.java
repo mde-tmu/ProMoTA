@@ -4,7 +4,7 @@
  * 
  * @author Guillaume Dupont
  ******************************************************************************/
-package ca.magic.processenactment.manager.ui;
+package promota.processenactment.manager.ui;
 
 import java.io.IOException;
 import java.util.Collection;
@@ -23,11 +23,11 @@ import org.eclipse.swt.widgets.Composite;
 import org.eclipse.swt.widgets.Event;
 import org.eclipse.swt.widgets.List;
 
-import ca.magic.processenactment.loaders.ModelLoaderException;
-import ca.magic.processenactment.loaders.ModelLoaderFactory;
-import ca.magic.processenactment.manager.ManagedMegaModel;
-import ca.magic.processenactment.manager.activator.Activator;
-import ca.magic.processenactment.manager.utils.UIUtils;
+import promota.processenactment.loaders.ModelLoaderException;
+import promota.processenactment.loaders.ModelLoaderFactory;
+import promota.processenactment.manager.ManagedMegaModel;
+import promota.processenactment.manager.activator.Activator;
+import promota.processenactment.manager.utils.UIUtils;
 
 /**
  * Convenient component made of a list widget holding every megamodel managed by

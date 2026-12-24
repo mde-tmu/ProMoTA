@@ -6,7 +6,7 @@
  ******************************************************************************/
 /**
  */
-package ca.magic.processenactment.MgM;
+package promota.processenactment.MgM;
 
 import org.eclipse.emf.common.util.EList;
 
@@ -24,25 +24,25 @@ import org.eclipse.emf.ecore.EObject;
  * The following features are supported:
  * </p>
  * <ul>
- *   <li>{@link ca.magic.processenactment.MgM.History#getVersions <em>Versions</em>}</li>
- *   <li>{@link ca.magic.processenactment.MgM.History#getMegamodel <em>Megamodel</em>}</li>
+ *   <li>{@link promota.processenactment.MgM.History#getVersions <em>Versions</em>}</li>
+ *   <li>{@link promota.processenactment.MgM.History#getMegamodel <em>Megamodel</em>}</li>
  * </ul>
  *
- * @see ca.magic.processenactment.MgM.MgMPackage#getHistory()
+ * @see promota.processenactment.MgM.MgMPackage#getHistory()
  * @model
  * @generated
  */
 public interface History extends EObject {
 	/**
 	 * Returns the value of the '<em><b>Versions</b></em>' reference list.
-	 * The list contents are of type {@link ca.magic.processenactment.MgM.Resource}.
-	 * It is bidirectional and its opposite is '{@link ca.magic.processenactment.MgM.Resource#getHistory <em>History</em>}'.
+	 * The list contents are of type {@link promota.processenactment.MgM.Resource}.
+	 * It is bidirectional and its opposite is '{@link promota.processenactment.MgM.Resource#getHistory <em>History</em>}'.
 	 * <!-- begin-user-doc -->
 	 * <p>Retrieve all of the versions managed by this history.</p>
 	 * <!-- end-user-doc -->
 	 * @return the value of the '<em>Versions</em>' reference list.
-	 * @see ca.magic.processenactment.MgM.MgMPackage#getHistory_Versions()
-	 * @see ca.magic.processenactment.MgM.Resource#getHistory
+	 * @see promota.processenactment.MgM.MgMPackage#getHistory_Versions()
+	 * @see promota.processenactment.MgM.Resource#getHistory
 	 * @model opposite="history"
 	 * @generated
 	 */
@@ -50,7 +50,7 @@ public interface History extends EObject {
 
 	/**
 	 * Returns the value of the '<em><b>Megamodel</b></em>' container reference.
-	 * It is bidirectional and its opposite is '{@link ca.magic.processenactment.MgM.MegaModel#getHistories <em>Histories</em>}'.
+	 * It is bidirectional and its opposite is '{@link promota.processenactment.MgM.MegaModel#getHistories <em>Histories</em>}'.
 	 * <!-- begin-user-doc -->
 	 * <p>
 	 * If the meaning of the '<em>Megamodel</em>' container reference isn't clear,
@@ -59,15 +59,15 @@ public interface History extends EObject {
 	 * <!-- end-user-doc -->
 	 * @return the value of the '<em>Megamodel</em>' container reference.
 	 * @see #setMegamodel(MegaModel)
-	 * @see ca.magic.processenactment.MgM.MgMPackage#getHistory_Megamodel()
-	 * @see ca.magic.processenactment.MgM.MegaModel#getHistories
+	 * @see promota.processenactment.MgM.MgMPackage#getHistory_Megamodel()
+	 * @see promota.processenactment.MgM.MegaModel#getHistories
 	 * @model opposite="histories" transient="false"
 	 * @generated
 	 */
 	MegaModel getMegamodel();
 
 	/**
-	 * Sets the value of the '{@link ca.magic.processenactment.MgM.History#getMegamodel <em>Megamodel</em>}' container reference.
+	 * Sets the value of the '{@link promota.processenactment.MgM.History#getMegamodel <em>Megamodel</em>}' container reference.
 	 * <!-- begin-user-doc -->
 	 * <!-- end-user-doc -->
 	 * @param value the new value of the '<em>Megamodel</em>' container reference.

@@ -1,10 +1,10 @@
 /**
  */
-package ca.magic.processenactment.process.impl;
+package promota.processenactment.process.impl;
 
-import ca.magic.processenactment.process.Parameter;
-import ca.magic.processenactment.process.ProcessPackage;
-import ca.magic.processenactment.process.Value;
+import promota.processenactment.process.Parameter;
+import promota.processenactment.process.ProcessPackage;
+import promota.processenactment.process.Value;
 
 import java.lang.reflect.InvocationTargetException;
 
@@ -29,8 +29,8 @@ import org.eclipse.emf.ecore.util.EcoreUtil;
  * The following features are implemented:
  * </p>
  * <ul>
- *   <li>{@link ca.magic.processenactment.process.impl.ParameterImpl#getProcess <em>Process</em>}</li>
- *   <li>{@link ca.magic.processenactment.process.impl.ParameterImpl#getValue <em>Value</em>}</li>
+ *   <li>{@link promota.processenactment.process.impl.ParameterImpl#getProcess <em>Process</em>}</li>
+ *   <li>{@link promota.processenactment.process.impl.ParameterImpl#getValue <em>Value</em>}</li>
  * </ul>
  *
  * @generated
@@ -70,9 +70,9 @@ public abstract class ParameterImpl extends MinimalEObjectImpl.Container impleme
 	 * <!-- end-user-doc -->
 	 * @generated
 	 */
-	public ca.magic.processenactment.process.Process getProcess() {
+	public promota.processenactment.process.Process getProcess() {
 		if (eContainerFeatureID() != ProcessPackage.PARAMETER__PROCESS) return null;
-		return (ca.magic.processenactment.process.Process)eInternalContainer();
+		return (promota.processenactment.process.Process)eInternalContainer();
 	}
 
 	/**
@@ -80,7 +80,7 @@ public abstract class ParameterImpl extends MinimalEObjectImpl.Container impleme
 	 * <!-- end-user-doc -->
 	 * @generated
 	 */
-	public NotificationChain basicSetProcess(ca.magic.processenactment.process.Process newProcess, NotificationChain msgs) {
+	public NotificationChain basicSetProcess(promota.processenactment.process.Process newProcess, NotificationChain msgs) {
 		msgs = eBasicSetContainer((InternalEObject)newProcess, ProcessPackage.PARAMETER__PROCESS, msgs);
 		return msgs;
 	}
@@ -90,7 +90,7 @@ public abstract class ParameterImpl extends MinimalEObjectImpl.Container impleme
 	 * <!-- end-user-doc -->
 	 * @generated
 	 */
-	public void setProcess(ca.magic.processenactment.process.Process newProcess) {
+	public void setProcess(promota.processenactment.process.Process newProcess) {
 		if (newProcess != eInternalContainer() || (eContainerFeatureID() != ProcessPackage.PARAMETER__PROCESS && newProcess != null)) {
 			if (EcoreUtil.isAncestor(this, newProcess))
 				throw new IllegalArgumentException("Recursive containment not allowed for " + toString());
@@ -98,7 +98,7 @@ public abstract class ParameterImpl extends MinimalEObjectImpl.Container impleme
 			if (eInternalContainer() != null)
 				msgs = eBasicRemoveFromContainer(msgs);
 			if (newProcess != null)
-				msgs = ((InternalEObject)newProcess).eInverseAdd(this, ProcessPackage.PROCESS__PARAMETERS, ca.magic.processenactment.process.Process.class, msgs);
+				msgs = ((InternalEObject)newProcess).eInverseAdd(this, ProcessPackage.PROCESS__PARAMETERS, promota.processenactment.process.Process.class, msgs);
 			msgs = basicSetProcess(newProcess, msgs);
 			if (msgs != null) msgs.dispatch();
 		}
@@ -167,7 +167,7 @@ public abstract class ParameterImpl extends MinimalEObjectImpl.Container impleme
 			case ProcessPackage.PARAMETER__PROCESS:
 				if (eInternalContainer() != null)
 					msgs = eBasicRemoveFromContainer(msgs);
-				return basicSetProcess((ca.magic.processenactment.process.Process)otherEnd, msgs);
+				return basicSetProcess((promota.processenactment.process.Process)otherEnd, msgs);
 		}
 		return super.eInverseAdd(otherEnd, featureID, msgs);
 	}
@@ -197,7 +197,7 @@ public abstract class ParameterImpl extends MinimalEObjectImpl.Container impleme
 	public NotificationChain eBasicRemoveFromContainerFeature(NotificationChain msgs) {
 		switch (eContainerFeatureID()) {
 			case ProcessPackage.PARAMETER__PROCESS:
-				return eInternalContainer().eInverseRemove(this, ProcessPackage.PROCESS__PARAMETERS, ca.magic.processenactment.process.Process.class, msgs);
+				return eInternalContainer().eInverseRemove(this, ProcessPackage.PROCESS__PARAMETERS, promota.processenactment.process.Process.class, msgs);
 		}
 		return super.eBasicRemoveFromContainerFeature(msgs);
 	}
@@ -227,7 +227,7 @@ public abstract class ParameterImpl extends MinimalEObjectImpl.Container impleme
 	public void eSet(int featureID, Object newValue) {
 		switch (featureID) {
 			case ProcessPackage.PARAMETER__PROCESS:
-				setProcess((ca.magic.processenactment.process.Process)newValue);
+				setProcess((promota.processenactment.process.Process)newValue);
 				return;
 			case ProcessPackage.PARAMETER__VALUE:
 				setValue((Value)newValue);
@@ -245,7 +245,7 @@ public abstract class ParameterImpl extends MinimalEObjectImpl.Container impleme
 	public void eUnset(int featureID) {
 		switch (featureID) {
 			case ProcessPackage.PARAMETER__PROCESS:
-				setProcess((ca.magic.processenactment.process.Process)null);
+				setProcess((promota.processenactment.process.Process)null);
 				return;
 			case ProcessPackage.PARAMETER__VALUE:
 				setValue((Value)null);

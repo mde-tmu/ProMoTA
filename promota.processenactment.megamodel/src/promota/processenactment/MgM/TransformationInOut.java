@@ -6,7 +6,7 @@
  ******************************************************************************/
 /**
  */
-package ca.magic.processenactment.MgM;
+package promota.processenactment.MgM;
 
 import org.eclipse.emf.common.util.EList;
 import org.eclipse.emf.ecore.EObject;
@@ -20,15 +20,15 @@ import org.eclipse.emf.ecore.EObject;
  * The following features are supported:
  * </p>
  * <ul>
- *   <li>{@link ca.magic.processenactment.MgM.TransformationInOut#getReference <em>Reference</em>}</li>
- *   <li>{@link ca.magic.processenactment.MgM.TransformationInOut#getMetamodelReference <em>Metamodel Reference</em>}</li>
- *   <li>{@link ca.magic.processenactment.MgM.TransformationInOut#getDirection <em>Direction</em>}</li>
- *   <li>{@link ca.magic.processenactment.MgM.TransformationInOut#getMetamodel <em>Metamodel</em>}</li>
- *   <li>{@link ca.magic.processenactment.MgM.TransformationInOut#getProfiles <em>Profiles</em>}</li>
- *   <li>{@link ca.magic.processenactment.MgM.TransformationInOut#getTransformation <em>Transformation</em>}</li>
+ *   <li>{@link promota.processenactment.MgM.TransformationInOut#getReference <em>Reference</em>}</li>
+ *   <li>{@link promota.processenactment.MgM.TransformationInOut#getMetamodelReference <em>Metamodel Reference</em>}</li>
+ *   <li>{@link promota.processenactment.MgM.TransformationInOut#getDirection <em>Direction</em>}</li>
+ *   <li>{@link promota.processenactment.MgM.TransformationInOut#getMetamodel <em>Metamodel</em>}</li>
+ *   <li>{@link promota.processenactment.MgM.TransformationInOut#getProfiles <em>Profiles</em>}</li>
+ *   <li>{@link promota.processenactment.MgM.TransformationInOut#getTransformation <em>Transformation</em>}</li>
  * </ul>
  *
- * @see ca.magic.processenactment.MgM.MgMPackage#getTransformationInOut()
+ * @see promota.processenactment.MgM.MgMPackage#getTransformationInOut()
  * @model
  * @generated
  */
@@ -43,14 +43,14 @@ public interface TransformationInOut extends EObject {
 	 * <!-- end-user-doc -->
 	 * @return the value of the '<em>Reference</em>' attribute.
 	 * @see #setReference(String)
-	 * @see ca.magic.processenactment.MgM.MgMPackage#getTransformationInOut_Reference()
+	 * @see promota.processenactment.MgM.MgMPackage#getTransformationInOut_Reference()
 	 * @model
 	 * @generated
 	 */
 	String getReference();
 
 	/**
-	 * Sets the value of the '{@link ca.magic.processenactment.MgM.TransformationInOut#getReference <em>Reference</em>}' attribute.
+	 * Sets the value of the '{@link promota.processenactment.MgM.TransformationInOut#getReference <em>Reference</em>}' attribute.
 	 * <!-- begin-user-doc -->
 	 * <!-- end-user-doc -->
 	 * @param value the new value of the '<em>Reference</em>' attribute.
@@ -69,14 +69,14 @@ public interface TransformationInOut extends EObject {
 	 * <!-- end-user-doc -->
 	 * @return the value of the '<em>Metamodel Reference</em>' attribute.
 	 * @see #setMetamodelReference(String)
-	 * @see ca.magic.processenactment.MgM.MgMPackage#getTransformationInOut_MetamodelReference()
+	 * @see promota.processenactment.MgM.MgMPackage#getTransformationInOut_MetamodelReference()
 	 * @model
 	 * @generated
 	 */
 	String getMetamodelReference();
 
 	/**
-	 * Sets the value of the '{@link ca.magic.processenactment.MgM.TransformationInOut#getMetamodelReference <em>Metamodel Reference</em>}' attribute.
+	 * Sets the value of the '{@link promota.processenactment.MgM.TransformationInOut#getMetamodelReference <em>Metamodel Reference</em>}' attribute.
 	 * <!-- begin-user-doc -->
 	 * <!-- end-user-doc -->
 	 * @param value the new value of the '<em>Metamodel Reference</em>' attribute.
@@ -87,7 +87,7 @@ public interface TransformationInOut extends EObject {
 
 	/**
 	 * Returns the value of the '<em><b>Direction</b></em>' attribute.
-	 * The literals are from the enumeration {@link ca.magic.processenactment.MgM.Direction}.
+	 * The literals are from the enumeration {@link promota.processenactment.MgM.Direction}.
 	 * <!-- begin-user-doc -->
 	 * <p>
 	 * If the meaning of the '<em>Direction</em>' attribute isn't clear,
@@ -95,20 +95,20 @@ public interface TransformationInOut extends EObject {
 	 * </p>
 	 * <!-- end-user-doc -->
 	 * @return the value of the '<em>Direction</em>' attribute.
-	 * @see ca.magic.processenactment.MgM.Direction
+	 * @see promota.processenactment.MgM.Direction
 	 * @see #setDirection(Direction)
-	 * @see ca.magic.processenactment.MgM.MgMPackage#getTransformationInOut_Direction()
+	 * @see promota.processenactment.MgM.MgMPackage#getTransformationInOut_Direction()
 	 * @model
 	 * @generated
 	 */
 	Direction getDirection();
 
 	/**
-	 * Sets the value of the '{@link ca.magic.processenactment.MgM.TransformationInOut#getDirection <em>Direction</em>}' attribute.
+	 * Sets the value of the '{@link promota.processenactment.MgM.TransformationInOut#getDirection <em>Direction</em>}' attribute.
 	 * <!-- begin-user-doc -->
 	 * <!-- end-user-doc -->
 	 * @param value the new value of the '<em>Direction</em>' attribute.
-	 * @see ca.magic.processenactment.MgM.Direction
+	 * @see promota.processenactment.MgM.Direction
 	 * @see #getDirection()
 	 * @generated
 	 */
@@ -124,14 +124,14 @@ public interface TransformationInOut extends EObject {
 	 * <!-- end-user-doc -->
 	 * @return the value of the '<em>Metamodel</em>' reference.
 	 * @see #setMetamodel(MetaModel)
-	 * @see ca.magic.processenactment.MgM.MgMPackage#getTransformationInOut_Metamodel()
+	 * @see promota.processenactment.MgM.MgMPackage#getTransformationInOut_Metamodel()
 	 * @model
 	 * @generated
 	 */
 	MetaModel getMetamodel();
 
 	/**
-	 * Sets the value of the '{@link ca.magic.processenactment.MgM.TransformationInOut#getMetamodel <em>Metamodel</em>}' reference.
+	 * Sets the value of the '{@link promota.processenactment.MgM.TransformationInOut#getMetamodel <em>Metamodel</em>}' reference.
 	 * <!-- begin-user-doc -->
 	 * <!-- end-user-doc -->
 	 * @param value the new value of the '<em>Metamodel</em>' reference.
@@ -142,7 +142,7 @@ public interface TransformationInOut extends EObject {
 
 	/**
 	 * Returns the value of the '<em><b>Profiles</b></em>' reference list.
-	 * The list contents are of type {@link ca.magic.processenactment.MgM.Profile}.
+	 * The list contents are of type {@link promota.processenactment.MgM.Profile}.
 	 * <!-- begin-user-doc -->
 	 * <p>
 	 * If the meaning of the '<em>Profiles</em>' reference list isn't clear,
@@ -150,7 +150,7 @@ public interface TransformationInOut extends EObject {
 	 * </p>
 	 * <!-- end-user-doc -->
 	 * @return the value of the '<em>Profiles</em>' reference list.
-	 * @see ca.magic.processenactment.MgM.MgMPackage#getTransformationInOut_Profiles()
+	 * @see promota.processenactment.MgM.MgMPackage#getTransformationInOut_Profiles()
 	 * @model
 	 * @generated
 	 */
@@ -158,7 +158,7 @@ public interface TransformationInOut extends EObject {
 
 	/**
 	 * Returns the value of the '<em><b>Transformation</b></em>' container reference.
-	 * It is bidirectional and its opposite is '{@link ca.magic.processenactment.MgM.Transformation#getInouts <em>Inouts</em>}'.
+	 * It is bidirectional and its opposite is '{@link promota.processenactment.MgM.Transformation#getInouts <em>Inouts</em>}'.
 	 * <!-- begin-user-doc -->
 	 * <p>
 	 * If the meaning of the '<em>Transformation</em>' reference isn't clear,
@@ -167,15 +167,15 @@ public interface TransformationInOut extends EObject {
 	 * <!-- end-user-doc -->
 	 * @return the value of the '<em>Transformation</em>' container reference.
 	 * @see #setTransformation(Transformation)
-	 * @see ca.magic.processenactment.MgM.MgMPackage#getTransformationInOut_Transformation()
-	 * @see ca.magic.processenactment.MgM.Transformation#getInouts
+	 * @see promota.processenactment.MgM.MgMPackage#getTransformationInOut_Transformation()
+	 * @see promota.processenactment.MgM.Transformation#getInouts
 	 * @model opposite="inouts" transient="false"
 	 * @generated
 	 */
 	Transformation getTransformation();
 
 	/**
-	 * Sets the value of the '{@link ca.magic.processenactment.MgM.TransformationInOut#getTransformation <em>Transformation</em>}' container reference.
+	 * Sets the value of the '{@link promota.processenactment.MgM.TransformationInOut#getTransformation <em>Transformation</em>}' container reference.
 	 * <!-- begin-user-doc -->
 	 * <!-- end-user-doc -->
 	 * @param value the new value of the '<em>Transformation</em>' container reference.

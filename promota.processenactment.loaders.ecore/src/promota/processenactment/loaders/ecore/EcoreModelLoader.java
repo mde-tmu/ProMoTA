@@ -4,7 +4,7 @@
  * 
  * @author Guillaume Dupont
  ******************************************************************************/
-package ca.magic.processenactment.loaders.ecore;
+package promota.processenactment.loaders.ecore;
 
 import java.io.IOException;
 
@@ -16,11 +16,11 @@ import org.eclipse.emf.ecore.resource.Resource;
 import org.eclipse.emf.ecore.resource.ResourceSet;
 import org.eclipse.emf.ecore.xmi.impl.XMIResourceFactoryImpl;
 
-import ca.magic.processenactment.MgM.MetaModel;
-import ca.magic.processenactment.MgM.MgMManager;
-import ca.magic.processenactment.MgM.Timestamp;
-import ca.magic.processenactment.loaders.IModelLoader;
-import ca.magic.processenactment.loaders.ModelLoaderException;
+import promota.processenactment.MgM.MetaModel;
+import promota.processenactment.MgM.MgMManager;
+import promota.processenactment.MgM.Timestamp;
+import promota.processenactment.loaders.IModelLoader;
+import promota.processenactment.loaders.ModelLoaderException;
 
 /**
  * Model loader for Ecore-based models.
@@ -131,7 +131,7 @@ public class EcoreModelLoader implements IModelLoader {
 	 * @throws ModelLoaderException
 	 */
 	@Override
-	public ca.magic.processenactment.MgM.Resource doRegister(MgMManager manager, URI uri) throws ModelLoaderException {
+	public promota.processenactment.MgM.Resource doRegister(MgMManager manager, URI uri) throws ModelLoaderException {
 		String name = "";
 		String fileName = uri.lastSegment();
 		//String extension = fileName.substring(fileName.lastIndexOf('.')+1);
@@ -156,7 +156,7 @@ public class EcoreModelLoader implements IModelLoader {
 		EPackage pack = eobj.eClass().getEPackage();
 		
 		MetaModel metamodel = null;
-		ca.magic.processenactment.MgM.Resource metamodelrsc = manager.get(pack.getName());
+		promota.processenactment.MgM.Resource metamodelrsc = manager.get(pack.getName());
 		
 		if (metamodelrsc == null)
 			metamodelrsc = manager.getByURI(URI.createURI(pack.getNsURI()));

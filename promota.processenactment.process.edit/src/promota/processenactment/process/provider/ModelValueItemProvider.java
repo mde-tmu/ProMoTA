@@ -1,10 +1,10 @@
 /**
  */
-package ca.magic.processenactment.process.provider;
+package promota.processenactment.process.provider;
 
 
-import ca.magic.processenactment.process.ModelValue;
-import ca.magic.processenactment.process.ProcessPackage;
+import promota.processenactment.process.ModelValue;
+import promota.processenactment.process.ProcessPackage;
 
 import java.util.Collection;
 import java.util.List;
@@ -18,7 +18,7 @@ import org.eclipse.emf.edit.provider.ItemPropertyDescriptor;
 import org.eclipse.emf.edit.provider.ViewerNotification;
 
 /**
- * This is the item provider adapter for a {@link ca.magic.processenactment.process.ModelValue} object.
+ * This is the item provider adapter for a {@link promota.processenactment.process.ModelValue} object.
  * <!-- begin-user-doc -->
  * <!-- end-user-doc -->
  * @generated

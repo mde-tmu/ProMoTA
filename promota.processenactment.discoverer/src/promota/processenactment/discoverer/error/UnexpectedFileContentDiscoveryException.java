@@ -4,7 +4,7 @@
  * 
  * @author Guillaume Dupont
  ******************************************************************************/
-package ca.magic.processenactment.discoverer.error;
+package promota.processenactment.discoverer.error;
 
 /**
  * A specific type of loading discovery exception regarding files that are ill-formed.

@@ -1,16 +1,16 @@
 Manifest-Version: 1.0
 Bundle-ManifestVersion: 2
 Bundle-Name: %pluginName
-Bundle-SymbolicName: ca.magic.processenactment.weave;singleton:=true
+Bundle-SymbolicName: promota.processenactment.weave;singleton:=true
 Bundle-Version: 1.0.0.qualifier
 Bundle-ClassPath: .
 Bundle-Vendor: %providerName
 Bundle-Localization: plugin
-Export-Package: ca.magic.processenactment.weave
+Export-Package: promota.processenactment.weave
 Bundle-RequiredExecutionEnvironment: JavaSE-1.8
 Require-Bundle: org.eclipse.core.runtime,
  org.eclipse.emf.ecore;visibility:=reexport,
- ca.magic.processenactment.megamodel;visibility:=reexport,
+ promota.processenactment.megamodel;visibility:=reexport,
  org.eclipse.uml2.types;visibility:=reexport,
  org.eclipse.uml2.uml;visibility:=reexport
 Bundle-ActivationPolicy: lazy

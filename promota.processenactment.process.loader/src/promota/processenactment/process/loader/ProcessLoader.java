@@ -4,7 +4,7 @@
  * 
  * @author Omar Hassane
  ******************************************************************************/
-package ca.magic.processenactment.process.loader;
+package promota.processenactment.process.loader;
 
 import java.io.IOException;
 import java.util.ArrayList;
@@ -16,24 +16,24 @@ import org.eclipse.emf.ecore.resource.Resource;
 import org.eclipse.emf.ecore.resource.ResourceSet;
 import org.eclipse.emf.ecore.xmi.impl.XMIResourceFactoryImpl;
 
-import ca.magic.processenactment.MgM.MetaData;
-import ca.magic.processenactment.MgM.MetaModel;
-import ca.magic.processenactment.MgM.MgMManager;
-import ca.magic.processenactment.MgM.Profile;
-import ca.magic.processenactment.MgM.Timestamp;
-import ca.magic.processenactment.MgM.Transformation;
-import ca.magic.processenactment.loaders.IModelLoader;
-import ca.magic.processenactment.loaders.ITransformationLoader;
-import ca.magic.processenactment.loaders.ModelLoaderException;
-import ca.magic.processenactment.loaders.ModelLoaderFactory;
-import ca.magic.processenactment.loaders.ecore.EcoreMetaModelLoader;
-import ca.magic.processenactment.loaders.uml.UMLModelLoader;
-import ca.magic.processenactment.process.ProcessPackage;
-import ca.magic.processenactment.process.Value;
-import ca.magic.processenactment.process.Direction;
-import ca.magic.processenactment.process.ModelValue;
-import ca.magic.processenactment.process.Parameter;
-import ca.magic.processenactment.process.Process;
+import promota.processenactment.MgM.MetaData;
+import promota.processenactment.MgM.MetaModel;
+import promota.processenactment.MgM.MgMManager;
+import promota.processenactment.MgM.Profile;
+import promota.processenactment.MgM.Timestamp;
+import promota.processenactment.MgM.Transformation;
+import promota.processenactment.loaders.IModelLoader;
+import promota.processenactment.loaders.ITransformationLoader;
+import promota.processenactment.loaders.ModelLoaderException;
+import promota.processenactment.loaders.ModelLoaderFactory;
+import promota.processenactment.loaders.ecore.EcoreMetaModelLoader;
+import promota.processenactment.loaders.uml.UMLModelLoader;
+import promota.processenactment.process.ProcessPackage;
+import promota.processenactment.process.Value;
+import promota.processenactment.process.Direction;
+import promota.processenactment.process.ModelValue;
+import promota.processenactment.process.Parameter;
+import promota.processenactment.process.Process;
 
 public class ProcessLoader implements ITransformationLoader {
 	/**
@@ -88,7 +88,7 @@ public class ProcessLoader implements ITransformationLoader {
 	 */
 	@Override
 	public void registerMetamodel(MgMManager manager) throws ModelLoaderException {
-		ca.magic.processenactment.MgM.Resource mm = manager.get(EcoreMetaModelLoader.ECORE_METAMODEL_NAME);
+		promota.processenactment.MgM.Resource mm = manager.get(EcoreMetaModelLoader.ECORE_METAMODEL_NAME);
 		
 		if (mm == null || !(mm instanceof MetaModel))
 			throw new ModelLoaderException(ProcessLoader.class, "Ecore meta model cannot be found");
@@ -164,7 +164,7 @@ public class ProcessLoader implements ITransformationLoader {
 	 * @throws ModelLoaderException
 	 */
 	@Override
-	public ca.magic.processenactment.MgM.Resource doRegister(MgMManager manager, URI nuri) throws ModelLoaderException {
+	public promota.processenactment.MgM.Resource doRegister(MgMManager manager, URI nuri) throws ModelLoaderException {
 		URI uri = IModelLoader.normalize(nuri);
 		
 		 System.out.println("Process Loader.java ----------  NURI PROCESS " +nuri );
@@ -255,7 +255,7 @@ public class ProcessLoader implements ITransformationLoader {
 	 */
 	private static MetaModel tryRetrieving(MgMManager manager, URI uri) throws ModelLoaderException {
 		MetaModel mm = null;
-		ca.magic.processenactment.MgM.Resource r = manager.getByURI(uri);
+		promota.processenactment.MgM.Resource r = manager.getByURI(uri);
 		
 		if (r == null) {
 			IModelLoader ml = ModelLoaderFactory.defaultFactory().guessModelLoader(uri);
@@ -275,11 +275,11 @@ public class ProcessLoader implements ITransformationLoader {
 	 * @param dir direction
 	 * @return normalized direction
 	 */
-	private static ca.magic.processenactment.MgM.Direction getMgMDirection(ca.magic.processenactment.process.Direction dir) {
+	private static promota.processenactment.MgM.Direction getMgMDirection(promota.processenactment.process.Direction dir) {
 		if (dir == Direction.INPUT)
-			return ca.magic.processenactment.MgM.Direction.IN;
+			return promota.processenactment.MgM.Direction.IN;
 		else
-			return ca.magic.processenactment.MgM.Direction.OUT;
+			return promota.processenactment.MgM.Direction.OUT;
 	}
 
 }

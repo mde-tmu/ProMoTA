@@ -4,14 +4,14 @@
  * 
  * @author Guillaume Dupont
  ******************************************************************************/
-package ca.magic.processenactment.discoverer;
+package promota.processenactment.discoverer;
 
 import org.eclipse.core.commands.ExecutionEvent;
 import org.eclipse.core.runtime.IProgressMonitor;
 
-import ca.magic.processenactment.MgM.MgMManager;
-import ca.magic.processenactment.discoverer.error.DiscoveryException;
-import ca.magic.processenactment.loaders.ModelLoaderFactory;
+import promota.processenactment.MgM.MgMManager;
+import promota.processenactment.discoverer.error.DiscoveryException;
+import promota.processenactment.loaders.ModelLoaderFactory;
 
 /**
  * This class is an utility for defining one's own discoverer. It handles

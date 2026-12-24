@@ -6,26 +6,26 @@
  ******************************************************************************/
 /**
  */
-package ca.magic.processenactment.schedule.impl;
+package promota.processenactment.schedule.impl;
 
-import ca.magic.processenactment.schedule.Action;
-import ca.magic.processenactment.schedule.Condition;
-import ca.magic.processenactment.schedule.Control;
-import ca.magic.processenactment.schedule.Decision;
-import ca.magic.processenactment.schedule.EObjectParameterValue;
-import ca.magic.processenactment.schedule.Fork;
-import ca.magic.processenactment.schedule.Join;
-import ca.magic.processenactment.schedule.Merge;
-import ca.magic.processenactment.schedule.Node;
-import ca.magic.processenactment.schedule.Parameter;
-import ca.magic.processenactment.schedule.ParameterValue;
-import ca.magic.processenactment.schedule.ReferenceParameterValue;
-import ca.magic.processenactment.schedule.Schedule;
-import ca.magic.processenactment.schedule.ScheduleFactory;
-import ca.magic.processenactment.schedule.SchedulePackage;
-import ca.magic.processenactment.schedule.StringParameterValue;
-import ca.magic.processenactment.schedule.URIParameterValue;
-import ca.magic.processenactment.schedule.util.ScheduleValidator;
+import promota.processenactment.schedule.Action;
+import promota.processenactment.schedule.Condition;
+import promota.processenactment.schedule.Control;
+import promota.processenactment.schedule.Decision;
+import promota.processenactment.schedule.EObjectParameterValue;
+import promota.processenactment.schedule.Fork;
+import promota.processenactment.schedule.Join;
+import promota.processenactment.schedule.Merge;
+import promota.processenactment.schedule.Node;
+import promota.processenactment.schedule.Parameter;
+import promota.processenactment.schedule.ParameterValue;
+import promota.processenactment.schedule.ReferenceParameterValue;
+import promota.processenactment.schedule.Schedule;
+import promota.processenactment.schedule.ScheduleFactory;
+import promota.processenactment.schedule.SchedulePackage;
+import promota.processenactment.schedule.StringParameterValue;
+import promota.processenactment.schedule.URIParameterValue;
+import promota.processenactment.schedule.util.ScheduleValidator;
 import org.eclipse.emf.ecore.EAttribute;
 import org.eclipse.emf.ecore.EClass;
 import org.eclipse.emf.ecore.EDataType;
@@ -166,7 +166,7 @@ public class SchedulePackageImpl extends EPackageImpl implements SchedulePackage
 	 * <!-- begin-user-doc -->
 	 * <!-- end-user-doc -->
 	 * @see org.eclipse.emf.ecore.EPackage.Registry
-	 * @see ca.magic.processenactment.schedule.SchedulePackage#eNS_URI
+	 * @see promota.processenactment.schedule.SchedulePackage#eNS_URI
 	 * @see #init()
 	 * @generated
 	 */

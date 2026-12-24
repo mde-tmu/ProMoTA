@@ -6,10 +6,10 @@
  ******************************************************************************/
 /**
  */
-package ca.magic.processenactment.MgM.impl;
+package promota.processenactment.MgM.impl;
 
-import ca.magic.processenactment.MgM.Derived;
-import ca.magic.processenactment.MgM.MgMPackage;
+import promota.processenactment.MgM.Derived;
+import promota.processenactment.MgM.MgMPackage;
 
 import org.eclipse.emf.ecore.EClass;
 

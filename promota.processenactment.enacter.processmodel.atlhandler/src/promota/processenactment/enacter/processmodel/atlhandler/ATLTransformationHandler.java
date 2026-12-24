@@ -4,7 +4,7 @@
  * 
  * @author Omar Hassane
  ******************************************************************************/
-package ca.magic.processenactment.enacter.processmodel.atlhandler;
+package promota.processenactment.enacter.processmodel.atlhandler;
 
 import java.io.File;
 import java.io.FileInputStream;
@@ -38,13 +38,13 @@ import org.eclipse.m2m.atl.core.emf.EMFReferenceModel;
 import org.eclipse.m2m.atl.engine.compiler.AtlCompiler;
 import org.eclipse.m2m.atl.engine.emfvm.launch.EMFVMLauncher;
 
-import ca.magic.processenactment.MgM.Direction;
-import ca.magic.processenactment.MgM.MgMManager;
-import ca.magic.processenactment.MgM.Resource;
-import ca.magic.processenactment.MgM.Transformation;
-import ca.magic.processenactment.enacter.processmodel.handlers.AbstractTransformationProcessModelHandler;
-import ca.magic.processenactment.loaders.atl.ATLTransformationLoader;
-import ca.magic.processenactment.traceabilitySupport.TransformationAugmenter;
+import promota.processenactment.MgM.Direction;
+import promota.processenactment.MgM.MgMManager;
+import promota.processenactment.MgM.Resource;
+import promota.processenactment.MgM.Transformation;
+import promota.processenactment.enacter.processmodel.handlers.AbstractTransformationProcessModelHandler;
+import promota.processenactment.loaders.atl.ATLTransformationLoader;
+import promota.processenactment.traceabilitySupport.TransformationAugmenter;
 
 
 
@@ -157,7 +157,7 @@ public class ATLTransformationHandler extends AbstractTransformationProcessModel
 		Transformation transformation = transformation();
 		String transformationName  = transformation.getName();
 		IReferenceModel traceRef = modelFactory.newReferenceModel();
-		injector.inject(traceRef, "file:/Users/marko/eclipse-workspaces/maple-t-2021-clean/ca.magic.processenactment.traceabilitySupport/resources/Trace.ecore");
+		injector.inject(traceRef, "file:/Users/marko/eclipse-workspaces/maple-t-2021-clean/promota.processenactment.traceabilitySupport/resources/Trace.ecore");
 		
 		
 		

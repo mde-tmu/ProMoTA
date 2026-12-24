@@ -6,14 +6,14 @@
  ******************************************************************************/
 /**
  */
-package ca.magic.processenactment.weave.activitydiagram.Weave.impl;
+package promota.processenactment.weave.activitydiagram.Weave.impl;
 
-import ca.magic.processenactment.MgM.TransformationInOut;
+import promota.processenactment.MgM.TransformationInOut;
 
-import ca.magic.processenactment.weave.activitydiagram.Weave.ActionMapping;
-import ca.magic.processenactment.weave.activitydiagram.Weave.InOutMapping;
-import ca.magic.processenactment.weave.activitydiagram.Weave.ObjectNodeMapping;
-import ca.magic.processenactment.weave.activitydiagram.Weave.WeavePackage;
+import promota.processenactment.weave.activitydiagram.Weave.ActionMapping;
+import promota.processenactment.weave.activitydiagram.Weave.InOutMapping;
+import promota.processenactment.weave.activitydiagram.Weave.ObjectNodeMapping;
+import promota.processenactment.weave.activitydiagram.Weave.WeavePackage;
 
 import org.eclipse.emf.common.notify.Notification;
 import org.eclipse.emf.common.notify.NotificationChain;
@@ -31,9 +31,9 @@ import org.eclipse.emf.ecore.impl.ENotificationImpl;
  * The following features are implemented:
  * </p>
  * <ul>
- *   <li>{@link ca.magic.processenactment.weave.activitydiagram.Weave.impl.InOutMappingImpl#getTransformation <em>Transformation</em>}</li>
- *   <li>{@link ca.magic.processenactment.weave.activitydiagram.Weave.impl.InOutMappingImpl#getInout <em>Inout</em>}</li>
- *   <li>{@link ca.magic.processenactment.weave.activitydiagram.Weave.impl.InOutMappingImpl#getMapping <em>Mapping</em>}</li>
+ *   <li>{@link promota.processenactment.weave.activitydiagram.Weave.impl.InOutMappingImpl#getTransformation <em>Transformation</em>}</li>
+ *   <li>{@link promota.processenactment.weave.activitydiagram.Weave.impl.InOutMappingImpl#getInout <em>Inout</em>}</li>
+ *   <li>{@link promota.processenactment.weave.activitydiagram.Weave.impl.InOutMappingImpl#getMapping <em>Mapping</em>}</li>
  * </ul>
  *
  * @generated

@@ -6,11 +6,11 @@
  ******************************************************************************/
 /**
  */
-package ca.magic.processenactment.weave.activitydiagram.Weave.impl;
+package promota.processenactment.weave.activitydiagram.Weave.impl;
 
-import ca.magic.processenactment.weave.activitydiagram.Weave.ElementMapping;
-import ca.magic.processenactment.weave.activitydiagram.Weave.MgMMapping;
-import ca.magic.processenactment.weave.activitydiagram.Weave.WeavePackage;
+import promota.processenactment.weave.activitydiagram.Weave.ElementMapping;
+import promota.processenactment.weave.activitydiagram.Weave.MgMMapping;
+import promota.processenactment.weave.activitydiagram.Weave.WeavePackage;
 
 import org.eclipse.emf.common.notify.Notification;
 import org.eclipse.emf.common.notify.NotificationChain;
@@ -31,7 +31,7 @@ import org.eclipse.emf.ecore.util.EcoreUtil;
  * The following features are implemented:
  * </p>
  * <ul>
- *   <li>{@link ca.magic.processenactment.weave.activitydiagram.Weave.impl.ElementMappingImpl#getMegamodel <em>Megamodel</em>}</li>
+ *   <li>{@link promota.processenactment.weave.activitydiagram.Weave.impl.ElementMappingImpl#getMegamodel <em>Megamodel</em>}</li>
  * </ul>
  *
  * @generated

@@ -1,14 +1,14 @@
 Manifest-Version: 1.0
 Bundle-ManifestVersion: 2
 Bundle-Name: AcceleoHandler
-Bundle-SymbolicName: ca.magic.processenactment.enacter.processmodel.acceleohandler;singleton:=true
+Bundle-SymbolicName: promota.processenactment.enacter.processmodel.acceleohandler;singleton:=true
 Bundle-Version: 1.0.0.qualifier
-Automatic-Module-Name: ca.magic.processenactment.enacter.processmodel.acceleohandler
+Automatic-Module-Name: promota.processenactment.enacter.processmodel.acceleohandler
 Bundle-RequiredExecutionEnvironment: JavaSE-15
-Require-Bundle: ca.magic.processenactment.enacter.processmodel,
+Require-Bundle: promota.processenactment.enacter.processmodel,
  org.eclipse.equinox.registry,
- ca.magic.processenactment.megamodel,
- ca.magic.processenactment.loaders.acceleo;bundle-version="1.0.0",
+ promota.processenactment.megamodel,
+ promota.processenactment.loaders.acceleo;bundle-version="1.0.0",
  org.eclipse.emf.common,
  org.eclipse.acceleo.common;bundle-version="3.7.11",
  org.eclipse.acceleo.model;bundle-version="3.7.11",
@@ -18,5 +18,5 @@ Require-Bundle: ca.magic.processenactment.enacter.processmodel,
  org.eclipse.uml2.common;bundle-version="2.5.0",
  org.eclipse.uml2.uml;bundle-version="5.5.0",
  org.eclipse.acceleo.parser;bundle-version="3.7.11",
- ca.magic.processenactment.traceabilitySupport
-Export-Package: ca.magic.processenactment.enacter.processmodel.acceleohandler
+ promota.processenactment.traceabilitySupport
+Export-Package: promota.processenactment.enacter.processmodel.acceleohandler

@@ -4,7 +4,7 @@
  * 
  * @author Guillaume Dupont
  ******************************************************************************/
-package ca.magic.processenactment.launcher;
+package promota.processenactment.launcher;
 
 /**
  * Special type of exception that can occurs during the translation of a process model.

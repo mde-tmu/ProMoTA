@@ -6,7 +6,7 @@
  ******************************************************************************/
 /**
  */
-package ca.magic.processenactment.schedule;
+package promota.processenactment.schedule;
 
 import org.eclipse.emf.common.util.EList;
 
@@ -21,19 +21,19 @@ import org.eclipse.emf.ecore.EObject;
  * The following features are supported:
  * </p>
  * <ul>
- *   <li>{@link ca.magic.processenactment.schedule.Node#getSchedule <em>Schedule</em>}</li>
- *   <li>{@link ca.magic.processenactment.schedule.Node#getPrevious <em>Previous</em>}</li>
- *   <li>{@link ca.magic.processenactment.schedule.Node#getNext <em>Next</em>}</li>
+ *   <li>{@link promota.processenactment.schedule.Node#getSchedule <em>Schedule</em>}</li>
+ *   <li>{@link promota.processenactment.schedule.Node#getPrevious <em>Previous</em>}</li>
+ *   <li>{@link promota.processenactment.schedule.Node#getNext <em>Next</em>}</li>
  * </ul>
  *
- * @see ca.magic.processenactment.schedule.SchedulePackage#getNode()
+ * @see promota.processenactment.schedule.SchedulePackage#getNode()
  * @model abstract="true"
  * @generated
  */
 public interface Node extends EObject {
 	/**
 	 * Returns the value of the '<em><b>Schedule</b></em>' container reference.
-	 * It is bidirectional and its opposite is '{@link ca.magic.processenactment.schedule.Schedule#getNodes <em>Nodes</em>}'.
+	 * It is bidirectional and its opposite is '{@link promota.processenactment.schedule.Schedule#getNodes <em>Nodes</em>}'.
 	 * <!-- begin-user-doc -->
 	 * <p>
 	 * If the meaning of the '<em>Schedule</em>' container reference isn't clear,
@@ -42,15 +42,15 @@ public interface Node extends EObject {
 	 * <!-- end-user-doc -->
 	 * @return the value of the '<em>Schedule</em>' container reference.
 	 * @see #setSchedule(Schedule)
-	 * @see ca.magic.processenactment.schedule.SchedulePackage#getNode_Schedule()
-	 * @see ca.magic.processenactment.schedule.Schedule#getNodes
+	 * @see promota.processenactment.schedule.SchedulePackage#getNode_Schedule()
+	 * @see promota.processenactment.schedule.Schedule#getNodes
 	 * @model opposite="nodes" transient="false"
 	 * @generated
 	 */
 	Schedule getSchedule();
 
 	/**
-	 * Sets the value of the '{@link ca.magic.processenactment.schedule.Node#getSchedule <em>Schedule</em>}' container reference.
+	 * Sets the value of the '{@link promota.processenactment.schedule.Node#getSchedule <em>Schedule</em>}' container reference.
 	 * <!-- begin-user-doc -->
 	 * <!-- end-user-doc -->
 	 * @param value the new value of the '<em>Schedule</em>' container reference.
@@ -61,8 +61,8 @@ public interface Node extends EObject {
 
 	/**
 	 * Returns the value of the '<em><b>Previous</b></em>' reference list.
-	 * The list contents are of type {@link ca.magic.processenactment.schedule.Node}.
-	 * It is bidirectional and its opposite is '{@link ca.magic.processenactment.schedule.Node#getNext <em>Next</em>}'.
+	 * The list contents are of type {@link promota.processenactment.schedule.Node}.
+	 * It is bidirectional and its opposite is '{@link promota.processenactment.schedule.Node#getNext <em>Next</em>}'.
 	 * <!-- begin-user-doc -->
 	 * <p>
 	 * If the meaning of the '<em>Previous</em>' reference list isn't clear,
@@ -70,8 +70,8 @@ public interface Node extends EObject {
 	 * </p>
 	 * <!-- end-user-doc -->
 	 * @return the value of the '<em>Previous</em>' reference list.
-	 * @see ca.magic.processenactment.schedule.SchedulePackage#getNode_Previous()
-	 * @see ca.magic.processenactment.schedule.Node#getNext
+	 * @see promota.processenactment.schedule.SchedulePackage#getNode_Previous()
+	 * @see promota.processenactment.schedule.Node#getNext
 	 * @model opposite="next"
 	 * @generated
 	 */
@@ -79,8 +79,8 @@ public interface Node extends EObject {
 
 	/**
 	 * Returns the value of the '<em><b>Next</b></em>' reference list.
-	 * The list contents are of type {@link ca.magic.processenactment.schedule.Node}.
-	 * It is bidirectional and its opposite is '{@link ca.magic.processenactment.schedule.Node#getPrevious <em>Previous</em>}'.
+	 * The list contents are of type {@link promota.processenactment.schedule.Node}.
+	 * It is bidirectional and its opposite is '{@link promota.processenactment.schedule.Node#getPrevious <em>Previous</em>}'.
 	 * <!-- begin-user-doc -->
 	 * <p>
 	 * If the meaning of the '<em>Next</em>' reference list isn't clear,
@@ -88,8 +88,8 @@ public interface Node extends EObject {
 	 * </p>
 	 * <!-- end-user-doc -->
 	 * @return the value of the '<em>Next</em>' reference list.
-	 * @see ca.magic.processenactment.schedule.SchedulePackage#getNode_Next()
-	 * @see ca.magic.processenactment.schedule.Node#getPrevious
+	 * @see promota.processenactment.schedule.SchedulePackage#getNode_Next()
+	 * @see promota.processenactment.schedule.Node#getPrevious
 	 * @model opposite="previous"
 	 * @generated
 	 */

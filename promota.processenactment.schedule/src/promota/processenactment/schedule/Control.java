@@ -6,7 +6,7 @@
  ******************************************************************************/
 /**
  */
-package ca.magic.processenactment.schedule;
+package promota.processenactment.schedule;
 
 
 /**
@@ -15,7 +15,7 @@ package ca.magic.processenactment.schedule;
  * <!-- end-user-doc -->
  *
  *
- * @see ca.magic.processenactment.schedule.SchedulePackage#getControl()
+ * @see promota.processenactment.schedule.SchedulePackage#getControl()
  * @model abstract="true"
  * @generated
  */

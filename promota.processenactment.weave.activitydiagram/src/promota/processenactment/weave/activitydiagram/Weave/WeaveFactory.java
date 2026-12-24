@@ -6,7 +6,7 @@
  ******************************************************************************/
 /**
  */
-package ca.magic.processenactment.weave.activitydiagram.Weave;
+package promota.processenactment.weave.activitydiagram.Weave;
 
 import org.eclipse.emf.ecore.EFactory;
 
@@ -15,7 +15,7 @@ import org.eclipse.emf.ecore.EFactory;
  * The <b>Factory</b> for the model.
  * It provides a create method for each non-abstract class of the model.
  * <!-- end-user-doc -->
- * @see ca.magic.processenactment.weave.activitydiagram.Weave.WeavePackage
+ * @see promota.processenactment.weave.activitydiagram.Weave.WeavePackage
  * @generated
  */
 public interface WeaveFactory extends EFactory {
@@ -25,7 +25,7 @@ public interface WeaveFactory extends EFactory {
 	 * <!-- end-user-doc -->
 	 * @generated
 	 */
-	WeaveFactory eINSTANCE = ca.magic.processenactment.weave.activitydiagram.Weave.impl.WeaveFactoryImpl.init();
+	WeaveFactory eINSTANCE = promota.processenactment.weave.activitydiagram.Weave.impl.WeaveFactoryImpl.init();
 
 	/**
 	 * Returns a new object of class '<em>Mg MMapping</em>'.

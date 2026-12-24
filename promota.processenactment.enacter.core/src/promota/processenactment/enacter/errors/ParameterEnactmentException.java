@@ -4,10 +4,10 @@
  * 
  * @author Guillaume Dupont
  ******************************************************************************/
-package ca.magic.processenactment.enacter.errors;
+package promota.processenactment.enacter.errors;
 
-import ca.magic.processenactment.schedule.Node;
-import ca.magic.processenactment.schedule.Schedule;
+import promota.processenactment.schedule.Node;
+import promota.processenactment.schedule.Schedule;
 
 /**
  * Exception that can be raised because of a parameter of an action.

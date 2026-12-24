@@ -4,7 +4,7 @@
  * 
  * @author Guillaume Dupont
  ******************************************************************************/
-package ca.magic.processenactment.enacter.processmodel.handlers;
+package promota.processenactment.enacter.processmodel.handlers;
 
 import java.util.HashMap;
 import java.util.Map;
@@ -13,11 +13,11 @@ import org.eclipse.core.runtime.IProgressMonitor;
 import org.eclipse.core.runtime.NullProgressMonitor;
 import org.eclipse.emf.common.util.URI;
 
-import ca.magic.processenactment.MgM.MgMManager;
-import ca.magic.processenactment.MgM.Resource;
-import ca.magic.processenactment.enacter.errors.InitializationEnactmentException;
-import ca.magic.processenactment.enacter.errors.ParameterEnactmentException;
-import ca.magic.processenactment.enacter.handlers.IScheduleHandler;
+import promota.processenactment.MgM.MgMManager;
+import promota.processenactment.MgM.Resource;
+import promota.processenactment.enacter.errors.InitializationEnactmentException;
+import promota.processenactment.enacter.errors.ParameterEnactmentException;
+import promota.processenactment.enacter.handlers.IScheduleHandler;
 
 /**
  * Implementation of the IScheduleHandler interface that wraps another type

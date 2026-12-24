@@ -6,9 +6,9 @@
  ******************************************************************************/
 /**
  */
-package ca.magic.processenactment.schedule.util;
+package promota.processenactment.schedule.util;
 
-import ca.magic.processenactment.schedule.*;
+import promota.processenactment.schedule.*;
 
 import java.util.Map;
 
@@ -25,7 +25,7 @@ import org.eclipse.emf.ecore.util.EObjectValidator;
  * <!-- begin-user-doc -->
  * The <b>Validator</b> for the model.
  * <!-- end-user-doc -->
- * @see ca.magic.processenactment.schedule.SchedulePackage
+ * @see promota.processenactment.schedule.SchedulePackage
  * @generated
  */
 public class ScheduleValidator extends EObjectValidator {
@@ -45,7 +45,7 @@ public class ScheduleValidator extends EObjectValidator {
 	 * @see org.eclipse.emf.common.util.Diagnostic#getCode()
 	 * @generated
 	 */
-	public static final String DIAGNOSTIC_SOURCE = "ca.magic.processenactment.schedule";
+	public static final String DIAGNOSTIC_SOURCE = "promota.processenactment.schedule";
 
 	/**
 	 * A constant with a fixed name that can be used as the base value for additional hand written constants.

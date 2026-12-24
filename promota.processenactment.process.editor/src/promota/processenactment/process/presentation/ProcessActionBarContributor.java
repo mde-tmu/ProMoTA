@@ -1,6 +1,6 @@
 /**
  */
-package ca.magic.processenactment.process.presentation;
+package promota.processenactment.process.presentation;
 
 import java.util.ArrayList;
 import java.util.Collection;
@@ -178,7 +178,7 @@ public class ProcessActionBarContributor
 	public void contributeToMenu(IMenuManager menuManager) {
 		super.contributeToMenu(menuManager);
 
-		IMenuManager submenuManager = new MenuManager(ProcessEditorPlugin.INSTANCE.getString("_UI_ProcessEditor_menu"), "ca.magic.processenactment.processMenuID");
+		IMenuManager submenuManager = new MenuManager(ProcessEditorPlugin.INSTANCE.getString("_UI_ProcessEditor_menu"), "promota.processenactment.processMenuID");
 		menuManager.insertAfter("additions", submenuManager);
 		submenuManager.add(new Separator("settings"));
 		submenuManager.add(new Separator("actions"));

@@ -2,12 +2,12 @@
 <?eclipse version="3.4"?>
 <plugin>
    <extension
-         point="ca.magic.processenactment.extensions.modelloader">
+         point="promota.processenactment.extensions.modelloader">
       <modelloader
-            class="ca.magic.processenactment.process.loader.ProcessLoader"
-            name="ca.magic.processenactment.process.loader.ProcessLoader">
+            class="promota.processenactment.process.loader.ProcessLoader"
+            name="promota.processenactment.process.loader.ProcessLoader">
          <requires
-               name="ca.magic.processenactment.loaders.ecore.EcoreMetaModelLoader">
+               name="promota.processenactment.loaders.ecore.EcoreMetaModelLoader">
          </requires>
       </modelloader>
    </extension>

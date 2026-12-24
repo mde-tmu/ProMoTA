@@ -6,9 +6,9 @@
  ******************************************************************************/
 /**
  */
-package ca.magic.processenactment.weave.activitydiagram.Weave.util;
+package promota.processenactment.weave.activitydiagram.Weave.util;
 
-import ca.magic.processenactment.weave.activitydiagram.Weave.*;
+import promota.processenactment.weave.activitydiagram.Weave.*;
 
 import org.eclipse.emf.common.notify.Adapter;
 import org.eclipse.emf.common.notify.Notifier;
@@ -22,7 +22,7 @@ import org.eclipse.emf.ecore.EObject;
  * The <b>Adapter Factory</b> for the model.
  * It provides an adapter <code>createXXX</code> method for each class of the model.
  * <!-- end-user-doc -->
- * @see ca.magic.processenactment.weave.activitydiagram.Weave.WeavePackage
+ * @see promota.processenactment.weave.activitydiagram.Weave.WeavePackage
  * @generated
  */
 public class WeaveAdapterFactory extends AdapterFactoryImpl {
@@ -114,13 +114,13 @@ public class WeaveAdapterFactory extends AdapterFactoryImpl {
 
 
 	/**
-	 * Creates a new adapter for an object of class '{@link ca.magic.processenactment.weave.activitydiagram.Weave.MgMMapping <em>Mg MMapping</em>}'.
+	 * Creates a new adapter for an object of class '{@link promota.processenactment.weave.activitydiagram.Weave.MgMMapping <em>Mg MMapping</em>}'.
 	 * <!-- begin-user-doc -->
 	 * This default implementation returns null so that we can easily ignore cases;
 	 * it's useful to ignore a case when inheritance will catch all the cases anyway.
 	 * <!-- end-user-doc -->
 	 * @return the new adapter.
-	 * @see ca.magic.processenactment.weave.activitydiagram.Weave.MgMMapping
+	 * @see promota.processenactment.weave.activitydiagram.Weave.MgMMapping
 	 * @generated
 	 */
 	public Adapter createMgMMappingAdapter() {
@@ -128,13 +128,13 @@ public class WeaveAdapterFactory extends AdapterFactoryImpl {
 	}
 
 	/**
-	 * Creates a new adapter for an object of class '{@link ca.magic.processenactment.weave.activitydiagram.Weave.ElementMapping <em>Element Mapping</em>}'.
+	 * Creates a new adapter for an object of class '{@link promota.processenactment.weave.activitydiagram.Weave.ElementMapping <em>Element Mapping</em>}'.
 	 * <!-- begin-user-doc -->
 	 * This default implementation returns null so that we can easily ignore cases;
 	 * it's useful to ignore a case when inheritance will catch all the cases anyway.
 	 * <!-- end-user-doc -->
 	 * @return the new adapter.
-	 * @see ca.magic.processenactment.weave.activitydiagram.Weave.ElementMapping
+	 * @see promota.processenactment.weave.activitydiagram.Weave.ElementMapping
 	 * @generated
 	 */
 	public Adapter createElementMappingAdapter() {
@@ -142,13 +142,13 @@ public class WeaveAdapterFactory extends AdapterFactoryImpl {
 	}
 
 	/**
-	 * Creates a new adapter for an object of class '{@link ca.magic.processenactment.weave.activitydiagram.Weave.ActionMapping <em>Action Mapping</em>}'.
+	 * Creates a new adapter for an object of class '{@link promota.processenactment.weave.activitydiagram.Weave.ActionMapping <em>Action Mapping</em>}'.
 	 * <!-- begin-user-doc -->
 	 * This default implementation returns null so that we can easily ignore cases;
 	 * it's useful to ignore a case when inheritance will catch all the cases anyway.
 	 * <!-- end-user-doc -->
 	 * @return the new adapter.
-	 * @see ca.magic.processenactment.weave.activitydiagram.Weave.ActionMapping
+	 * @see promota.processenactment.weave.activitydiagram.Weave.ActionMapping
 	 * @generated
 	 */
 	public Adapter createActionMappingAdapter() {
@@ -156,13 +156,13 @@ public class WeaveAdapterFactory extends AdapterFactoryImpl {
 	}
 
 	/**
-	 * Creates a new adapter for an object of class '{@link ca.magic.processenactment.weave.activitydiagram.Weave.ObjectNodeMapping <em>Object Node Mapping</em>}'.
+	 * Creates a new adapter for an object of class '{@link promota.processenactment.weave.activitydiagram.Weave.ObjectNodeMapping <em>Object Node Mapping</em>}'.
 	 * <!-- begin-user-doc -->
 	 * This default implementation returns null so that we can easily ignore cases;
 	 * it's useful to ignore a case when inheritance will catch all the cases anyway.
 	 * <!-- end-user-doc -->
 	 * @return the new adapter.
-	 * @see ca.magic.processenactment.weave.activitydiagram.Weave.ObjectNodeMapping
+	 * @see promota.processenactment.weave.activitydiagram.Weave.ObjectNodeMapping
 	 * @generated
 	 */
 	public Adapter createObjectNodeMappingAdapter() {
@@ -170,13 +170,13 @@ public class WeaveAdapterFactory extends AdapterFactoryImpl {
 	}
 
 	/**
-	 * Creates a new adapter for an object of class '{@link ca.magic.processenactment.weave.activitydiagram.Weave.InOutMapping <em>In Out Mapping</em>}'.
+	 * Creates a new adapter for an object of class '{@link promota.processenactment.weave.activitydiagram.Weave.InOutMapping <em>In Out Mapping</em>}'.
 	 * <!-- begin-user-doc -->
 	 * This default implementation returns null so that we can easily ignore cases;
 	 * it's useful to ignore a case when inheritance will catch all the cases anyway.
 	 * <!-- end-user-doc -->
 	 * @return the new adapter.
-	 * @see ca.magic.processenactment.weave.activitydiagram.Weave.InOutMapping
+	 * @see promota.processenactment.weave.activitydiagram.Weave.InOutMapping
 	 * @generated
 	 */
 	public Adapter createInOutMappingAdapter() {

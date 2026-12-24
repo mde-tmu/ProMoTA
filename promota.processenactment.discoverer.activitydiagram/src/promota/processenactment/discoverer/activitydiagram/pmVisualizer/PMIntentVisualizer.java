@@ -5,7 +5,7 @@
  * 
  * @author Omar Hassane
  ******************************************************************************/
-package ca.magic.processenactment.discoverer.activitydiagram.pmVisualizer;
+package promota.processenactment.discoverer.activitydiagram.pmVisualizer;
 
 import java.util.HashMap;
 import java.util.HashSet;
@@ -15,7 +15,7 @@ import java.util.Set;
 import org.eclipse.uml2.uml.Activity;
 import org.eclipse.uml2.uml.OpaqueAction;
 
-import ca.magic.processenactment.discoverer.activitydiagram.ProcessModelDiscoverer;
+import promota.processenactment.discoverer.activitydiagram.ProcessModelDiscoverer;
 
 public class PMIntentVisualizer {
 	private StringBuffer builder = null;

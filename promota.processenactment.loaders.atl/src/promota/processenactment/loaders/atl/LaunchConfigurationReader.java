@@ -4,7 +4,7 @@
  * 
  * @author Guillaume Dupont
  ******************************************************************************/
-package ca.magic.processenactment.loaders.atl;
+package promota.processenactment.loaders.atl;
 
 import java.io.IOException;
 import java.net.MalformedURLException;
@@ -126,7 +126,7 @@ public interface LaunchConfigurationReader {
 			uris = convertPaths(paths);
 		} catch (IOException e) {
 			throw new CoreException(new Status(
-				Status.ERROR, "ca.magic.processenactment.loaders.atl", "Unable to retrieve models path from ATL launch configuration.", e
+				Status.ERROR, "promota.processenactment.loaders.atl", "Unable to retrieve models path from ATL launch configuration.", e
 			));
 		}
 		

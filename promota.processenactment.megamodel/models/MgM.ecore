@@ -137,5 +137,5 @@
     <eLiterals name="IN"/>
     <eLiterals name="OUT" value="1"/>
   </eClassifiers>
-  <eClassifiers xsi:type="ecore:EDataType" name="Timestamp" instanceClassName="ca.magic.processenactment.MgM.Timestamp"/>
+  <eClassifiers xsi:type="ecore:EDataType" name="Timestamp" instanceClassName="promota.processenactment.MgM.Timestamp"/>
 </ecore:EPackage>

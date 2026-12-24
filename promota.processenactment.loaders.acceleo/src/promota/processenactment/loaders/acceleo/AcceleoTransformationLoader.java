@@ -2,7 +2,7 @@
  * Acceleo support for MAPLE-T.
  * @author Marko Mijalkovic
  */
-package ca.magic.processenactment.loaders.acceleo;
+package promota.processenactment.loaders.acceleo;
 
 import java.io.File;
 import java.io.FileInputStream;
@@ -28,17 +28,17 @@ import org.eclipse.emf.ecore.xmi.impl.EcoreResourceFactoryImpl;
 import org.eclipse.emf.ecore.xmi.impl.XMILoadImpl;
 import org.eclipse.m2m.atl.common.OCL.OclModel;
 
-import ca.magic.processenactment.MgM.Direction;
-import ca.magic.processenactment.MgM.MetaModel;
-import ca.magic.processenactment.MgM.MgMManager;
-import ca.magic.processenactment.MgM.Profile;
-import ca.magic.processenactment.MgM.Transformation;
-import ca.magic.processenactment.loaders.IModelLoader;
-import ca.magic.processenactment.loaders.ITransformationLoader;
-import ca.magic.processenactment.loaders.ModelLoaderException;
-import ca.magic.processenactment.loaders.ModelLoaderFactory;
-import ca.magic.processenactment.loaders.ecore.EcoreMetaModelLoader;
-import ca.magic.processenactment.loaders.ecore.EcoreModelLoader;
+import promota.processenactment.MgM.Direction;
+import promota.processenactment.MgM.MetaModel;
+import promota.processenactment.MgM.MgMManager;
+import promota.processenactment.MgM.Profile;
+import promota.processenactment.MgM.Transformation;
+import promota.processenactment.loaders.IModelLoader;
+import promota.processenactment.loaders.ITransformationLoader;
+import promota.processenactment.loaders.ModelLoaderException;
+import promota.processenactment.loaders.ModelLoaderFactory;
+import promota.processenactment.loaders.ecore.EcoreMetaModelLoader;
+import promota.processenactment.loaders.ecore.EcoreModelLoader;
 
 @SuppressWarnings("restriction")
 public class AcceleoTransformationLoader implements ITransformationLoader {
@@ -77,7 +77,7 @@ public class AcceleoTransformationLoader implements ITransformationLoader {
 //			return;			
 //		}
 		
-		ca.magic.processenactment.MgM.Resource mm = manager.get(EcoreMetaModelLoader.ECORE_METAMODEL_NAME);
+		promota.processenactment.MgM.Resource mm = manager.get(EcoreMetaModelLoader.ECORE_METAMODEL_NAME);
 		
 		if (mm == null || !(mm instanceof MetaModel))
 			throw new ModelLoaderException(AcceleoTransformationLoader.class, "Ecore meta model cannot be found");
@@ -116,7 +116,7 @@ public class AcceleoTransformationLoader implements ITransformationLoader {
 	}
 
 	@Override
-	public ca.magic.processenactment.MgM.Resource doRegister(MgMManager manager, URI uri) throws ModelLoaderException { 
+	public promota.processenactment.MgM.Resource doRegister(MgMManager manager, URI uri) throws ModelLoaderException { 
 		String tName = uri.lastSegment().replace(".java$", "");
 		Transformation trans = manager.registerTransformation(tName, uri, manager.userProvidedOrigin(), null, mtl);
 
@@ -148,7 +148,7 @@ public class AcceleoTransformationLoader implements ITransformationLoader {
 		
 		// Try to resolve NSURIs by comparing to NSURIs of existing models.
 		if (mm == null && mmname.startsWith("http")) {
-			for (ca.magic.processenactment.MgM.Resource r : manager.getMegaModel().getResources()) {
+			for (promota.processenactment.MgM.Resource r : manager.getMegaModel().getResources()) {
 				if (r instanceof MetaModel) {
 					MetaModel rmm = (MetaModel)r;
 					URI rmmuri = rmm.getUri();
@@ -186,7 +186,7 @@ public class AcceleoTransformationLoader implements ITransformationLoader {
 	 */
 	private static MetaModel tryRetrieving(MgMManager manager, URI uri) throws ModelLoaderException {
 		MetaModel mm = null;
-		ca.magic.processenactment.MgM.Resource r = manager.getByURI(uri);
+		promota.processenactment.MgM.Resource r = manager.getByURI(uri);
 		
 		if (r == null) {
 			IModelLoader ml = ModelLoaderFactory.defaultFactory().guessModelLoader(uri);

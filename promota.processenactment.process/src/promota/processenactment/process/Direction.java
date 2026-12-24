@@ -1,6 +1,6 @@
 /**
  */
-package ca.magic.processenactment.process;
+package promota.processenactment.process;
 
 import java.util.Arrays;
 import java.util.Collections;
@@ -13,7 +13,7 @@ import org.eclipse.emf.common.util.Enumerator;
  * A representation of the literals of the enumeration '<em><b>Direction</b></em>',
  * and utility methods for working with them.
  * <!-- end-user-doc -->
- * @see ca.magic.processenactment.process.ProcessPackage#getDirection()
+ * @see promota.processenactment.process.ProcessPackage#getDirection()
  * @model
  * @generated
  */

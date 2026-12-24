@@ -6,9 +6,9 @@
  ******************************************************************************/
 /**
  */
-package ca.magic.processenactment.schedule.util;
+package promota.processenactment.schedule.util;
 
-import ca.magic.processenactment.schedule.*;
+import promota.processenactment.schedule.*;
 
 import org.eclipse.emf.ecore.EObject;
 import org.eclipse.emf.ecore.EPackage;
@@ -25,7 +25,7 @@ import org.eclipse.emf.ecore.util.Switch;
  * until a non-null result is returned,
  * which is the result of the switch.
  * <!-- end-user-doc -->
- * @see ca.magic.processenactment.schedule.SchedulePackage
+ * @see promota.processenactment.schedule.SchedulePackage
  * @generated
  */
 public class ScheduleSwitch<T> extends Switch<T> {

@@ -6,7 +6,7 @@
  ******************************************************************************/
 /**
  */
-package ca.magic.processenactment.MgM;
+package promota.processenactment.MgM;
 
 import org.eclipse.emf.common.util.EList;
 import org.eclipse.emf.ecore.EObject;
@@ -23,27 +23,27 @@ import org.eclipse.emf.ecore.EObject;
  * The following features are supported:
  * </p>
  * <ul>
- *   <li>{@link ca.magic.processenactment.MgM.MegaModel#getResources <em>Resources</em>}</li>
- *   <li>{@link ca.magic.processenactment.MgM.MegaModel#getHistories <em>Histories</em>}</li>
+ *   <li>{@link promota.processenactment.MgM.MegaModel#getResources <em>Resources</em>}</li>
+ *   <li>{@link promota.processenactment.MgM.MegaModel#getHistories <em>Histories</em>}</li>
  * </ul>
  *
- * @see ca.magic.processenactment.MgM.MgMPackage#getMegaModel()
+ * @see promota.processenactment.MgM.MgMPackage#getMegaModel()
  * @model
  * @generated
  */
 public interface MegaModel extends EObject {
 	/**
 	 * Returns the value of the '<em><b>Resources</b></em>' containment reference list.
-	 * The list contents are of type {@link ca.magic.processenactment.MgM.Resource}.
-	 * It is bidirectional and its opposite is '{@link ca.magic.processenactment.MgM.Resource#getMegamodel <em>Megamodel</em>}'.
+	 * The list contents are of type {@link promota.processenactment.MgM.Resource}.
+	 * It is bidirectional and its opposite is '{@link promota.processenactment.MgM.Resource#getMegamodel <em>Megamodel</em>}'.
 	 * <!-- begin-user-doc -->
 	 * <p>
 	 * Get every resources registered inside the mega model
 	 * </p>
 	 * <!-- end-user-doc -->
 	 * @return the value of the '<em>Resources</em>' containment reference list.
-	 * @see ca.magic.processenactment.MgM.MgMPackage#getMegaModel_Resources()
-	 * @see ca.magic.processenactment.MgM.Resource#getMegamodel
+	 * @see promota.processenactment.MgM.MgMPackage#getMegaModel_Resources()
+	 * @see promota.processenactment.MgM.Resource#getMegamodel
 	 * @model opposite="megamodel" containment="true"
 	 * @generated
 	 */
@@ -51,8 +51,8 @@ public interface MegaModel extends EObject {
 
 	/**
 	 * Returns the value of the '<em><b>Histories</b></em>' containment reference list.
-	 * The list contents are of type {@link ca.magic.processenactment.MgM.History}.
-	 * It is bidirectional and its opposite is '{@link ca.magic.processenactment.MgM.History#getMegamodel <em>Megamodel</em>}'.
+	 * The list contents are of type {@link promota.processenactment.MgM.History}.
+	 * It is bidirectional and its opposite is '{@link promota.processenactment.MgM.History#getMegamodel <em>Megamodel</em>}'.
 	 * <!-- begin-user-doc -->
 	 * <p>
 	 * If the meaning of the '<em>Histories</em>' containment reference list isn't clear,
@@ -60,8 +60,8 @@ public interface MegaModel extends EObject {
 	 * </p>
 	 * <!-- end-user-doc -->
 	 * @return the value of the '<em>Histories</em>' containment reference list.
-	 * @see ca.magic.processenactment.MgM.MgMPackage#getMegaModel_Histories()
-	 * @see ca.magic.processenactment.MgM.History#getMegamodel
+	 * @see promota.processenactment.MgM.MgMPackage#getMegaModel_Histories()
+	 * @see promota.processenactment.MgM.History#getMegamodel
 	 * @model opposite="megamodel" containment="true"
 	 * @generated
 	 */

@@ -6,7 +6,7 @@
  ******************************************************************************/
 /**
  */
-package ca.magic.processenactment.schedule;
+package promota.processenactment.schedule;
 
 import org.eclipse.emf.ecore.EObject;
 
@@ -19,10 +19,10 @@ import org.eclipse.emf.ecore.EObject;
  * The following features are supported:
  * </p>
  * <ul>
- *   <li>{@link ca.magic.processenactment.schedule.EObjectParameterValue#getValue <em>Value</em>}</li>
+ *   <li>{@link promota.processenactment.schedule.EObjectParameterValue#getValue <em>Value</em>}</li>
  * </ul>
  *
- * @see ca.magic.processenactment.schedule.SchedulePackage#getEObjectParameterValue()
+ * @see promota.processenactment.schedule.SchedulePackage#getEObjectParameterValue()
  * @model
  * @generated
  */
@@ -37,14 +37,14 @@ public interface EObjectParameterValue extends ParameterValue {
 	 * <!-- end-user-doc -->
 	 * @return the value of the '<em>Value</em>' reference.
 	 * @see #setValue(EObject)
-	 * @see ca.magic.processenactment.schedule.SchedulePackage#getEObjectParameterValue_Value()
+	 * @see promota.processenactment.schedule.SchedulePackage#getEObjectParameterValue_Value()
 	 * @model
 	 * @generated
 	 */
 	EObject getValue();
 
 	/**
-	 * Sets the value of the '{@link ca.magic.processenactment.schedule.EObjectParameterValue#getValue <em>Value</em>}' reference.
+	 * Sets the value of the '{@link promota.processenactment.schedule.EObjectParameterValue#getValue <em>Value</em>}' reference.
 	 * <!-- begin-user-doc -->
 	 * <!-- end-user-doc -->
 	 * @param value the new value of the '<em>Value</em>' reference.

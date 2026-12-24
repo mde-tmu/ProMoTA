@@ -6,13 +6,13 @@
  ******************************************************************************/
 /**
  */
-package ca.magic.processenactment.MgM.impl;
+package promota.processenactment.MgM.impl;
 
-import ca.magic.processenactment.MgM.History;
-import ca.magic.processenactment.MgM.MegaModel;
-import ca.magic.processenactment.MgM.MetaData;
-import ca.magic.processenactment.MgM.MgMPackage;
-import ca.magic.processenactment.MgM.Resource;
+import promota.processenactment.MgM.History;
+import promota.processenactment.MgM.MegaModel;
+import promota.processenactment.MgM.MetaData;
+import promota.processenactment.MgM.MgMPackage;
+import promota.processenactment.MgM.Resource;
 
 import java.lang.reflect.InvocationTargetException;
 import java.util.Collection;
@@ -34,8 +34,8 @@ import org.eclipse.emf.ecore.util.InternalEList;
  * The following features are implemented:
  * </p>
  * <ul>
- *   <li>{@link ca.magic.processenactment.MgM.impl.MegaModelImpl#getResources <em>Resources</em>}</li>
- *   <li>{@link ca.magic.processenactment.MgM.impl.MegaModelImpl#getHistories <em>Histories</em>}</li>
+ *   <li>{@link promota.processenactment.MgM.impl.MegaModelImpl#getResources <em>Resources</em>}</li>
+ *   <li>{@link promota.processenactment.MgM.impl.MegaModelImpl#getHistories <em>Histories</em>}</li>
  * </ul>
  *
  * @generated

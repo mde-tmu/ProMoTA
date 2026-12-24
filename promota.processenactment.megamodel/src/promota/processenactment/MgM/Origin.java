@@ -6,7 +6,7 @@
  ******************************************************************************/
 /**
  */
-package ca.magic.processenactment.MgM;
+package promota.processenactment.MgM;
 
 import org.eclipse.emf.ecore.EObject;
 
@@ -19,17 +19,17 @@ import org.eclipse.emf.ecore.EObject;
  * The following features are supported:
  * </p>
  * <ul>
- *   <li>{@link ca.magic.processenactment.MgM.Origin#getOf <em>Of</em>}</li>
+ *   <li>{@link promota.processenactment.MgM.Origin#getOf <em>Of</em>}</li>
  * </ul>
  *
- * @see ca.magic.processenactment.MgM.MgMPackage#getOrigin()
+ * @see promota.processenactment.MgM.MgMPackage#getOrigin()
  * @model abstract="true"
  * @generated
  */
 public interface Origin extends EObject {
 	/**
 	 * Returns the value of the '<em><b>Of</b></em>' container reference.
-	 * It is bidirectional and its opposite is '{@link ca.magic.processenactment.MgM.Resource#getOrigin <em>Origin</em>}'.
+	 * It is bidirectional and its opposite is '{@link promota.processenactment.MgM.Resource#getOrigin <em>Origin</em>}'.
 	 * <!-- begin-user-doc -->
 	 * <p>
 	 * If the meaning of the '<em>Of</em>' container reference isn't clear,
@@ -38,15 +38,15 @@ public interface Origin extends EObject {
 	 * <!-- end-user-doc -->
 	 * @return the value of the '<em>Of</em>' container reference.
 	 * @see #setOf(Resource)
-	 * @see ca.magic.processenactment.MgM.MgMPackage#getOrigin_Of()
-	 * @see ca.magic.processenactment.MgM.Resource#getOrigin
+	 * @see promota.processenactment.MgM.MgMPackage#getOrigin_Of()
+	 * @see promota.processenactment.MgM.Resource#getOrigin
 	 * @model opposite="origin" transient="false"
 	 * @generated
 	 */
 	Resource getOf();
 
 	/**
-	 * Sets the value of the '{@link ca.magic.processenactment.MgM.Origin#getOf <em>Of</em>}' container reference.
+	 * Sets the value of the '{@link promota.processenactment.MgM.Origin#getOf <em>Of</em>}' container reference.
 	 * <!-- begin-user-doc -->
 	 * <!-- end-user-doc -->
 	 * @param value the new value of the '<em>Of</em>' container reference.

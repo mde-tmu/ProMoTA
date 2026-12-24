@@ -4,11 +4,11 @@
  * 
  * @author Guillaume Dupont
  ******************************************************************************/
-package ca.magic.processenactment.enacter;
+package promota.processenactment.enacter;
 
 import java.util.Collection;
 
-import ca.magic.processenactment.schedule.Node;
+import promota.processenactment.schedule.Node;
 
 /**
  * Interface for defining a token engine to be used in a token-based enacter.

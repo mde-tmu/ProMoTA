@@ -9,10 +9,10 @@
    <extension point="org.eclipse.ui.newWizards">
       <!-- @generated process -->
       <wizard
-            id="ca.magic.processenactment.process.presentation.ProcessModelWizardID"
+            id="promota.processenactment.process.presentation.ProcessModelWizardID"
             name="Process model"
-            class="ca.magic.processenactment.process.presentation.ProcessModelWizard"
-            category="ca.magic.processenactment.WizardCategory.id"
+            class="promota.processenactment.process.presentation.ProcessModelWizard"
+            category="promota.processenactment.WizardCategory.id"
             icon="icons/full/obj16/ProcessModelFile.gif">
          <description>Model editor for Process model instances</description>
          <selection class="org.eclipse.core.resources.IResource"/>
@@ -22,12 +22,12 @@
    <extension point="org.eclipse.ui.editors">
       <!-- @generated process -->
       <editor
-            id="ca.magic.processenactment.process.presentation.ProcessEditorID"
+            id="promota.processenactment.process.presentation.ProcessEditorID"
             name="Process model editor"
             icon="icons/full/obj16/ProcessModelFile.gif"
             extensions="process"
-            class="ca.magic.processenactment.process.presentation.ProcessEditor"
-            contributorClass="ca.magic.processenactment.process.presentation.ProcessActionBarContributor">
+            class="promota.processenactment.process.presentation.ProcessEditor"
+            contributorClass="promota.processenactment.process.presentation.ProcessActionBarContributor">
       </editor>
    </extension>
 

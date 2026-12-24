@@ -4,12 +4,12 @@
  * 
  * @author Guillaume Dupont
  ******************************************************************************/
-package ca.magic.processenactment.enacter.handlers;
+package promota.processenactment.enacter.handlers;
 
 import java.util.Map;
 
-import ca.magic.processenactment.enacter.errors.InitializationEnactmentException;
-import ca.magic.processenactment.enacter.errors.ParameterEnactmentException;
+import promota.processenactment.enacter.errors.InitializationEnactmentException;
+import promota.processenactment.enacter.errors.ParameterEnactmentException;
 
 /**
  * Interface for defining a handler that can be triggered by an action.

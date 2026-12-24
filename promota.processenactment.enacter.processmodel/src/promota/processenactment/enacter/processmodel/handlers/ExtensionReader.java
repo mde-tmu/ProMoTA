@@ -4,7 +4,7 @@
  * 
  * @author Guillaume Dupont
  ******************************************************************************/
-package ca.magic.processenactment.enacter.processmodel.handlers;
+package promota.processenactment.enacter.processmodel.handlers;
 
 import java.util.ArrayList;
 import java.util.List;
@@ -13,7 +13,7 @@ import org.eclipse.core.runtime.CoreException;
 import org.eclipse.core.runtime.IConfigurationElement;
 import org.eclipse.core.runtime.Platform;
 
-import ca.magic.processenactment.enacter.processmodel.handlers.ProcessModelHandlerFactory.HandlerEntry;
+import promota.processenactment.enacter.processmodel.handlers.ProcessModelHandlerFactory.HandlerEntry;
 
 /**
  * Utility set of tools for reading handlers registered as extensions.
@@ -35,16 +35,16 @@ public class ExtensionReader {
 	/**
 	 * Define the handler extension point's various elements:
 	 * <ul>
-	 * <li>ca.magic.processenactment.enacter.processmodel.handler
+	 * <li>promota.processenactment.enacter.processmodel.handler
 	 *     <ul>
 	 *        <li><b>id</b> (identifier): the ID of the handler</li>
-	 *        <li><b>class</b> (Java class extending {@link ca.magic.processenactment.enacter.processmodel.IProcessModelHandler}): the handler class</li>
-	 *        <li><b>matcher</b> (Java class extending {@link ca.magic.processenactment.enacter.processmodel.IResourceMatcher}): a matcher to determining when the handler should be used</li>
+	 *        <li><b>class</b> (Java class extending {@link promota.processenactment.enacter.processmodel.IProcessModelHandler}): the handler class</li>
+	 *        <li><b>matcher</b> (Java class extending {@link promota.processenactment.enacter.processmodel.IResourceMatcher}): a matcher to determining when the handler should be used</li>
 	 *     </ul>
 	 * </li>
 	 * </ul>
 	 */
-	public static final String PMHANDLER_EXTENSION_ID = "ca.magic.processenactment.enacter.processmodel.handler";
+	public static final String PMHANDLER_EXTENSION_ID = "promota.processenactment.enacter.processmodel.handler";
 	//public static final String PMHANDLER_EXTENSION_HANDLER_ID = "handler";
 	public static final String PMHANDLER_EXTENSION_ID_PROPERTY_NAME = "id";
 	public static final String PMHANDLER_EXTENSION_CLASS_PROPERTY_NAME = "class";

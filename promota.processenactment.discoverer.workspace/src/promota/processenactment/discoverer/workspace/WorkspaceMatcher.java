@@ -4,7 +4,7 @@
  * 
  * @author Guillaume Dupont
  ******************************************************************************/
-package ca.magic.processenactment.discoverer.workspace;
+package promota.processenactment.discoverer.workspace;
 
 import java.util.ArrayList;
 import java.util.Collection;
@@ -18,7 +18,7 @@ import org.eclipse.jface.viewers.ISelection;
 import org.eclipse.jface.viewers.IStructuredSelection;
 import org.eclipse.ui.handlers.HandlerUtil;
 
-import ca.magic.processenactment.discoverer.IDiscovererMatcher;
+import promota.processenactment.discoverer.IDiscovererMatcher;
 
 /**
  * Corresponding matcher for the WorkspaceDiscoverer.

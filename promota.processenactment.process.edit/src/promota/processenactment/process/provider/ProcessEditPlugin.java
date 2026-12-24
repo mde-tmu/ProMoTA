@@ -1,6 +1,6 @@
 /**
  */
-package ca.magic.processenactment.process.provider;
+package promota.processenactment.process.provider;
 
 import org.eclipse.emf.common.EMFPlugin;
 

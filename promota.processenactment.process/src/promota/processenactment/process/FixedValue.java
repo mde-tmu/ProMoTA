@@ -1,6 +1,6 @@
 /**
  */
-package ca.magic.processenactment.process;
+package promota.processenactment.process;
 
 
 /**
@@ -12,10 +12,10 @@ package ca.magic.processenactment.process;
  * The following features are supported:
  * </p>
  * <ul>
- *   <li>{@link ca.magic.processenactment.process.FixedValue#getValue <em>Value</em>}</li>
+ *   <li>{@link promota.processenactment.process.FixedValue#getValue <em>Value</em>}</li>
  * </ul>
  *
- * @see ca.magic.processenactment.process.ProcessPackage#getFixedValue()
+ * @see promota.processenactment.process.ProcessPackage#getFixedValue()
  * @model
  * @generated
  */
@@ -30,14 +30,14 @@ public interface FixedValue extends Value {
 	 * <!-- end-user-doc -->
 	 * @return the value of the '<em>Value</em>' attribute.
 	 * @see #setValue(String)
-	 * @see ca.magic.processenactment.process.ProcessPackage#getFixedValue_Value()
+	 * @see promota.processenactment.process.ProcessPackage#getFixedValue_Value()
 	 * @model
 	 * @generated
 	 */
 	String getValue();
 
 	/**
-	 * Sets the value of the '{@link ca.magic.processenactment.process.FixedValue#getValue <em>Value</em>}' attribute.
+	 * Sets the value of the '{@link promota.processenactment.process.FixedValue#getValue <em>Value</em>}' attribute.
 	 * <!-- begin-user-doc -->
 	 * <!-- end-user-doc -->
 	 * @param value the new value of the '<em>Value</em>' attribute.

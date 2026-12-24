@@ -4,7 +4,7 @@
  * 
  * @author Omar Hassane
  ******************************************************************************/
-package ca.magic.processenactment.discoverer.activitydiagram;
+package promota.processenactment.discoverer.activitydiagram;
 
 import java.io.IOException;
 import java.nio.charset.Charset;
@@ -42,38 +42,38 @@ import org.eclipse.uml2.uml.OutputPin;
 import org.eclipse.uml2.uml.ParameterDirectionKind;
 import org.eclipse.uml2.uml.Pin;
 
-import ca.magic.processenactment.MgM.Direction;
-import ca.magic.processenactment.MgM.MetaModel;
-import ca.magic.processenactment.MgM.MgMManager;
-import ca.magic.processenactment.MgM.Model;
-import ca.magic.processenactment.MgM.ProcessModel;
-import ca.magic.processenactment.MgM.Profile;
-import ca.magic.processenactment.MgM.Resource;
-import ca.magic.processenactment.MgM.Timestamp;
-import ca.magic.processenactment.MgM.Transformation;
-import ca.magic.processenactment.MgM.TransformationInOut;
-import ca.magic.processenactment.discoverer.AbstractLoggableDiscoverer;
-import ca.magic.processenactment.discoverer.DiscovererFactory;
-import ca.magic.processenactment.discoverer.IProcessModelDiscoverer;
-import ca.magic.processenactment.discoverer.activitydiagram.pmVisualizer.PMIntentVisualizer;
-import ca.magic.processenactment.discoverer.activitydiagram.ui.DisambiguationDialog;
-import ca.magic.processenactment.discoverer.error.BadConfigurationDiscoveryException;
-import ca.magic.processenactment.discoverer.error.DiscoveryException;
-import ca.magic.processenactment.discoverer.error.LoadingDiscoveryException;
-import ca.magic.processenactment.discoverer.error.MissingConfigurationDiscoveryException;
-import ca.magic.processenactment.discoverer.error.MissingMetaModelDiscoveryException;
-import ca.magic.processenactment.discoverer.error.MissingResourceDiscoveryException;
-import ca.magic.processenactment.discoverer.error.SyntaxErrorDiscoveryException;
-import ca.magic.processenactment.discoverer.error.UnexpectedElementDiscoveryException;
-import ca.magic.processenactment.loaders.IModelLoader;
-import ca.magic.processenactment.loaders.ITransformationLoader;
-import ca.magic.processenactment.loaders.ModelLoaderException;
-import ca.magic.processenactment.loaders.uml.UMLModelLoader;
-import ca.magic.processenactment.weave.IWeaver;
-import ca.magic.processenactment.weave.activitydiagram.Weave.ActionMapping;
-import ca.magic.processenactment.weave.activitydiagram.Weave.ElementMapping;
-import ca.magic.processenactment.weave.activitydiagram.Weave.MgMMapping;
-import ca.magic.processenactment.weave.activitydiagram.Weave.ObjectNodeMapping;
+import promota.processenactment.MgM.Direction;
+import promota.processenactment.MgM.MetaModel;
+import promota.processenactment.MgM.MgMManager;
+import promota.processenactment.MgM.Model;
+import promota.processenactment.MgM.ProcessModel;
+import promota.processenactment.MgM.Profile;
+import promota.processenactment.MgM.Resource;
+import promota.processenactment.MgM.Timestamp;
+import promota.processenactment.MgM.Transformation;
+import promota.processenactment.MgM.TransformationInOut;
+import promota.processenactment.discoverer.AbstractLoggableDiscoverer;
+import promota.processenactment.discoverer.DiscovererFactory;
+import promota.processenactment.discoverer.IProcessModelDiscoverer;
+import promota.processenactment.discoverer.activitydiagram.pmVisualizer.PMIntentVisualizer;
+import promota.processenactment.discoverer.activitydiagram.ui.DisambiguationDialog;
+import promota.processenactment.discoverer.error.BadConfigurationDiscoveryException;
+import promota.processenactment.discoverer.error.DiscoveryException;
+import promota.processenactment.discoverer.error.LoadingDiscoveryException;
+import promota.processenactment.discoverer.error.MissingConfigurationDiscoveryException;
+import promota.processenactment.discoverer.error.MissingMetaModelDiscoveryException;
+import promota.processenactment.discoverer.error.MissingResourceDiscoveryException;
+import promota.processenactment.discoverer.error.SyntaxErrorDiscoveryException;
+import promota.processenactment.discoverer.error.UnexpectedElementDiscoveryException;
+import promota.processenactment.loaders.IModelLoader;
+import promota.processenactment.loaders.ITransformationLoader;
+import promota.processenactment.loaders.ModelLoaderException;
+import promota.processenactment.loaders.uml.UMLModelLoader;
+import promota.processenactment.weave.IWeaver;
+import promota.processenactment.weave.activitydiagram.Weave.ActionMapping;
+import promota.processenactment.weave.activitydiagram.Weave.ElementMapping;
+import promota.processenactment.weave.activitydiagram.Weave.MgMMapping;
+import promota.processenactment.weave.activitydiagram.Weave.ObjectNodeMapping;
 
 /**
  * Read a process model under the form of a UML 2 activity diagram and add it to the megamodel.
@@ -86,7 +86,7 @@ import ca.magic.processenactment.weave.activitydiagram.Weave.ObjectNodeMapping;
  *   <li>For pins, the model name may be empty (it is mandatory for activity parameter nodes)</li>
  * </ul>
  * 
- * @see ca.magic.processmodelenactment.weave.activitydiagram.Weave.MgMMapping
+ * @see promota.processmodelenactment.weave.activitydiagram.Weave.MgMMapping
  */
 public class ProcessModelDiscoverer  extends AbstractLoggableDiscoverer implements IProcessModelDiscoverer {
 	/**
@@ -236,7 +236,7 @@ public class ProcessModelDiscoverer  extends AbstractLoggableDiscoverer implemen
 	 * then visit every OpaqueAction (that must be holding the transformation), and eventually visit
 	 * every CallBehaviorAction (that must be holding nested activities).
 	 * 
-	 * After that, harmonize the result ({@link ca.magic.processenactment.discoverer.activitydiagram.ProcessModelDiscoverer#harmonize()})
+	 * After that, harmonize the result ({@link promota.processenactment.discoverer.activitydiagram.ProcessModelDiscoverer#harmonize()})
 	 * @param activity activity to visit
 	 * @param pinMapping a mapping between the parameter nodes and the pins of the parent action node (for nested activities)
 	 * @throws DiscoveryException throw a DiscoveryException in case of problem

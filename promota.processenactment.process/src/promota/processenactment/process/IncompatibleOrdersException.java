@@ -1,4 +1,4 @@
-package ca.magic.processenactment.process;
+package promota.processenactment.process;
 
 public class IncompatibleOrdersException extends CompositionException {
 	private static final long serialVersionUID = 1L;

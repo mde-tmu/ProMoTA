@@ -1,13 +1,13 @@
 /**
  */
-package ca.magic.processenactment.process.impl;
+package promota.processenactment.process.impl;
 
-import ca.magic.processenactment.process.CompositionException;
-import ca.magic.processenactment.process.IncompatibleOrdersException;
-import ca.magic.processenactment.process.KeyedParameter;
-import ca.magic.processenactment.process.OrderedParameter;
-import ca.magic.processenactment.process.Parameter;
-import ca.magic.processenactment.process.ProcessPackage;
+import promota.processenactment.process.CompositionException;
+import promota.processenactment.process.IncompatibleOrdersException;
+import promota.processenactment.process.KeyedParameter;
+import promota.processenactment.process.OrderedParameter;
+import promota.processenactment.process.Parameter;
+import promota.processenactment.process.ProcessPackage;
 
 import java.lang.reflect.InvocationTargetException;
 import java.util.Arrays;
@@ -38,14 +38,14 @@ import org.eclipse.emf.ecore.util.InternalEList;
  * The following features are implemented:
  * </p>
  * <ul>
- *   <li>{@link ca.magic.processenactment.process.impl.ProcessImpl#getCommand <em>Command</em>}</li>
- *   <li>{@link ca.magic.processenactment.process.impl.ProcessImpl#getParameters <em>Parameters</em>}</li>
- *   <li>{@link ca.magic.processenactment.process.impl.ProcessImpl#getName <em>Name</em>}</li>
+ *   <li>{@link promota.processenactment.process.impl.ProcessImpl#getCommand <em>Command</em>}</li>
+ *   <li>{@link promota.processenactment.process.impl.ProcessImpl#getParameters <em>Parameters</em>}</li>
+ *   <li>{@link promota.processenactment.process.impl.ProcessImpl#getName <em>Name</em>}</li>
  * </ul>
  *
  * @generated
  */
-public class ProcessImpl extends MinimalEObjectImpl.Container implements ca.magic.processenactment.process.Process {
+public class ProcessImpl extends MinimalEObjectImpl.Container implements promota.processenactment.process.Process {
 	/**
 	 * The cached value of the '{@link #getCommand() <em>Command</em>}' attribute list.
 	 * <!-- begin-user-doc -->

@@ -1,9 +1,9 @@
 <?xml version='1.0' encoding='UTF-8'?>
 <!-- Schema file written by PDE -->
-<schema targetNamespace="ca.magic.processenactment.discoverer" xmlns="http://www.w3.org/2001/XMLSchema">
+<schema targetNamespace="promota.processenactment.discoverer" xmlns="http://www.w3.org/2001/XMLSchema">
 <annotation>
       <appinfo>
-         <meta.schema plugin="ca.magic.processenactment.discoverer" id="ca.magic.processenactment.discoverer" name="Discoverer"/>
+         <meta.schema plugin="promota.processenactment.discoverer" id="promota.processenactment.discoverer" name="Discoverer"/>
       </appinfo>
       <documentation>
          Provide an extension point for defining custom discoverers.
@@ -73,7 +73,7 @@
                   Class representing the discoverer. Must implements IDiscoverer.
                </documentation>
                <appinfo>
-                  <meta.attribute kind="java" basedOn=":ca.magic.processenactment.discoverer.IDiscoverer"/>
+                  <meta.attribute kind="java" basedOn=":promota.processenactment.discoverer.IDiscoverer"/>
                </appinfo>
             </annotation>
          </attribute>
@@ -83,7 +83,7 @@
                   Specifies when this discoverer is applicable (default : always). This allows the user to ensure its discoverer is not used on any type of resource.
                </documentation>
                <appinfo>
-                  <meta.attribute kind="java" basedOn=":ca.magic.processenactment.discoverer.IDiscovererMatcher"/>
+                  <meta.attribute kind="java" basedOn=":promota.processenactment.discoverer.IDiscovererMatcher"/>
                </appinfo>
             </annotation>
          </attribute>

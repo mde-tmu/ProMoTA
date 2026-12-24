@@ -4,7 +4,7 @@
  * 
  * @author Guillaume Dupont
  ******************************************************************************/
-package ca.magic.processenactment.discoverer;
+package promota.processenactment.discoverer;
 
 import java.util.ArrayList;
 import java.util.List;

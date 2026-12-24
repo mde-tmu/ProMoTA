@@ -2,12 +2,12 @@
 <?eclipse version="3.4"?>
 <plugin>
    <extension
-         point="ca.magic.processenactment.extensions.translater">
+         point="promota.processenactment.extensions.translater">
       <translater
-            class="ca.magic.processenactment.translator.activity.ActivityDiagramTranslator"
-            id="ca.magic.processenactment.translator.activity"
+            class="promota.processenactment.translator.activity.ActivityDiagramTranslator"
+            id="promota.processenactment.translator.activity"
             label="ActivityTranslator"
-            matcher="ca.magic.processenactment.translator.activity.ActivityDiagramMatcher">
+            matcher="promota.processenactment.translator.activity.ActivityDiagramMatcher">
       </translater>
    </extension>
 </plugin>

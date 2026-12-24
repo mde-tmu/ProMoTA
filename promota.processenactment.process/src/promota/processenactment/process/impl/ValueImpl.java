@@ -1,9 +1,9 @@
 /**
  */
-package ca.magic.processenactment.process.impl;
+package promota.processenactment.process.impl;
 
-import ca.magic.processenactment.process.ProcessPackage;
-import ca.magic.processenactment.process.Value;
+import promota.processenactment.process.ProcessPackage;
+import promota.processenactment.process.Value;
 
 import java.lang.reflect.InvocationTargetException;
 

@@ -4,7 +4,7 @@
  * 
  * @author Guillaume Dupont
  ******************************************************************************/
-package ca.magic.processenactment.visualizers;
+package promota.processenactment.visualizers;
 
 public interface DotUtils {
 	public static final String BaseIndent = "    ";

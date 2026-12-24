@@ -6,13 +6,13 @@
  ******************************************************************************/
 /**
  */
-package ca.magic.processenactment.weave.activitydiagram.Weave.impl;
+package promota.processenactment.weave.activitydiagram.Weave.impl;
 
-import ca.magic.processenactment.MgM.MetaModel;
-import ca.magic.processenactment.MgM.Model;
-import ca.magic.processenactment.MgM.Profile;
-import ca.magic.processenactment.weave.activitydiagram.Weave.ObjectNodeMapping;
-import ca.magic.processenactment.weave.activitydiagram.Weave.WeavePackage;
+import promota.processenactment.MgM.MetaModel;
+import promota.processenactment.MgM.Model;
+import promota.processenactment.MgM.Profile;
+import promota.processenactment.weave.activitydiagram.Weave.ObjectNodeMapping;
+import promota.processenactment.weave.activitydiagram.Weave.WeavePackage;
 
 import java.util.Collection;
 import org.eclipse.emf.common.notify.Notification;
@@ -33,11 +33,11 @@ import org.eclipse.uml2.uml.ObjectNode;
  * The following features are implemented:
  * </p>
  * <ul>
- *   <li>{@link ca.magic.processenactment.weave.activitydiagram.Weave.impl.ObjectNodeMappingImpl#getModel <em>Model</em>}</li>
- *   <li>{@link ca.magic.processenactment.weave.activitydiagram.Weave.impl.ObjectNodeMappingImpl#getMetamodel <em>Metamodel</em>}</li>
- *   <li>{@link ca.magic.processenactment.weave.activitydiagram.Weave.impl.ObjectNodeMappingImpl#getProfiles <em>Profiles</em>}</li>
- *   <li>{@link ca.magic.processenactment.weave.activitydiagram.Weave.impl.ObjectNodeMappingImpl#getSource <em>Source</em>}</li>
- *   <li>{@link ca.magic.processenactment.weave.activitydiagram.Weave.impl.ObjectNodeMappingImpl#getTargets <em>Targets</em>}</li>
+ *   <li>{@link promota.processenactment.weave.activitydiagram.Weave.impl.ObjectNodeMappingImpl#getModel <em>Model</em>}</li>
+ *   <li>{@link promota.processenactment.weave.activitydiagram.Weave.impl.ObjectNodeMappingImpl#getMetamodel <em>Metamodel</em>}</li>
+ *   <li>{@link promota.processenactment.weave.activitydiagram.Weave.impl.ObjectNodeMappingImpl#getProfiles <em>Profiles</em>}</li>
+ *   <li>{@link promota.processenactment.weave.activitydiagram.Weave.impl.ObjectNodeMappingImpl#getSource <em>Source</em>}</li>
+ *   <li>{@link promota.processenactment.weave.activitydiagram.Weave.impl.ObjectNodeMappingImpl#getTargets <em>Targets</em>}</li>
  * </ul>
  *
  * @generated

@@ -4,10 +4,10 @@
  * 
  * @author Guillaume Dupont
  ******************************************************************************/
-package ca.magic.processenactment.loaders.ecore;
+package promota.processenactment.loaders.ecore;
 
-import ca.magic.processenactment.loaders.IModelLoader;
-import ca.magic.processenactment.loaders.ModelLoaderException;
+import promota.processenactment.loaders.IModelLoader;
+import promota.processenactment.loaders.ModelLoaderException;
 
 import org.eclipse.emf.ecore.ENamedElement;
 import org.eclipse.emf.ecore.EObject;
@@ -20,9 +20,9 @@ import java.io.IOException;
 
 import org.eclipse.emf.common.util.URI;
 
-import ca.magic.processenactment.MgM.MetaModel;
-import ca.magic.processenactment.MgM.MgMManager;
-import ca.magic.processenactment.MgM.Timestamp;
+import promota.processenactment.MgM.MetaModel;
+import promota.processenactment.MgM.MgMManager;
+import promota.processenactment.MgM.Timestamp;
 
 /**
  * Model loader for Ecore-based meta-models.
@@ -149,7 +149,7 @@ public class EcoreMetaModelLoader implements IModelLoader {
 	 * @throws ModelLoaderException
 	 */
 	@Override
-	public ca.magic.processenactment.MgM.Resource doRegister(MgMManager manager, URI uri) throws ModelLoaderException {
+	public promota.processenactment.MgM.Resource doRegister(MgMManager manager, URI uri) throws ModelLoaderException {
 		String name = "";
 		String fileName = uri.lastSegment();
 		Resource r = load(uri);

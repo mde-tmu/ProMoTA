@@ -2,12 +2,12 @@
 <?eclipse version="3.4"?>
 <plugin>
    <extension
-         point="ca.magic.processenactment.extensions.modelloader">
+         point="promota.processenactment.extensions.modelloader">
       <modelloader
-            class="ca.magic.processenactment.loaders.uml.UMLModelLoader"
-            name="ca.magic.processenactment.loaders.uml.UMLLoader">
+            class="promota.processenactment.loaders.uml.UMLModelLoader"
+            name="promota.processenactment.loaders.uml.UMLLoader">
          <requires
-               name="ca.magic.processenactment.loaders.ecore.EcoreMetaModelLoader">
+               name="promota.processenactment.loaders.ecore.EcoreMetaModelLoader">
          </requires>
       </modelloader>
    </extension>

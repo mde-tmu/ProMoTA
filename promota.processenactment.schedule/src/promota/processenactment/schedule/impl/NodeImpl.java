@@ -6,11 +6,11 @@
  ******************************************************************************/
 /**
  */
-package ca.magic.processenactment.schedule.impl;
+package promota.processenactment.schedule.impl;
 
-import ca.magic.processenactment.schedule.Node;
-import ca.magic.processenactment.schedule.Schedule;
-import ca.magic.processenactment.schedule.SchedulePackage;
+import promota.processenactment.schedule.Node;
+import promota.processenactment.schedule.Schedule;
+import promota.processenactment.schedule.SchedulePackage;
 
 import java.lang.reflect.InvocationTargetException;
 import java.util.Collection;
@@ -38,9 +38,9 @@ import org.eclipse.emf.ecore.util.InternalEList;
  * The following features are implemented:
  * </p>
  * <ul>
- *   <li>{@link ca.magic.processenactment.schedule.impl.NodeImpl#getSchedule <em>Schedule</em>}</li>
- *   <li>{@link ca.magic.processenactment.schedule.impl.NodeImpl#getPrevious <em>Previous</em>}</li>
- *   <li>{@link ca.magic.processenactment.schedule.impl.NodeImpl#getNext <em>Next</em>}</li>
+ *   <li>{@link promota.processenactment.schedule.impl.NodeImpl#getSchedule <em>Schedule</em>}</li>
+ *   <li>{@link promota.processenactment.schedule.impl.NodeImpl#getPrevious <em>Previous</em>}</li>
+ *   <li>{@link promota.processenactment.schedule.impl.NodeImpl#getNext <em>Next</em>}</li>
  * </ul>
  *
  * @generated

@@ -4,10 +4,10 @@
  * 
  * @author Guillaume Dupont
  ******************************************************************************/
-package ca.magic.processenactment.enacter.handlers;
+package promota.processenactment.enacter.handlers;
 
-import ca.magic.processenactment.enacter.errors.EnactmentException;
-import ca.magic.processenactment.schedule.Schedule;
+import promota.processenactment.enacter.errors.EnactmentException;
+import promota.processenactment.schedule.Schedule;
 
 /**
  * Exception that can be raised when loading a handler.

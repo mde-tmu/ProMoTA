@@ -4,20 +4,20 @@
  * 
  * @author Guillaume Dupont
  ******************************************************************************/
-package ca.magic.processenactment.enacter.processmodel.handlers;
+package promota.processenactment.enacter.processmodel.handlers;
 
 import java.util.HashMap;
 import java.util.Map;
 
 import org.eclipse.core.runtime.IProgressMonitor;
 
-import ca.magic.processenactment.MgM.MgMManager;
-import ca.magic.processenactment.enacter.IEnacter;
-import ca.magic.processenactment.enacter.ITokenEngine;
-import ca.magic.processenactment.enacter.SequentialTokenEnacter;
-import ca.magic.processenactment.enacter.SetTokenEngine;
-import ca.magic.processenactment.enacter.handlers.IHandlerFactory;
-import ca.magic.processenactment.enacter.processmodel.handlers.ExtensionReader.ExtensionReaderException;
+import promota.processenactment.MgM.MgMManager;
+import promota.processenactment.enacter.IEnacter;
+import promota.processenactment.enacter.ITokenEngine;
+import promota.processenactment.enacter.SequentialTokenEnacter;
+import promota.processenactment.enacter.SetTokenEngine;
+import promota.processenactment.enacter.handlers.IHandlerFactory;
+import promota.processenactment.enacter.processmodel.handlers.ExtensionReader.ExtensionReaderException;
 
 /**
  * Factory for creating and configuring enacters.

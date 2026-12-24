@@ -4,7 +4,7 @@
  * 
  * @author Guillaume Dupont
  ******************************************************************************/
-package ca.magic.processenactment.visualizers;
+package promota.processenactment.visualizers;
 
 import java.io.File;
 import java.io.FileWriter;
@@ -20,13 +20,13 @@ import org.eclipse.emf.ecore.resource.ResourceSet;
 import org.eclipse.emf.ecore.resource.impl.ResourceSetImpl;
 import org.eclipse.emf.ecore.xmi.impl.XMIResourceFactoryImpl;
 
-import ca.magic.processenactment.schedule.Action;
-import ca.magic.processenactment.schedule.Fork;
-import ca.magic.processenactment.schedule.Join;
-import ca.magic.processenactment.schedule.Node;
-import ca.magic.processenactment.schedule.Schedule;
-import ca.magic.processenactment.schedule.SchedulePackage;
-import ca.magic.processenactment.visualizers.scheduleviz.*;
+import promota.processenactment.schedule.Action;
+import promota.processenactment.schedule.Fork;
+import promota.processenactment.schedule.Join;
+import promota.processenactment.schedule.Node;
+import promota.processenactment.schedule.Schedule;
+import promota.processenactment.schedule.SchedulePackage;
+import promota.processenactment.visualizers.scheduleviz.*;
 
 public class Schedule2Dot {
 	private Schedule schedule;

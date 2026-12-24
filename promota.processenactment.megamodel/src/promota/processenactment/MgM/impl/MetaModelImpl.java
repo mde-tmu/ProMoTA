@@ -6,11 +6,11 @@
  ******************************************************************************/
 /**
  */
-package ca.magic.processenactment.MgM.impl;
+package promota.processenactment.MgM.impl;
 
-import ca.magic.processenactment.MgM.MetaModel;
-import ca.magic.processenactment.MgM.MgMPackage;
-import ca.magic.processenactment.MgM.Model;
+import promota.processenactment.MgM.MetaModel;
+import promota.processenactment.MgM.MgMPackage;
+import promota.processenactment.MgM.Model;
 
 import java.util.Collection;
 
@@ -32,7 +32,7 @@ import org.eclipse.emf.ecore.util.InternalEList;
  * The following features are implemented:
  * </p>
  * <ul>
- *   <li>{@link ca.magic.processenactment.MgM.impl.MetaModelImpl#getInstances <em>Instances</em>}</li>
+ *   <li>{@link promota.processenactment.MgM.impl.MetaModelImpl#getInstances <em>Instances</em>}</li>
  * </ul>
  *
  * @generated

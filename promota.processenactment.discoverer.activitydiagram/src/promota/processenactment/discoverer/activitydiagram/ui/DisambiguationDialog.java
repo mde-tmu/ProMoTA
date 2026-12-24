@@ -4,7 +4,7 @@
  * 
  * @author Guillaume Dupont
  ******************************************************************************/
-package ca.magic.processenactment.discoverer.activitydiagram.ui;
+package promota.processenactment.discoverer.activitydiagram.ui;
 
 import java.util.ArrayList;
 import java.util.Collection;
@@ -35,7 +35,7 @@ import org.eclipse.uml2.uml.ObjectFlow;
 import org.eclipse.uml2.uml.ObjectNode;
 import org.eclipse.uml2.uml.Pin;
 
-import ca.magic.processenactment.MgM.TransformationInOut;
+import promota.processenactment.MgM.TransformationInOut;
 
 /**
  * Small UI shell that asks the user to lift the ambiguity of a mapping.

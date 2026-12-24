@@ -1,10 +1,10 @@
 /**
  */
-package ca.magic.processenactment.process.provider;
+package promota.processenactment.process.provider;
 
 
-import ca.magic.processenactment.process.ProcessFactory;
-import ca.magic.processenactment.process.ProcessPackage;
+import promota.processenactment.process.ProcessFactory;
+import promota.processenactment.process.ProcessPackage;
 
 import java.util.Collection;
 import java.util.List;
@@ -28,7 +28,7 @@ import org.eclipse.emf.edit.provider.ItemProviderAdapter;
 import org.eclipse.emf.edit.provider.ViewerNotification;
 
 /**
- * This is the item provider adapter for a {@link ca.magic.processenactment.process.Process} object.
+ * This is the item provider adapter for a {@link promota.processenactment.process.Process} object.
  * <!-- begin-user-doc -->
  * <!-- end-user-doc -->
  * @generated
@@ -161,7 +161,7 @@ public class ProcessItemProvider
 	 */
 	@Override
 	public String getText(Object object) {
-		String label = ((ca.magic.processenactment.process.Process)object).getName();
+		String label = ((promota.processenactment.process.Process)object).getName();
 		return label == null || label.length() == 0 ?
 			getString("_UI_Process_type") :
 			getString("_UI_Process_type") + " " + label;
@@ -179,7 +179,7 @@ public class ProcessItemProvider
 	public void notifyChanged(Notification notification) {
 		updateChildren(notification);
 
-		switch (notification.getFeatureID(ca.magic.processenactment.process.Process.class)) {
+		switch (notification.getFeatureID(promota.processenactment.process.Process.class)) {
 			case ProcessPackage.PROCESS__COMMAND:
 			case ProcessPackage.PROCESS__NAME:
 				fireNotifyChanged(new ViewerNotification(notification, notification.getNotifier(), false, true));

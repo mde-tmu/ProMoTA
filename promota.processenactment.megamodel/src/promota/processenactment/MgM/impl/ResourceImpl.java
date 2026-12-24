@@ -6,15 +6,15 @@
  ******************************************************************************/
 /**
  */
-package ca.magic.processenactment.MgM.impl;
+package promota.processenactment.MgM.impl;
 
-import ca.magic.processenactment.MgM.History;
-import ca.magic.processenactment.MgM.MegaModel;
-import ca.magic.processenactment.MgM.MetaData;
-import ca.magic.processenactment.MgM.MgMFactory;
-import ca.magic.processenactment.MgM.MgMPackage;
-import ca.magic.processenactment.MgM.Origin;
-import ca.magic.processenactment.MgM.Resource;
+import promota.processenactment.MgM.History;
+import promota.processenactment.MgM.MegaModel;
+import promota.processenactment.MgM.MetaData;
+import promota.processenactment.MgM.MgMFactory;
+import promota.processenactment.MgM.MgMPackage;
+import promota.processenactment.MgM.Origin;
+import promota.processenactment.MgM.Resource;
 
 import java.lang.reflect.InvocationTargetException;
 import org.eclipse.emf.common.notify.Notification;
@@ -39,13 +39,13 @@ import org.eclipse.emf.ecore.util.EcoreUtil;
  * The following features are implemented:
  * </p>
  * <ul>
- *   <li>{@link ca.magic.processenactment.MgM.impl.ResourceImpl#getName <em>Name</em>}</li>
- *   <li>{@link ca.magic.processenactment.MgM.impl.ResourceImpl#getUri <em>Uri</em>}</li>
- *   <li>{@link ca.magic.processenactment.MgM.impl.ResourceImpl#getOrigin <em>Origin</em>}</li>
- *   <li>{@link ca.magic.processenactment.MgM.impl.ResourceImpl#getHistory <em>History</em>}</li>
- *   <li>{@link ca.magic.processenactment.MgM.impl.ResourceImpl#getMetadata <em>Metadata</em>}</li>
- *   <li>{@link ca.magic.processenactment.MgM.impl.ResourceImpl#getMegamodel <em>Megamodel</em>}</li>
- *   <li>{@link ca.magic.processenactment.MgM.impl.ResourceImpl#isExists <em>Exists</em>}</li>
+ *   <li>{@link promota.processenactment.MgM.impl.ResourceImpl#getName <em>Name</em>}</li>
+ *   <li>{@link promota.processenactment.MgM.impl.ResourceImpl#getUri <em>Uri</em>}</li>
+ *   <li>{@link promota.processenactment.MgM.impl.ResourceImpl#getOrigin <em>Origin</em>}</li>
+ *   <li>{@link promota.processenactment.MgM.impl.ResourceImpl#getHistory <em>History</em>}</li>
+ *   <li>{@link promota.processenactment.MgM.impl.ResourceImpl#getMetadata <em>Metadata</em>}</li>
+ *   <li>{@link promota.processenactment.MgM.impl.ResourceImpl#getMegamodel <em>Megamodel</em>}</li>
+ *   <li>{@link promota.processenactment.MgM.impl.ResourceImpl#isExists <em>Exists</em>}</li>
  * </ul>
  *
  * @generated

@@ -4,7 +4,7 @@
  * 
  * @author Guillaume Dupont
  ******************************************************************************/
-package ca.magic.processenactment.translator.activity;
+package promota.processenactment.translator.activity;
 
 import java.io.File;
 import java.io.IOException;
@@ -17,15 +17,15 @@ import org.eclipse.emf.common.util.URI;
 import org.eclipse.emf.ecore.EObject;
 import org.eclipse.emf.ecore.util.EcoreUtil;
 
-import ca.magic.processenactment.MgM.MgMManager;
-import ca.magic.processenactment.MgM.MgMPackage;
-import ca.magic.processenactment.MgM.ProcessModel;
-import ca.magic.processenactment.enacter.processmodel.handlers.ProcessModelHandlerFactory;
-import ca.magic.processenactment.launcher.ITranslater;
-import ca.magic.processenactment.launcher.TranslationException;
-import ca.magic.processenactment.schedule.Schedule;
-import ca.magic.processenactment.schedule.SchedulePackage;
-import ca.magic.processenactment.weave.activitydiagram.Weave.WeavePackage;
+import promota.processenactment.MgM.MgMManager;
+import promota.processenactment.MgM.MgMPackage;
+import promota.processenactment.MgM.ProcessModel;
+import promota.processenactment.enacter.processmodel.handlers.ProcessModelHandlerFactory;
+import promota.processenactment.launcher.ITranslater;
+import promota.processenactment.launcher.TranslationException;
+import promota.processenactment.schedule.Schedule;
+import promota.processenactment.schedule.SchedulePackage;
+import promota.processenactment.weave.activitydiagram.Weave.WeavePackage;
 
 import org.eclipse.epsilon.common.parse.problem.ParseProblem;
 import org.eclipse.epsilon.common.util.StringProperties;

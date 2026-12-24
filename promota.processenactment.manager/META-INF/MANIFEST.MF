@@ -1,21 +1,21 @@
 Manifest-Version: 1.0
 Bundle-ManifestVersion: 2
 Bundle-Name: Megamodel Manager
-Bundle-SymbolicName: ca.magic.processenactment.manager;singleton:=true
+Bundle-SymbolicName: promota.processenactment.manager;singleton:=true
 Bundle-Version: 1.0.0.qualifier
-Bundle-Activator: ca.magic.processenactment.manager.activator.Activator
+Bundle-Activator: promota.processenactment.manager.activator.Activator
 Require-Bundle: org.eclipse.ui,
  org.eclipse.core.runtime,
  org.eclipse.core.resources,
- ca.magic.processenactment.megamodel,
+ promota.processenactment.megamodel,
  org.eclipse.emf.ecore.xmi,
- ca.magic.processenactment.logging,
- ca.magic.processenactment.discoverer,
- ca.magic.processenactment.weave,
- ca.magic.processenactment.loaders,
+ promota.processenactment.logging,
+ promota.processenactment.discoverer,
+ promota.processenactment.weave,
+ promota.processenactment.loaders,
  org.eclipse.equinox.registry,
- ca.magic.processenactment.visualizers
+ promota.processenactment.visualizers
 Bundle-RequiredExecutionEnvironment: JavaSE-1.8
 Bundle-ActivationPolicy: lazy
-Export-Package: ca.magic.processenactment.manager,
- ca.magic.processenactment.manager.ui
+Export-Package: promota.processenactment.manager,
+ promota.processenactment.manager.ui

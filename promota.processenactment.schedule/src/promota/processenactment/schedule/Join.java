@@ -6,7 +6,7 @@
  ******************************************************************************/
 /**
  */
-package ca.magic.processenactment.schedule;
+package promota.processenactment.schedule;
 
 
 /**
@@ -15,7 +15,7 @@ package ca.magic.processenactment.schedule;
  * <!-- end-user-doc -->
  *
  *
- * @see ca.magic.processenactment.schedule.SchedulePackage#getJoin()
+ * @see promota.processenactment.schedule.SchedulePackage#getJoin()
  * @model annotation="http://www.eclipse.org/emf/2002/Ecore constraints='HasAtMostOnePrevious'"
  *        annotation="http://www.eclipse.org/emf/2002/Ecore/OCL/Pivot HasAtMostOnePrevious='\n\t\t\tself.previous->size() < 2'"
  * @generated

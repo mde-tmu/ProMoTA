@@ -4,17 +4,17 @@
  * 
  * @author Guillaume Dupont
  ******************************************************************************/
-package ca.magic.processenactment.enacter;
+package promota.processenactment.enacter;
 
 import java.util.Collection;
 import java.util.HashSet;
 import java.util.Set;
 
-import ca.magic.processenactment.enacter.errors.EnactmentException;
-import ca.magic.processenactment.schedule.Action;
-import ca.magic.processenactment.schedule.Decision;
-import ca.magic.processenactment.schedule.Node;
-import ca.magic.processenactment.schedule.Schedule;
+import promota.processenactment.enacter.errors.EnactmentException;
+import promota.processenactment.schedule.Action;
+import promota.processenactment.schedule.Decision;
+import promota.processenactment.schedule.Node;
+import promota.processenactment.schedule.Schedule;
 
 /**
  * Partial implementation of the IEnacter interface with a token-based behavior.

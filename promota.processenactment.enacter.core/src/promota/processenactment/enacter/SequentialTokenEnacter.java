@@ -4,7 +4,7 @@
  * 
  * @author Guillaume Dupont
  ******************************************************************************/
-package ca.magic.processenactment.enacter;
+package promota.processenactment.enacter;
 
 import java.util.ArrayList;
 import java.util.HashMap;
@@ -12,15 +12,15 @@ import java.util.List;
 import java.util.Map;
 import java.util.Set;
 
-import ca.magic.processenactment.enacter.errors.ActionEnactmentException;
-import ca.magic.processenactment.enacter.errors.EnactmentException;
-import ca.magic.processenactment.enacter.handlers.IHandlerFactory;
-import ca.magic.processenactment.enacter.handlers.IScheduleHandler;
-import ca.magic.processenactment.enacter.handlers.IScheduleHandler.Status;
-import ca.magic.processenactment.schedule.Action;
-import ca.magic.processenactment.schedule.Decision;
-import ca.magic.processenactment.schedule.Node;
-import ca.magic.processenactment.schedule.Schedule;
+import promota.processenactment.enacter.errors.ActionEnactmentException;
+import promota.processenactment.enacter.errors.EnactmentException;
+import promota.processenactment.enacter.handlers.IHandlerFactory;
+import promota.processenactment.enacter.handlers.IScheduleHandler;
+import promota.processenactment.enacter.handlers.IScheduleHandler.Status;
+import promota.processenactment.schedule.Action;
+import promota.processenactment.schedule.Decision;
+import promota.processenactment.schedule.Node;
+import promota.processenactment.schedule.Schedule;
 
 /**
  * Specification of the abstract sequential token enacter providing a handler-based
@@ -37,7 +37,7 @@ import ca.magic.processenactment.schedule.Schedule;
 public class SequentialTokenEnacter extends AbstractSequentialTokenEnacter {
 	/**
 	 * Handler factory: authority to refer when enacting an action.
-	 * @see ca.magic.processenactment.enacter.handlers.IHandlerFactory
+	 * @see promota.processenactment.enacter.handlers.IHandlerFactory
 	 */
 	private IHandlerFactory handlerFactory;
 	

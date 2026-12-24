@@ -4,11 +4,11 @@
  * 
  * @author Guillaume Dupont
  ******************************************************************************/
-package ca.magic.processenactment.enacter.errors;
+package promota.processenactment.enacter.errors;
 
-import ca.magic.processenactment.enacter.handlers.IScheduleHandler;
-import ca.magic.processenactment.schedule.Node;
-import ca.magic.processenactment.schedule.Schedule;
+import promota.processenactment.enacter.handlers.IScheduleHandler;
+import promota.processenactment.schedule.Node;
+import promota.processenactment.schedule.Schedule;
 
 /**
  * Exception raised when an action fails.

@@ -4,9 +4,9 @@
  * 
  * @author Guillaume Dupont
  ******************************************************************************/
-package ca.magic.processenactment.launcher;
+package promota.processenactment.launcher;
 
-import ca.magic.processenactment.MgM.ProcessModel;
+import promota.processenactment.MgM.ProcessModel;
 
 /**
  * Interface for a translater matcher. Allows to derminer what translater can be

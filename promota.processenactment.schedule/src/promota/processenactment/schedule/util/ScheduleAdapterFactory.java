@@ -6,9 +6,9 @@
  ******************************************************************************/
 /**
  */
-package ca.magic.processenactment.schedule.util;
+package promota.processenactment.schedule.util;
 
-import ca.magic.processenactment.schedule.*;
+import promota.processenactment.schedule.*;
 
 import org.eclipse.emf.common.notify.Adapter;
 import org.eclipse.emf.common.notify.Notifier;
@@ -22,7 +22,7 @@ import org.eclipse.emf.ecore.EObject;
  * The <b>Adapter Factory</b> for the model.
  * It provides an adapter <code>createXXX</code> method for each class of the model.
  * <!-- end-user-doc -->
- * @see ca.magic.processenactment.schedule.SchedulePackage
+ * @see promota.processenactment.schedule.SchedulePackage
  * @generated
  */
 public class ScheduleAdapterFactory extends AdapterFactoryImpl {
@@ -150,13 +150,13 @@ public class ScheduleAdapterFactory extends AdapterFactoryImpl {
 
 
 	/**
-	 * Creates a new adapter for an object of class '{@link ca.magic.processenactment.schedule.Schedule <em>Schedule</em>}'.
+	 * Creates a new adapter for an object of class '{@link promota.processenactment.schedule.Schedule <em>Schedule</em>}'.
 	 * <!-- begin-user-doc -->
 	 * This default implementation returns null so that we can easily ignore cases;
 	 * it's useful to ignore a case when inheritance will catch all the cases anyway.
 	 * <!-- end-user-doc -->
 	 * @return the new adapter.
-	 * @see ca.magic.processenactment.schedule.Schedule
+	 * @see promota.processenactment.schedule.Schedule
 	 * @generated
 	 */
 	public Adapter createScheduleAdapter() {
@@ -164,13 +164,13 @@ public class ScheduleAdapterFactory extends AdapterFactoryImpl {
 	}
 
 	/**
-	 * Creates a new adapter for an object of class '{@link ca.magic.processenactment.schedule.Node <em>Node</em>}'.
+	 * Creates a new adapter for an object of class '{@link promota.processenactment.schedule.Node <em>Node</em>}'.
 	 * <!-- begin-user-doc -->
 	 * This default implementation returns null so that we can easily ignore cases;
 	 * it's useful to ignore a case when inheritance will catch all the cases anyway.
 	 * <!-- end-user-doc -->
 	 * @return the new adapter.
-	 * @see ca.magic.processenactment.schedule.Node
+	 * @see promota.processenactment.schedule.Node
 	 * @generated
 	 */
 	public Adapter createNodeAdapter() {
@@ -178,13 +178,13 @@ public class ScheduleAdapterFactory extends AdapterFactoryImpl {
 	}
 
 	/**
-	 * Creates a new adapter for an object of class '{@link ca.magic.processenactment.schedule.Control <em>Control</em>}'.
+	 * Creates a new adapter for an object of class '{@link promota.processenactment.schedule.Control <em>Control</em>}'.
 	 * <!-- begin-user-doc -->
 	 * This default implementation returns null so that we can easily ignore cases;
 	 * it's useful to ignore a case when inheritance will catch all the cases anyway.
 	 * <!-- end-user-doc -->
 	 * @return the new adapter.
-	 * @see ca.magic.processenactment.schedule.Control
+	 * @see promota.processenactment.schedule.Control
 	 * @generated
 	 */
 	public Adapter createControlAdapter() {
@@ -192,13 +192,13 @@ public class ScheduleAdapterFactory extends AdapterFactoryImpl {
 	}
 
 	/**
-	 * Creates a new adapter for an object of class '{@link ca.magic.processenactment.schedule.Action <em>Action</em>}'.
+	 * Creates a new adapter for an object of class '{@link promota.processenactment.schedule.Action <em>Action</em>}'.
 	 * <!-- begin-user-doc -->
 	 * This default implementation returns null so that we can easily ignore cases;
 	 * it's useful to ignore a case when inheritance will catch all the cases anyway.
 	 * <!-- end-user-doc -->
 	 * @return the new adapter.
-	 * @see ca.magic.processenactment.schedule.Action
+	 * @see promota.processenactment.schedule.Action
 	 * @generated
 	 */
 	public Adapter createActionAdapter() {
@@ -206,13 +206,13 @@ public class ScheduleAdapterFactory extends AdapterFactoryImpl {
 	}
 
 	/**
-	 * Creates a new adapter for an object of class '{@link ca.magic.processenactment.schedule.Decision <em>Decision</em>}'.
+	 * Creates a new adapter for an object of class '{@link promota.processenactment.schedule.Decision <em>Decision</em>}'.
 	 * <!-- begin-user-doc -->
 	 * This default implementation returns null so that we can easily ignore cases;
 	 * it's useful to ignore a case when inheritance will catch all the cases anyway.
 	 * <!-- end-user-doc -->
 	 * @return the new adapter.
-	 * @see ca.magic.processenactment.schedule.Decision
+	 * @see promota.processenactment.schedule.Decision
 	 * @generated
 	 */
 	public Adapter createDecisionAdapter() {
@@ -220,13 +220,13 @@ public class ScheduleAdapterFactory extends AdapterFactoryImpl {
 	}
 
 	/**
-	 * Creates a new adapter for an object of class '{@link ca.magic.processenactment.schedule.Merge <em>Merge</em>}'.
+	 * Creates a new adapter for an object of class '{@link promota.processenactment.schedule.Merge <em>Merge</em>}'.
 	 * <!-- begin-user-doc -->
 	 * This default implementation returns null so that we can easily ignore cases;
 	 * it's useful to ignore a case when inheritance will catch all the cases anyway.
 	 * <!-- end-user-doc -->
 	 * @return the new adapter.
-	 * @see ca.magic.processenactment.schedule.Merge
+	 * @see promota.processenactment.schedule.Merge
 	 * @generated
 	 */
 	public Adapter createMergeAdapter() {
@@ -234,13 +234,13 @@ public class ScheduleAdapterFactory extends AdapterFactoryImpl {
 	}
 
 	/**
-	 * Creates a new adapter for an object of class '{@link ca.magic.processenactment.schedule.Join <em>Join</em>}'.
+	 * Creates a new adapter for an object of class '{@link promota.processenactment.schedule.Join <em>Join</em>}'.
 	 * <!-- begin-user-doc -->
 	 * This default implementation returns null so that we can easily ignore cases;
 	 * it's useful to ignore a case when inheritance will catch all the cases anyway.
 	 * <!-- end-user-doc -->
 	 * @return the new adapter.
-	 * @see ca.magic.processenactment.schedule.Join
+	 * @see promota.processenactment.schedule.Join
 	 * @generated
 	 */
 	public Adapter createJoinAdapter() {
@@ -248,13 +248,13 @@ public class ScheduleAdapterFactory extends AdapterFactoryImpl {
 	}
 
 	/**
-	 * Creates a new adapter for an object of class '{@link ca.magic.processenactment.schedule.Fork <em>Fork</em>}'.
+	 * Creates a new adapter for an object of class '{@link promota.processenactment.schedule.Fork <em>Fork</em>}'.
 	 * <!-- begin-user-doc -->
 	 * This default implementation returns null so that we can easily ignore cases;
 	 * it's useful to ignore a case when inheritance will catch all the cases anyway.
 	 * <!-- end-user-doc -->
 	 * @return the new adapter.
-	 * @see ca.magic.processenactment.schedule.Fork
+	 * @see promota.processenactment.schedule.Fork
 	 * @generated
 	 */
 	public Adapter createForkAdapter() {
@@ -262,13 +262,13 @@ public class ScheduleAdapterFactory extends AdapterFactoryImpl {
 	}
 
 	/**
-	 * Creates a new adapter for an object of class '{@link ca.magic.processenactment.schedule.Parameter <em>Parameter</em>}'.
+	 * Creates a new adapter for an object of class '{@link promota.processenactment.schedule.Parameter <em>Parameter</em>}'.
 	 * <!-- begin-user-doc -->
 	 * This default implementation returns null so that we can easily ignore cases;
 	 * it's useful to ignore a case when inheritance will catch all the cases anyway.
 	 * <!-- end-user-doc -->
 	 * @return the new adapter.
-	 * @see ca.magic.processenactment.schedule.Parameter
+	 * @see promota.processenactment.schedule.Parameter
 	 * @generated
 	 */
 	public Adapter createParameterAdapter() {
@@ -276,13 +276,13 @@ public class ScheduleAdapterFactory extends AdapterFactoryImpl {
 	}
 
 	/**
-	 * Creates a new adapter for an object of class '{@link ca.magic.processenactment.schedule.ParameterValue <em>Parameter Value</em>}'.
+	 * Creates a new adapter for an object of class '{@link promota.processenactment.schedule.ParameterValue <em>Parameter Value</em>}'.
 	 * <!-- begin-user-doc -->
 	 * This default implementation returns null so that we can easily ignore cases;
 	 * it's useful to ignore a case when inheritance will catch all the cases anyway.
 	 * <!-- end-user-doc -->
 	 * @return the new adapter.
-	 * @see ca.magic.processenactment.schedule.ParameterValue
+	 * @see promota.processenactment.schedule.ParameterValue
 	 * @generated
 	 */
 	public Adapter createParameterValueAdapter() {
@@ -290,13 +290,13 @@ public class ScheduleAdapterFactory extends AdapterFactoryImpl {
 	}
 
 	/**
-	 * Creates a new adapter for an object of class '{@link ca.magic.processenactment.schedule.StringParameterValue <em>String Parameter Value</em>}'.
+	 * Creates a new adapter for an object of class '{@link promota.processenactment.schedule.StringParameterValue <em>String Parameter Value</em>}'.
 	 * <!-- begin-user-doc -->
 	 * This default implementation returns null so that we can easily ignore cases;
 	 * it's useful to ignore a case when inheritance will catch all the cases anyway.
 	 * <!-- end-user-doc -->
 	 * @return the new adapter.
-	 * @see ca.magic.processenactment.schedule.StringParameterValue
+	 * @see promota.processenactment.schedule.StringParameterValue
 	 * @generated
 	 */
 	public Adapter createStringParameterValueAdapter() {
@@ -304,13 +304,13 @@ public class ScheduleAdapterFactory extends AdapterFactoryImpl {
 	}
 
 	/**
-	 * Creates a new adapter for an object of class '{@link ca.magic.processenactment.schedule.URIParameterValue <em>URI Parameter Value</em>}'.
+	 * Creates a new adapter for an object of class '{@link promota.processenactment.schedule.URIParameterValue <em>URI Parameter Value</em>}'.
 	 * <!-- begin-user-doc -->
 	 * This default implementation returns null so that we can easily ignore cases;
 	 * it's useful to ignore a case when inheritance will catch all the cases anyway.
 	 * <!-- end-user-doc -->
 	 * @return the new adapter.
-	 * @see ca.magic.processenactment.schedule.URIParameterValue
+	 * @see promota.processenactment.schedule.URIParameterValue
 	 * @generated
 	 */
 	public Adapter createURIParameterValueAdapter() {
@@ -318,13 +318,13 @@ public class ScheduleAdapterFactory extends AdapterFactoryImpl {
 	}
 
 	/**
-	 * Creates a new adapter for an object of class '{@link ca.magic.processenactment.schedule.EObjectParameterValue <em>EObject Parameter Value</em>}'.
+	 * Creates a new adapter for an object of class '{@link promota.processenactment.schedule.EObjectParameterValue <em>EObject Parameter Value</em>}'.
 	 * <!-- begin-user-doc -->
 	 * This default implementation returns null so that we can easily ignore cases;
 	 * it's useful to ignore a case when inheritance will catch all the cases anyway.
 	 * <!-- end-user-doc -->
 	 * @return the new adapter.
-	 * @see ca.magic.processenactment.schedule.EObjectParameterValue
+	 * @see promota.processenactment.schedule.EObjectParameterValue
 	 * @generated
 	 */
 	public Adapter createEObjectParameterValueAdapter() {
@@ -332,13 +332,13 @@ public class ScheduleAdapterFactory extends AdapterFactoryImpl {
 	}
 
 	/**
-	 * Creates a new adapter for an object of class '{@link ca.magic.processenactment.schedule.ReferenceParameterValue <em>Reference Parameter Value</em>}'.
+	 * Creates a new adapter for an object of class '{@link promota.processenactment.schedule.ReferenceParameterValue <em>Reference Parameter Value</em>}'.
 	 * <!-- begin-user-doc -->
 	 * This default implementation returns null so that we can easily ignore cases;
 	 * it's useful to ignore a case when inheritance will catch all the cases anyway.
 	 * <!-- end-user-doc -->
 	 * @return the new adapter.
-	 * @see ca.magic.processenactment.schedule.ReferenceParameterValue
+	 * @see promota.processenactment.schedule.ReferenceParameterValue
 	 * @generated
 	 */
 	public Adapter createReferenceParameterValueAdapter() {

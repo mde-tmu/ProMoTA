@@ -1,6 +1,6 @@
 /**
  */
-package ca.magic.processenactment.process.presentation;
+package promota.processenactment.process.presentation;
 
 
 import java.util.ArrayList;
@@ -69,9 +69,9 @@ import org.eclipse.ui.dialogs.WizardNewFileCreationPage;
 import org.eclipse.ui.part.FileEditorInput;
 import org.eclipse.ui.part.ISetSelectionTarget;
 
-import ca.magic.processenactment.process.ProcessFactory;
-import ca.magic.processenactment.process.ProcessPackage;
-import ca.magic.processenactment.process.provider.ProcessEditPlugin;
+import promota.processenactment.process.ProcessFactory;
+import promota.processenactment.process.ProcessPackage;
+import promota.processenactment.process.provider.ProcessEditPlugin;
 
 
 import org.eclipse.core.runtime.Path;

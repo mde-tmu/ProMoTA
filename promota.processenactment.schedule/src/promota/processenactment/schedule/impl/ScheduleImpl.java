@@ -6,23 +6,23 @@
  ******************************************************************************/
 /**
  */
-package ca.magic.processenactment.schedule.impl;
+package promota.processenactment.schedule.impl;
 
-import ca.magic.processenactment.schedule.Action;
-import ca.magic.processenactment.schedule.Condition;
-import ca.magic.processenactment.schedule.Decision;
-import ca.magic.processenactment.schedule.EObjectParameterValue;
-import ca.magic.processenactment.schedule.Fork;
-import ca.magic.processenactment.schedule.Join;
-import ca.magic.processenactment.schedule.Merge;
-import ca.magic.processenactment.schedule.Node;
-import ca.magic.processenactment.schedule.Parameter;
-import ca.magic.processenactment.schedule.ReferenceParameterValue;
-import ca.magic.processenactment.schedule.Schedule;
-import ca.magic.processenactment.schedule.ScheduleFactory;
-import ca.magic.processenactment.schedule.SchedulePackage;
-import ca.magic.processenactment.schedule.StringParameterValue;
-import ca.magic.processenactment.schedule.URIParameterValue;
+import promota.processenactment.schedule.Action;
+import promota.processenactment.schedule.Condition;
+import promota.processenactment.schedule.Decision;
+import promota.processenactment.schedule.EObjectParameterValue;
+import promota.processenactment.schedule.Fork;
+import promota.processenactment.schedule.Join;
+import promota.processenactment.schedule.Merge;
+import promota.processenactment.schedule.Node;
+import promota.processenactment.schedule.Parameter;
+import promota.processenactment.schedule.ReferenceParameterValue;
+import promota.processenactment.schedule.Schedule;
+import promota.processenactment.schedule.ScheduleFactory;
+import promota.processenactment.schedule.SchedulePackage;
+import promota.processenactment.schedule.StringParameterValue;
+import promota.processenactment.schedule.URIParameterValue;
 
 import java.io.File;
 import java.io.IOException;
@@ -56,8 +56,8 @@ import org.eclipse.emf.ecore.xmi.impl.XMIResourceFactoryImpl;
  * The following features are implemented:
  * </p>
  * <ul>
- *   <li>{@link ca.magic.processenactment.schedule.impl.ScheduleImpl#getNodes <em>Nodes</em>}</li>
- *   <li>{@link ca.magic.processenactment.schedule.impl.ScheduleImpl#getParameters <em>Parameters</em>}</li>
+ *   <li>{@link promota.processenactment.schedule.impl.ScheduleImpl#getNodes <em>Nodes</em>}</li>
+ *   <li>{@link promota.processenactment.schedule.impl.ScheduleImpl#getParameters <em>Parameters</em>}</li>
  * </ul>
  *
  * @generated

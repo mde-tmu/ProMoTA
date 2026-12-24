@@ -1,14 +1,14 @@
 /**
  */
-package ca.magic.processenactment.process.util;
+package promota.processenactment.process.util;
 
-import ca.magic.processenactment.process.FixedValue;
-import ca.magic.processenactment.process.KeyedParameter;
-import ca.magic.processenactment.process.ModelValue;
-import ca.magic.processenactment.process.OrderedParameter;
-import ca.magic.processenactment.process.Parameter;
-import ca.magic.processenactment.process.ProcessPackage;
-import ca.magic.processenactment.process.Value;
+import promota.processenactment.process.FixedValue;
+import promota.processenactment.process.KeyedParameter;
+import promota.processenactment.process.ModelValue;
+import promota.processenactment.process.OrderedParameter;
+import promota.processenactment.process.Parameter;
+import promota.processenactment.process.ProcessPackage;
+import promota.processenactment.process.Value;
 
 import org.eclipse.emf.common.notify.Adapter;
 import org.eclipse.emf.common.notify.Notifier;
@@ -22,7 +22,7 @@ import org.eclipse.emf.ecore.EObject;
  * The <b>Adapter Factory</b> for the model.
  * It provides an adapter <code>createXXX</code> method for each class of the model.
  * <!-- end-user-doc -->
- * @see ca.magic.processenactment.process.ProcessPackage
+ * @see promota.processenactment.process.ProcessPackage
  * @generated
  */
 public class ProcessAdapterFactory extends AdapterFactoryImpl {
@@ -74,7 +74,7 @@ public class ProcessAdapterFactory extends AdapterFactoryImpl {
 	protected ProcessSwitch<Adapter> modelSwitch =
 		new ProcessSwitch<Adapter>() {
 			@Override
-			public Adapter caseProcess(ca.magic.processenactment.process.Process object) {
+			public Adapter caseProcess(promota.processenactment.process.Process object) {
 				return createProcessAdapter();
 			}
 			@Override
@@ -122,13 +122,13 @@ public class ProcessAdapterFactory extends AdapterFactoryImpl {
 
 
 	/**
-	 * Creates a new adapter for an object of class '{@link ca.magic.processenactment.process.Process <em>Process</em>}'.
+	 * Creates a new adapter for an object of class '{@link promota.processenactment.process.Process <em>Process</em>}'.
 	 * <!-- begin-user-doc -->
 	 * This default implementation returns null so that we can easily ignore cases;
 	 * it's useful to ignore a case when inheritance will catch all the cases anyway.
 	 * <!-- end-user-doc -->
 	 * @return the new adapter.
-	 * @see ca.magic.processenactment.process.Process
+	 * @see promota.processenactment.process.Process
 	 * @generated
 	 */
 	public Adapter createProcessAdapter() {
@@ -136,13 +136,13 @@ public class ProcessAdapterFactory extends AdapterFactoryImpl {
 	}
 
 	/**
-	 * Creates a new adapter for an object of class '{@link ca.magic.processenactment.process.Parameter <em>Parameter</em>}'.
+	 * Creates a new adapter for an object of class '{@link promota.processenactment.process.Parameter <em>Parameter</em>}'.
 	 * <!-- begin-user-doc -->
 	 * This default implementation returns null so that we can easily ignore cases;
 	 * it's useful to ignore a case when inheritance will catch all the cases anyway.
 	 * <!-- end-user-doc -->
 	 * @return the new adapter.
-	 * @see ca.magic.processenactment.process.Parameter
+	 * @see promota.processenactment.process.Parameter
 	 * @generated
 	 */
 	public Adapter createParameterAdapter() {
@@ -150,13 +150,13 @@ public class ProcessAdapterFactory extends AdapterFactoryImpl {
 	}
 
 	/**
-	 * Creates a new adapter for an object of class '{@link ca.magic.processenactment.process.OrderedParameter <em>Ordered Parameter</em>}'.
+	 * Creates a new adapter for an object of class '{@link promota.processenactment.process.OrderedParameter <em>Ordered Parameter</em>}'.
 	 * <!-- begin-user-doc -->
 	 * This default implementation returns null so that we can easily ignore cases;
 	 * it's useful to ignore a case when inheritance will catch all the cases anyway.
 	 * <!-- end-user-doc -->
 	 * @return the new adapter.
-	 * @see ca.magic.processenactment.process.OrderedParameter
+	 * @see promota.processenactment.process.OrderedParameter
 	 * @generated
 	 */
 	public Adapter createOrderedParameterAdapter() {
@@ -164,13 +164,13 @@ public class ProcessAdapterFactory extends AdapterFactoryImpl {
 	}
 
 	/**
-	 * Creates a new adapter for an object of class '{@link ca.magic.processenactment.process.KeyedParameter <em>Keyed Parameter</em>}'.
+	 * Creates a new adapter for an object of class '{@link promota.processenactment.process.KeyedParameter <em>Keyed Parameter</em>}'.
 	 * <!-- begin-user-doc -->
 	 * This default implementation returns null so that we can easily ignore cases;
 	 * it's useful to ignore a case when inheritance will catch all the cases anyway.
 	 * <!-- end-user-doc -->
 	 * @return the new adapter.
-	 * @see ca.magic.processenactment.process.KeyedParameter
+	 * @see promota.processenactment.process.KeyedParameter
 	 * @generated
 	 */
 	public Adapter createKeyedParameterAdapter() {
@@ -178,13 +178,13 @@ public class ProcessAdapterFactory extends AdapterFactoryImpl {
 	}
 
 	/**
-	 * Creates a new adapter for an object of class '{@link ca.magic.processenactment.process.Value <em>Value</em>}'.
+	 * Creates a new adapter for an object of class '{@link promota.processenactment.process.Value <em>Value</em>}'.
 	 * <!-- begin-user-doc -->
 	 * This default implementation returns null so that we can easily ignore cases;
 	 * it's useful to ignore a case when inheritance will catch all the cases anyway.
 	 * <!-- end-user-doc -->
 	 * @return the new adapter.
-	 * @see ca.magic.processenactment.process.Value
+	 * @see promota.processenactment.process.Value
 	 * @generated
 	 */
 	public Adapter createValueAdapter() {
@@ -192,13 +192,13 @@ public class ProcessAdapterFactory extends AdapterFactoryImpl {
 	}
 
 	/**
-	 * Creates a new adapter for an object of class '{@link ca.magic.processenactment.process.FixedValue <em>Fixed Value</em>}'.
+	 * Creates a new adapter for an object of class '{@link promota.processenactment.process.FixedValue <em>Fixed Value</em>}'.
 	 * <!-- begin-user-doc -->
 	 * This default implementation returns null so that we can easily ignore cases;
 	 * it's useful to ignore a case when inheritance will catch all the cases anyway.
 	 * <!-- end-user-doc -->
 	 * @return the new adapter.
-	 * @see ca.magic.processenactment.process.FixedValue
+	 * @see promota.processenactment.process.FixedValue
 	 * @generated
 	 */
 	public Adapter createFixedValueAdapter() {
@@ -206,13 +206,13 @@ public class ProcessAdapterFactory extends AdapterFactoryImpl {
 	}
 
 	/**
-	 * Creates a new adapter for an object of class '{@link ca.magic.processenactment.process.ModelValue <em>Model Value</em>}'.
+	 * Creates a new adapter for an object of class '{@link promota.processenactment.process.ModelValue <em>Model Value</em>}'.
 	 * <!-- begin-user-doc -->
 	 * This default implementation returns null so that we can easily ignore cases;
 	 * it's useful to ignore a case when inheritance will catch all the cases anyway.
 	 * <!-- end-user-doc -->
 	 * @return the new adapter.
-	 * @see ca.magic.processenactment.process.ModelValue
+	 * @see promota.processenactment.process.ModelValue
 	 * @generated
 	 */
 	public Adapter createModelValueAdapter() {

@@ -6,11 +6,11 @@
  ******************************************************************************/
 /**
  */
-package ca.magic.processenactment.MgM.impl;
+package promota.processenactment.MgM.impl;
 
-import ca.magic.processenactment.MgM.MgMPackage;
-import ca.magic.processenactment.MgM.ProcessModel;
-import ca.magic.processenactment.MgM.WeavingModel;
+import promota.processenactment.MgM.MgMPackage;
+import promota.processenactment.MgM.ProcessModel;
+import promota.processenactment.MgM.WeavingModel;
 
 import org.eclipse.emf.common.notify.Notification;
 
@@ -27,7 +27,7 @@ import org.eclipse.emf.ecore.impl.ENotificationImpl;
  * The following features are implemented:
  * </p>
  * <ul>
- *   <li>{@link ca.magic.processenactment.MgM.impl.ProcessModelImpl#getWeave <em>Weave</em>}</li>
+ *   <li>{@link promota.processenactment.MgM.impl.ProcessModelImpl#getWeave <em>Weave</em>}</li>
  * </ul>
  *
  * @generated

@@ -4,7 +4,7 @@
  * 
  * @author Guillaume Dupont
  ******************************************************************************/
-package ca.magic.processenactment.manager.ui;
+package promota.processenactment.manager.ui;
 
 import java.util.ArrayList;
 import java.util.List;
@@ -30,8 +30,8 @@ import org.eclipse.swt.widgets.Label;
 import org.eclipse.swt.widgets.Shell;
 import org.eclipse.swt.widgets.Text;
 
-import ca.magic.processenactment.discoverer.DiscovererFactory;
-import ca.magic.processenactment.manager.ManagedMegaModel;
+import promota.processenactment.discoverer.DiscovererFactory;
+import promota.processenactment.manager.ManagedMegaModel;
 
 /**
  * Dialog to ask the user for the parameters of the discovery, namely:

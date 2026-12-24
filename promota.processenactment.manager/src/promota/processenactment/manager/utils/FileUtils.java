@@ -4,7 +4,7 @@
  * 
  * @author Guillaume Dupont
  ******************************************************************************/
-package ca.magic.processenactment.manager.utils;
+package promota.processenactment.manager.utils;
 
 import java.io.File;
 import java.io.IOException;

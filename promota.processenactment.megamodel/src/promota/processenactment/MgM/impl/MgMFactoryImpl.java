@@ -6,9 +6,9 @@
  ******************************************************************************/
 /**
  */
-package ca.magic.processenactment.MgM.impl;
+package promota.processenactment.MgM.impl;
 
-import ca.magic.processenactment.MgM.*;
+import promota.processenactment.MgM.*;
 
 import org.eclipse.emf.common.util.URI;
 

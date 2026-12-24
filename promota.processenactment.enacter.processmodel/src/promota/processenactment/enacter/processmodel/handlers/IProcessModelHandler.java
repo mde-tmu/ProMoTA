@@ -4,14 +4,14 @@
  * 
  * @author Guillaume Dupont
  ******************************************************************************/
-package ca.magic.processenactment.enacter.processmodel.handlers;
+package promota.processenactment.enacter.processmodel.handlers;
 
 import java.util.Map;
 
 import org.eclipse.core.runtime.IProgressMonitor;
 
-import ca.magic.processenactment.MgM.MgMManager;
-import ca.magic.processenactment.MgM.Resource;
+import promota.processenactment.MgM.MgMManager;
+import promota.processenactment.MgM.Resource;
 
 public interface IProcessModelHandler {
 	/**

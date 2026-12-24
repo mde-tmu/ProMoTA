@@ -10,7 +10,7 @@
       <!-- @generated process -->
       <package
             uri="http://www.magic.ca/ProcessEnactment/Process"
-            class="ca.magic.processenactment.process.ProcessPackage"
+            class="promota.processenactment.process.ProcessPackage"
             genModel="model/process.genmodel"/>
    </extension>
 

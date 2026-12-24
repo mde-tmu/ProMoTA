@@ -2,11 +2,11 @@
 <?eclipse version="3.4"?>
 <plugin>
    <extension
-         point="ca.magic.processenactment.enacter.processmodel.handler">
+         point="promota.processenactment.enacter.processmodel.handler">
       <handler
-            class="ca.magic.processenactment.process.handler.ProcessHandler"
-            id="ca.magic.processenactment.process.handler"
-            matcher="ca.magic.processenactment.process.handler.ProcessMatcher">
+            class="promota.processenactment.process.handler.ProcessHandler"
+            id="promota.processenactment.process.handler"
+            matcher="promota.processenactment.process.handler.ProcessMatcher">
       </handler>
    </extension>
 

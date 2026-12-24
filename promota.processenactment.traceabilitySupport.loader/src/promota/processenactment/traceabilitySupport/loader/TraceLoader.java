@@ -5,13 +5,13 @@
  * @author Omar Hassane
  ******************************************************************************/
 
-package ca.magic.processenactment.traceabilitySupport.loader;
+package promota.processenactment.traceabilitySupport.loader;
 
-import ca.magic.processenactment.loaders.IModelLoader;
-import ca.magic.processenactment.MgM.MetaModel;
-import ca.magic.processenactment.MgM.MgMManager;
-import ca.magic.processenactment.loaders.ModelLoaderException;
-import ca.magic.processenactment.loaders.ecore.EcoreMetaModelLoader;
+import promota.processenactment.loaders.IModelLoader;
+import promota.processenactment.MgM.MetaModel;
+import promota.processenactment.MgM.MgMManager;
+import promota.processenactment.loaders.ModelLoaderException;
+import promota.processenactment.loaders.ecore.EcoreMetaModelLoader;
 import Trace.TracePackage;
 import Trace.TraceLink;
 
@@ -108,7 +108,7 @@ public class TraceLoader implements IModelLoader {
 
 	@Override
 	public void registerMetamodel(MgMManager manager) throws ModelLoaderException {
-			ca.magic.processenactment.MgM.Resource mm = manager.get(EcoreMetaModelLoader.ECORE_METAMODEL_NAME);
+			promota.processenactment.MgM.Resource mm = manager.get(EcoreMetaModelLoader.ECORE_METAMODEL_NAME);
 		
 		if (mm == null || !(mm instanceof MetaModel))
 			throw new ModelLoaderException(TraceLoader.class, "Ecore meta model cannot be found");
@@ -156,7 +156,7 @@ public class TraceLoader implements IModelLoader {
 	}
 
 	@Override
-	public ca.magic.processenactment.MgM.Resource doRegister(MgMManager manager, URI uri) throws ModelLoaderException {
+	public promota.processenactment.MgM.Resource doRegister(MgMManager manager, URI uri) throws ModelLoaderException {
 		// TODO Auto-generated method stub
 		return null;
 	}

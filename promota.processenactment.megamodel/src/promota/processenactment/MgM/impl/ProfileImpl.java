@@ -6,12 +6,12 @@
  ******************************************************************************/
 /**
  */
-package ca.magic.processenactment.MgM.impl;
+package promota.processenactment.MgM.impl;
 
-import ca.magic.processenactment.MgM.MgMPackage;
-import ca.magic.processenactment.MgM.Profile;
+import promota.processenactment.MgM.MgMPackage;
+import promota.processenactment.MgM.Profile;
 
-import ca.magic.processenactment.MgM.UMLModel;
+import promota.processenactment.MgM.UMLModel;
 import java.util.Collection;
 import org.eclipse.emf.common.notify.NotificationChain;
 import org.eclipse.emf.common.util.EList;
@@ -28,8 +28,8 @@ import org.eclipse.emf.ecore.util.InternalEList;
  * The following features are implemented:
  * </p>
  * <ul>
- *   <li>{@link ca.magic.processenactment.MgM.impl.ProfileImpl#getProfiles <em>Profiles</em>}</li>
- *   <li>{@link ca.magic.processenactment.MgM.impl.ProfileImpl#getProfileinstances <em>Profileinstances</em>}</li>
+ *   <li>{@link promota.processenactment.MgM.impl.ProfileImpl#getProfiles <em>Profiles</em>}</li>
+ *   <li>{@link promota.processenactment.MgM.impl.ProfileImpl#getProfileinstances <em>Profileinstances</em>}</li>
  * </ul>
  *
  * @generated

@@ -1,4 +1,4 @@
-package ca.magic.processenactment.enacter.processmodel.acceleohandler;
+package promota.processenactment.enacter.processmodel.acceleohandler;
 
 import java.io.File;
 import java.lang.reflect.Constructor;
@@ -20,10 +20,10 @@ import org.eclipse.acceleo.parser.compiler.AcceleoCompilerHelper;
 import org.eclipse.core.runtime.IProgressMonitor;
 import org.eclipse.emf.common.util.BasicMonitor;
 import org.eclipse.emf.common.util.URI;
-import ca.magic.processenactment.MgM.MgMManager;
-import ca.magic.processenactment.MgM.Resource;
-import ca.magic.processenactment.MgM.Transformation;
-import ca.magic.processenactment.enacter.processmodel.handlers.AbstractTransformationProcessModelHandler;
+import promota.processenactment.MgM.MgMManager;
+import promota.processenactment.MgM.Resource;
+import promota.processenactment.MgM.Transformation;
+import promota.processenactment.enacter.processmodel.handlers.AbstractTransformationProcessModelHandler;
 
 public class AcceleoTransformationHandler extends AbstractTransformationProcessModelHandler {
 	public static Map<URI, String> LtraceMap = new HashMap<URI, String>();

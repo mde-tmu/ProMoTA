@@ -4,7 +4,7 @@
  * 
  * @author Guillaume Dupont
  ******************************************************************************/
-package ca.magic.processenactment.launcher.ui;
+package promota.processenactment.launcher.ui;
 
 import java.io.File;
 import java.io.FileInputStream;
@@ -36,11 +36,11 @@ import org.eclipse.swt.widgets.Composite;
 import org.eclipse.swt.widgets.Control;
 import org.eclipse.swt.widgets.Shell;
 
-import ca.magic.processenactment.launcher.activator.Activator;
-import ca.magic.processenactment.schedule.Parameter;
-import ca.magic.processenactment.schedule.Schedule;
-import ca.magic.processenactment.schedule.ScheduleFactory;
-import ca.magic.processenactment.schedule.URIParameterValue;
+import promota.processenactment.launcher.activator.Activator;
+import promota.processenactment.schedule.Parameter;
+import promota.processenactment.schedule.Schedule;
+import promota.processenactment.schedule.ScheduleFactory;
+import promota.processenactment.schedule.URIParameterValue;
 
 /**
  * A dialog that is shown when enacting the process model if the schedule still

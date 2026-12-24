@@ -4,13 +4,13 @@
  * 
  * @author Guillaume Dupont
  ******************************************************************************/
-package ca.magic.processenactment.MgM.exceptions;
+package promota.processenactment.MgM.exceptions;
 
 import java.util.ArrayList;
 import java.util.List;
 
-import ca.magic.processenactment.MgM.Transformation;
-import ca.magic.processenactment.MgM.TransformationConfiguration;
+import promota.processenactment.MgM.Transformation;
+import promota.processenactment.MgM.TransformationConfiguration;
 
 public class TransformationConfigurationsException extends TransformationException {
 	private static final long serialVersionUID = 1L;

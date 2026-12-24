@@ -4,7 +4,7 @@
  * 
  * @author Guillaume Dupont
  ******************************************************************************/
-package ca.magic.processenactment.launcher.launchconfiguration;
+package promota.processenactment.launcher.launchconfiguration;
 
 import java.io.File;
 import java.io.FileWriter;
@@ -30,24 +30,24 @@ import org.eclipse.jface.dialogs.ProgressMonitorDialog;
 import org.eclipse.jface.window.Window;
 import org.eclipse.swt.widgets.Display;
 
-import ca.magic.processenactment.MgM.MgMManager;
-import ca.magic.processenactment.MgM.ProcessModel;
-import ca.magic.processenactment.MgM.Resource;
-import ca.magic.processenactment.enacter.IEnacter;
-import ca.magic.processenactment.enacter.errors.ActionEnactmentException;
-import ca.magic.processenactment.enacter.errors.EnactmentException;
-import ca.magic.processenactment.enacter.processmodel.handlers.EnacterFactory;
-import ca.magic.processenactment.enacter.processmodel.handlers.ExtensionReader.ExtensionReaderException;
-import ca.magic.processenactment.launcher.ITranslater;
-import ca.magic.processenactment.launcher.TranslaterFactory;
-import ca.magic.processenactment.launcher.TranslationException;
-import ca.magic.processenactment.launcher.activator.Activator;
-import ca.magic.processenactment.launcher.ui.ParameterDialog;
-import ca.magic.processenactment.manager.ManagedMegaModel;
-import ca.magic.processenactment.schedule.Schedule;
-import ca.magic.processenactment.schedule.SchedulePackage;
-import ca.magic.processenactment.visualizers.PreEnactmentVisualizer;
-import ca.magic.processenactment.visualizers.Schedule2Dot;
+import promota.processenactment.MgM.MgMManager;
+import promota.processenactment.MgM.ProcessModel;
+import promota.processenactment.MgM.Resource;
+import promota.processenactment.enacter.IEnacter;
+import promota.processenactment.enacter.errors.ActionEnactmentException;
+import promota.processenactment.enacter.errors.EnactmentException;
+import promota.processenactment.enacter.processmodel.handlers.EnacterFactory;
+import promota.processenactment.enacter.processmodel.handlers.ExtensionReader.ExtensionReaderException;
+import promota.processenactment.launcher.ITranslater;
+import promota.processenactment.launcher.TranslaterFactory;
+import promota.processenactment.launcher.TranslationException;
+import promota.processenactment.launcher.activator.Activator;
+import promota.processenactment.launcher.ui.ParameterDialog;
+import promota.processenactment.manager.ManagedMegaModel;
+import promota.processenactment.schedule.Schedule;
+import promota.processenactment.schedule.SchedulePackage;
+import promota.processenactment.visualizers.PreEnactmentVisualizer;
+import promota.processenactment.visualizers.Schedule2Dot;
 
 /**
  * Delegate class for handling launch configurations that enacts a process model.

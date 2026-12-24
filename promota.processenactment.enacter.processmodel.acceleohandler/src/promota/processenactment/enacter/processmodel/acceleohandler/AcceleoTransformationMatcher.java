@@ -1,9 +1,9 @@
-package ca.magic.processenactment.enacter.processmodel.acceleohandler;
+package promota.processenactment.enacter.processmodel.acceleohandler;
 
-import ca.magic.processenactment.MgM.Model;
-import ca.magic.processenactment.MgM.Resource;
-import ca.magic.processenactment.enacter.processmodel.handlers.IResourceMatcher;
-import ca.magic.processenactment.loaders.acceleo.AcceleoTransformationLoader;
+import promota.processenactment.MgM.Model;
+import promota.processenactment.MgM.Resource;
+import promota.processenactment.enacter.processmodel.handlers.IResourceMatcher;
+import promota.processenactment.loaders.acceleo.AcceleoTransformationLoader;
 
 public class AcceleoTransformationMatcher implements IResourceMatcher {
 	@Override

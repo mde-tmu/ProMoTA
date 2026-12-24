@@ -4,10 +4,10 @@
  * 
  * @author Guillaume Dupont
  ******************************************************************************/
-package ca.magic.processenactment.enacter;
+package promota.processenactment.enacter;
 
-import ca.magic.processenactment.enacter.errors.EnactmentException;
-import ca.magic.processenactment.schedule.Schedule;
+import promota.processenactment.enacter.errors.EnactmentException;
+import promota.processenactment.schedule.Schedule;
 
 /**
  * Interface for an enacter.

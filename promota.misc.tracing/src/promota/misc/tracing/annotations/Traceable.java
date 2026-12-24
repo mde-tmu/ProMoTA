@@ -4,7 +4,7 @@
  * @author Guillaume Dupont
  * @version 1.0
  */
-package ca.magic.misc.tracing.annotations;
+package promota.misc.tracing.annotations;
 
 import static java.lang.annotation.ElementType.TYPE;
 import static java.lang.annotation.RetentionPolicy.RUNTIME;

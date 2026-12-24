@@ -6,17 +6,17 @@
  ******************************************************************************/
 /**
  */
-package ca.magic.processenactment.schedule.impl;
+package promota.processenactment.schedule.impl;
 
-import ca.magic.processenactment.schedule.Action;
-import ca.magic.processenactment.schedule.EObjectParameterValue;
-import ca.magic.processenactment.schedule.Node;
-import ca.magic.processenactment.schedule.Parameter;
-import ca.magic.processenactment.schedule.ReferenceParameterValue;
-import ca.magic.processenactment.schedule.ScheduleFactory;
-import ca.magic.processenactment.schedule.SchedulePackage;
-import ca.magic.processenactment.schedule.StringParameterValue;
-import ca.magic.processenactment.schedule.URIParameterValue;
+import promota.processenactment.schedule.Action;
+import promota.processenactment.schedule.EObjectParameterValue;
+import promota.processenactment.schedule.Node;
+import promota.processenactment.schedule.Parameter;
+import promota.processenactment.schedule.ReferenceParameterValue;
+import promota.processenactment.schedule.ScheduleFactory;
+import promota.processenactment.schedule.SchedulePackage;
+import promota.processenactment.schedule.StringParameterValue;
+import promota.processenactment.schedule.URIParameterValue;
 
 import java.util.Collection;
 
@@ -42,9 +42,9 @@ import org.eclipse.emf.ecore.util.InternalEList;
  * The following features are implemented:
  * </p>
  * <ul>
- *   <li>{@link ca.magic.processenactment.schedule.impl.ActionImpl#getHandlerClass <em>Handler Class</em>}</li>
- *   <li>{@link ca.magic.processenactment.schedule.impl.ActionImpl#getParameters <em>Parameters</em>}</li>
- *   <li>{@link ca.magic.processenactment.schedule.impl.ActionImpl#isProcessing <em>Processing</em>}</li>
+ *   <li>{@link promota.processenactment.schedule.impl.ActionImpl#getHandlerClass <em>Handler Class</em>}</li>
+ *   <li>{@link promota.processenactment.schedule.impl.ActionImpl#getParameters <em>Parameters</em>}</li>
+ *   <li>{@link promota.processenactment.schedule.impl.ActionImpl#isProcessing <em>Processing</em>}</li>
  * </ul>
  *
  * @generated

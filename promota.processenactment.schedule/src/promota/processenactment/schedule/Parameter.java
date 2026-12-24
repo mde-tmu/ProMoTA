@@ -6,7 +6,7 @@
  ******************************************************************************/
 /**
  */
-package ca.magic.processenactment.schedule;
+package promota.processenactment.schedule;
 
 import org.eclipse.emf.ecore.EObject;
 
@@ -19,11 +19,11 @@ import org.eclipse.emf.ecore.EObject;
  * The following features are supported:
  * </p>
  * <ul>
- *   <li>{@link ca.magic.processenactment.schedule.Parameter#getKey <em>Key</em>}</li>
- *   <li>{@link ca.magic.processenactment.schedule.Parameter#getValue <em>Value</em>}</li>
+ *   <li>{@link promota.processenactment.schedule.Parameter#getKey <em>Key</em>}</li>
+ *   <li>{@link promota.processenactment.schedule.Parameter#getValue <em>Value</em>}</li>
  * </ul>
  *
- * @see ca.magic.processenactment.schedule.SchedulePackage#getParameter()
+ * @see promota.processenactment.schedule.SchedulePackage#getParameter()
  * @model
  * @generated
  */
@@ -38,14 +38,14 @@ public interface Parameter extends EObject {
 	 * <!-- end-user-doc -->
 	 * @return the value of the '<em>Key</em>' attribute.
 	 * @see #setKey(String)
-	 * @see ca.magic.processenactment.schedule.SchedulePackage#getParameter_Key()
+	 * @see promota.processenactment.schedule.SchedulePackage#getParameter_Key()
 	 * @model
 	 * @generated
 	 */
 	String getKey();
 
 	/**
-	 * Sets the value of the '{@link ca.magic.processenactment.schedule.Parameter#getKey <em>Key</em>}' attribute.
+	 * Sets the value of the '{@link promota.processenactment.schedule.Parameter#getKey <em>Key</em>}' attribute.
 	 * <!-- begin-user-doc -->
 	 * <!-- end-user-doc -->
 	 * @param value the new value of the '<em>Key</em>' attribute.
@@ -56,7 +56,7 @@ public interface Parameter extends EObject {
 
 	/**
 	 * Returns the value of the '<em><b>Value</b></em>' containment reference.
-	 * It is bidirectional and its opposite is '{@link ca.magic.processenactment.schedule.ParameterValue#getParameter <em>Parameter</em>}'.
+	 * It is bidirectional and its opposite is '{@link promota.processenactment.schedule.ParameterValue#getParameter <em>Parameter</em>}'.
 	 * <!-- begin-user-doc -->
 	 * <p>
 	 * If the meaning of the '<em>Value</em>' attribute isn't clear,
@@ -65,15 +65,15 @@ public interface Parameter extends EObject {
 	 * <!-- end-user-doc -->
 	 * @return the value of the '<em>Value</em>' containment reference.
 	 * @see #setValue(ParameterValue)
-	 * @see ca.magic.processenactment.schedule.SchedulePackage#getParameter_Value()
-	 * @see ca.magic.processenactment.schedule.ParameterValue#getParameter
+	 * @see promota.processenactment.schedule.SchedulePackage#getParameter_Value()
+	 * @see promota.processenactment.schedule.ParameterValue#getParameter
 	 * @model opposite="parameter" containment="true"
 	 * @generated
 	 */
 	ParameterValue getValue();
 
 	/**
-	 * Sets the value of the '{@link ca.magic.processenactment.schedule.Parameter#getValue <em>Value</em>}' containment reference.
+	 * Sets the value of the '{@link promota.processenactment.schedule.Parameter#getValue <em>Value</em>}' containment reference.
 	 * <!-- begin-user-doc -->
 	 * <!-- end-user-doc -->
 	 * @param value the new value of the '<em>Value</em>' containment reference.

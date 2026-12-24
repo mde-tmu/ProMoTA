@@ -6,12 +6,12 @@
  ******************************************************************************/
 /**
  */
-package ca.magic.processenactment.MgM.impl;
+package promota.processenactment.MgM.impl;
 
-import ca.magic.processenactment.MgM.MgMPackage;
-import ca.magic.processenactment.MgM.Model;
-import ca.magic.processenactment.MgM.TransformationConfiguration;
-import ca.magic.processenactment.MgM.TransformationInOut;
+import promota.processenactment.MgM.MgMPackage;
+import promota.processenactment.MgM.Model;
+import promota.processenactment.MgM.TransformationConfiguration;
+import promota.processenactment.MgM.TransformationInOut;
 
 import org.eclipse.emf.common.notify.Notification;
 
@@ -29,8 +29,8 @@ import org.eclipse.emf.ecore.impl.MinimalEObjectImpl;
  * The following features are implemented:
  * </p>
  * <ul>
- *   <li>{@link ca.magic.processenactment.MgM.impl.TransformationConfigurationImpl#getInout <em>Inout</em>}</li>
- *   <li>{@link ca.magic.processenactment.MgM.impl.TransformationConfigurationImpl#getModel <em>Model</em>}</li>
+ *   <li>{@link promota.processenactment.MgM.impl.TransformationConfigurationImpl#getInout <em>Inout</em>}</li>
+ *   <li>{@link promota.processenactment.MgM.impl.TransformationConfigurationImpl#getModel <em>Model</em>}</li>
  * </ul>
  *
  * @generated

@@ -1,4 +1,4 @@
-package ca.magic.processenactment.loaders.java;
+package promota.processenactment.loaders.java;
 
 
 
@@ -27,19 +27,19 @@ import org.eclipse.emf.java.util.JavaPackageResourceFactoryImpl;
 import org.eclipse.emf.java.util.JavaResourceFactoryImpl;
 import org.eclipse.emf.java.*;
 
-import ca.magic.processenactment.MgM.Direction;
-import ca.magic.processenactment.MgM.MetaData;
-import ca.magic.processenactment.MgM.MetaModel;
-import ca.magic.processenactment.MgM.MgMManager;
-import ca.magic.processenactment.MgM.Profile;
-import ca.magic.processenactment.MgM.Timestamp;
-import ca.magic.processenactment.MgM.Transformation;
-import ca.magic.processenactment.loaders.IModelLoader;
-import ca.magic.processenactment.loaders.ITransformationLoader;
-import ca.magic.processenactment.loaders.ModelLoaderException;
-import ca.magic.processenactment.loaders.ModelLoaderFactory;
-import ca.magic.processenactment.loaders.ecore.EcoreMetaModelLoader;
-import ca.magic.processenactment.loaders.uml.UMLModelLoader;
+import promota.processenactment.MgM.Direction;
+import promota.processenactment.MgM.MetaData;
+import promota.processenactment.MgM.MetaModel;
+import promota.processenactment.MgM.MgMManager;
+import promota.processenactment.MgM.Profile;
+import promota.processenactment.MgM.Timestamp;
+import promota.processenactment.MgM.Transformation;
+import promota.processenactment.loaders.IModelLoader;
+import promota.processenactment.loaders.ITransformationLoader;
+import promota.processenactment.loaders.ModelLoaderException;
+import promota.processenactment.loaders.ModelLoaderFactory;
+import promota.processenactment.loaders.ecore.EcoreMetaModelLoader;
+import promota.processenactment.loaders.uml.UMLModelLoader;
 
 
 
@@ -100,7 +100,7 @@ public static final String JAVA_METAMODEL_NAME = "JAVA" ;
 	
 	@Override
 	public void registerMetamodel(MgMManager manager) throws ModelLoaderException {
-		ca.magic.processenactment.MgM.Resource mm = manager.get(EcoreMetaModelLoader.ECORE_METAMODEL_NAME);
+		promota.processenactment.MgM.Resource mm = manager.get(EcoreMetaModelLoader.ECORE_METAMODEL_NAME);
 		
 		if (mm == null || !(mm instanceof MetaModel))
 			throw new ModelLoaderException(JavaLoader.class, "Ecore meta model cannot be found");
@@ -139,7 +139,7 @@ public static final String JAVA_METAMODEL_NAME = "JAVA" ;
 	
 	private static MetaModel tryRetrieving(MgMManager manager, URI uri) throws ModelLoaderException {
 		MetaModel mm = null;
-		ca.magic.processenactment.MgM.Resource r = manager.getByURI(uri);
+		promota.processenactment.MgM.Resource r = manager.getByURI(uri);
 		
 		if (r == null) {
 			IModelLoader ml = ModelLoaderFactory.defaultFactory().guessModelLoader(uri);
@@ -179,7 +179,7 @@ public static final String JAVA_METAMODEL_NAME = "JAVA" ;
 	
 	
 	@Override
-	public ca.magic.processenactment.MgM.Resource doRegister(MgMManager manager, URI nuri) throws ModelLoaderException {
+	public promota.processenactment.MgM.Resource doRegister(MgMManager manager, URI nuri) throws ModelLoaderException {
 		
 		URI uri = IModelLoader.normalize(nuri) ; 
 		
@@ -291,7 +291,7 @@ public static final String JAVA_METAMODEL_NAME = "JAVA" ;
 				
 				// Last resort : using the name of the metamodel as key in the megamodel (you never know)
 				if (mm == null) {
-					ca.magic.processenactment.MgM.Resource resourc = manager.get(key);
+					promota.processenactment.MgM.Resource resourc = manager.get(key);
 					if (resourc != null && resourc instanceof MetaModel)
 						mm = (MetaModel)resourc;
 				}

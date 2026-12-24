@@ -4,7 +4,7 @@
  * 
  * @author Guillaume Dupont
  ******************************************************************************/
-package ca.magic.processenactment.loaders;
+package promota.processenactment.loaders;
 
 /**
  * Special type of error that can occur whenever loading a model.

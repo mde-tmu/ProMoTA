@@ -1,6 +1,6 @@
 /**
  */
-package ca.magic.processenactment.process.presentation;
+package promota.processenactment.process.presentation;
 
 
 import java.io.IOException;
@@ -154,7 +154,7 @@ import org.eclipse.emf.edit.ui.util.EditUIUtil;
 
 import org.eclipse.emf.edit.ui.view.ExtendedPropertySheetPage;
 
-import ca.magic.processenactment.process.provider.ProcessItemProviderAdapterFactory;
+import promota.processenactment.process.provider.ProcessItemProviderAdapterFactory;
 
 import org.eclipse.ui.actions.WorkspaceModifyOperation;
 
@@ -618,7 +618,7 @@ public class ProcessEditor
 			BasicDiagnostic diagnostic =
 				new BasicDiagnostic
 					(Diagnostic.OK,
-					 "ca.magic.processenactment.process.editor",
+					 "promota.processenactment.process.editor",
 					 0,
 					 null,
 					 new Object [] { editingDomain.getResourceSet() });
@@ -982,7 +982,7 @@ public class ProcessEditor
 			BasicDiagnostic basicDiagnostic =
 				new BasicDiagnostic
 					(hasErrors ? Diagnostic.ERROR : Diagnostic.WARNING,
-					 "ca.magic.processenactment.process.editor",
+					 "promota.processenactment.process.editor",
 					 0,
 					 getString("_UI_CreateModelError_message", resource.getURI()),
 					 new Object [] { exception == null ? (Object)resource : exception });
@@ -993,7 +993,7 @@ public class ProcessEditor
 			return
 				new BasicDiagnostic
 					(Diagnostic.ERROR,
-					 "ca.magic.processenactment.process.editor",
+					 "promota.processenactment.process.editor",
 					 0,
 					 getString("_UI_CreateModelError_message", resource.getURI()),
 					 new Object[] { exception });

@@ -6,7 +6,7 @@
  ******************************************************************************/
 /**
  */
-package ca.magic.processenactment.MgM;
+package promota.processenactment.MgM;
 
 import org.eclipse.emf.common.util.EList;
 
@@ -21,18 +21,18 @@ import org.eclipse.emf.ecore.EObject;
  * The following features are supported:
  * </p>
  * <ul>
- *   <li>{@link ca.magic.processenactment.MgM.TransformationExecution#getConfigurations <em>Configurations</em>}</li>
- *   <li>{@link ca.magic.processenactment.MgM.TransformationExecution#getTime <em>Time</em>}</li>
+ *   <li>{@link promota.processenactment.MgM.TransformationExecution#getConfigurations <em>Configurations</em>}</li>
+ *   <li>{@link promota.processenactment.MgM.TransformationExecution#getTime <em>Time</em>}</li>
  * </ul>
  *
- * @see ca.magic.processenactment.MgM.MgMPackage#getTransformationExecution()
+ * @see promota.processenactment.MgM.MgMPackage#getTransformationExecution()
  * @model
  * @generated
  */
 public interface TransformationExecution extends EObject {
 	/**
 	 * Returns the value of the '<em><b>Configurations</b></em>' containment reference list.
-	 * The list contents are of type {@link ca.magic.processenactment.MgM.TransformationConfiguration}.
+	 * The list contents are of type {@link promota.processenactment.MgM.TransformationConfiguration}.
 	 * <!-- begin-user-doc -->
 	 * <p>
 	 * If the meaning of the '<em>Configurations</em>' reference list isn't clear,
@@ -40,7 +40,7 @@ public interface TransformationExecution extends EObject {
 	 * </p>
 	 * <!-- end-user-doc -->
 	 * @return the value of the '<em>Configurations</em>' containment reference list.
-	 * @see ca.magic.processenactment.MgM.MgMPackage#getTransformationExecution_Configurations()
+	 * @see promota.processenactment.MgM.MgMPackage#getTransformationExecution_Configurations()
 	 * @model containment="true"
 	 * @generated
 	 */
@@ -56,14 +56,14 @@ public interface TransformationExecution extends EObject {
 	 * <!-- end-user-doc -->
 	 * @return the value of the '<em>Time</em>' attribute.
 	 * @see #setTime(Timestamp)
-	 * @see ca.magic.processenactment.MgM.MgMPackage#getTransformationExecution_Time()
-	 * @model dataType="ca.magic.processenactment.MgM.Timestamp"
+	 * @see promota.processenactment.MgM.MgMPackage#getTransformationExecution_Time()
+	 * @model dataType="promota.processenactment.MgM.Timestamp"
 	 * @generated
 	 */
 	Timestamp getTime();
 
 	/**
-	 * Sets the value of the '{@link ca.magic.processenactment.MgM.TransformationExecution#getTime <em>Time</em>}' attribute.
+	 * Sets the value of the '{@link promota.processenactment.MgM.TransformationExecution#getTime <em>Time</em>}' attribute.
 	 * <!-- begin-user-doc -->
 	 * <!-- end-user-doc -->
 	 * @param value the new value of the '<em>Time</em>' attribute.

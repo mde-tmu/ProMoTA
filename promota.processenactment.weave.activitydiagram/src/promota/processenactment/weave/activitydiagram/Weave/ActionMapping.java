@@ -6,9 +6,9 @@
  ******************************************************************************/
 /**
  */
-package ca.magic.processenactment.weave.activitydiagram.Weave;
+package promota.processenactment.weave.activitydiagram.Weave;
 
-import ca.magic.processenactment.MgM.Transformation;
+import promota.processenactment.MgM.Transformation;
 
 import org.eclipse.emf.common.util.EList;
 import org.eclipse.uml2.uml.OpaqueAction;
@@ -22,12 +22,12 @@ import org.eclipse.uml2.uml.OpaqueAction;
  * The following features are supported:
  * </p>
  * <ul>
- *   <li>{@link ca.magic.processenactment.weave.activitydiagram.Weave.ActionMapping#getTransformation <em>Transformation</em>}</li>
- *   <li>{@link ca.magic.processenactment.weave.activitydiagram.Weave.ActionMapping#getAction <em>Action</em>}</li>
- *   <li>{@link ca.magic.processenactment.weave.activitydiagram.Weave.ActionMapping#getInouts <em>Inouts</em>}</li>
+ *   <li>{@link promota.processenactment.weave.activitydiagram.Weave.ActionMapping#getTransformation <em>Transformation</em>}</li>
+ *   <li>{@link promota.processenactment.weave.activitydiagram.Weave.ActionMapping#getAction <em>Action</em>}</li>
+ *   <li>{@link promota.processenactment.weave.activitydiagram.Weave.ActionMapping#getInouts <em>Inouts</em>}</li>
  * </ul>
  *
- * @see ca.magic.processenactment.weave.activitydiagram.Weave.WeavePackage#getActionMapping()
+ * @see promota.processenactment.weave.activitydiagram.Weave.WeavePackage#getActionMapping()
  * @model
  * @generated
  */
@@ -42,14 +42,14 @@ public interface ActionMapping extends ElementMapping {
 	 * <!-- end-user-doc -->
 	 * @return the value of the '<em>Transformation</em>' reference.
 	 * @see #setTransformation(Transformation)
-	 * @see ca.magic.processenactment.weave.activitydiagram.Weave.WeavePackage#getActionMapping_Transformation()
+	 * @see promota.processenactment.weave.activitydiagram.Weave.WeavePackage#getActionMapping_Transformation()
 	 * @model
 	 * @generated
 	 */
 	Transformation getTransformation();
 
 	/**
-	 * Sets the value of the '{@link ca.magic.processenactment.weave.activitydiagram.Weave.ActionMapping#getTransformation <em>Transformation</em>}' reference.
+	 * Sets the value of the '{@link promota.processenactment.weave.activitydiagram.Weave.ActionMapping#getTransformation <em>Transformation</em>}' reference.
 	 * <!-- begin-user-doc -->
 	 * <!-- end-user-doc -->
 	 * @param value the new value of the '<em>Transformation</em>' reference.
@@ -68,14 +68,14 @@ public interface ActionMapping extends ElementMapping {
 	 * <!-- end-user-doc -->
 	 * @return the value of the '<em>Action</em>' reference.
 	 * @see #setAction(OpaqueAction)
-	 * @see ca.magic.processenactment.weave.activitydiagram.Weave.WeavePackage#getActionMapping_Action()
+	 * @see promota.processenactment.weave.activitydiagram.Weave.WeavePackage#getActionMapping_Action()
 	 * @model
 	 * @generated
 	 */
 	OpaqueAction getAction();
 
 	/**
-	 * Sets the value of the '{@link ca.magic.processenactment.weave.activitydiagram.Weave.ActionMapping#getAction <em>Action</em>}' reference.
+	 * Sets the value of the '{@link promota.processenactment.weave.activitydiagram.Weave.ActionMapping#getAction <em>Action</em>}' reference.
 	 * <!-- begin-user-doc -->
 	 * <!-- end-user-doc -->
 	 * @param value the new value of the '<em>Action</em>' reference.
@@ -86,8 +86,8 @@ public interface ActionMapping extends ElementMapping {
 
 	/**
 	 * Returns the value of the '<em><b>Inouts</b></em>' reference list.
-	 * The list contents are of type {@link ca.magic.processenactment.weave.activitydiagram.Weave.InOutMapping}.
-	 * It is bidirectional and its opposite is '{@link ca.magic.processenactment.weave.activitydiagram.Weave.InOutMapping#getTransformation <em>Transformation</em>}'.
+	 * The list contents are of type {@link promota.processenactment.weave.activitydiagram.Weave.InOutMapping}.
+	 * It is bidirectional and its opposite is '{@link promota.processenactment.weave.activitydiagram.Weave.InOutMapping#getTransformation <em>Transformation</em>}'.
 	 * <!-- begin-user-doc -->
 	 * <p>
 	 * If the meaning of the '<em>Inouts</em>' reference list isn't clear,
@@ -95,8 +95,8 @@ public interface ActionMapping extends ElementMapping {
 	 * </p>
 	 * <!-- end-user-doc -->
 	 * @return the value of the '<em>Inouts</em>' reference list.
-	 * @see ca.magic.processenactment.weave.activitydiagram.Weave.WeavePackage#getActionMapping_Inouts()
-	 * @see ca.magic.processenactment.weave.activitydiagram.Weave.InOutMapping#getTransformation
+	 * @see promota.processenactment.weave.activitydiagram.Weave.WeavePackage#getActionMapping_Inouts()
+	 * @see promota.processenactment.weave.activitydiagram.Weave.InOutMapping#getTransformation
 	 * @model opposite="transformation"
 	 * @generated
 	 */

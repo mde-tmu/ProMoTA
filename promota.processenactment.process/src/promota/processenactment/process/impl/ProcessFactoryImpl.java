@@ -1,15 +1,15 @@
 /**
  */
-package ca.magic.processenactment.process.impl;
+package promota.processenactment.process.impl;
 
-import ca.magic.processenactment.process.CompositionException;
-import ca.magic.processenactment.process.Direction;
-import ca.magic.processenactment.process.FixedValue;
-import ca.magic.processenactment.process.KeyedParameter;
-import ca.magic.processenactment.process.ModelValue;
-import ca.magic.processenactment.process.OrderedParameter;
-import ca.magic.processenactment.process.ProcessFactory;
-import ca.magic.processenactment.process.ProcessPackage;
+import promota.processenactment.process.CompositionException;
+import promota.processenactment.process.Direction;
+import promota.processenactment.process.FixedValue;
+import promota.processenactment.process.KeyedParameter;
+import promota.processenactment.process.ModelValue;
+import promota.processenactment.process.OrderedParameter;
+import promota.processenactment.process.ProcessFactory;
+import promota.processenactment.process.ProcessPackage;
 
 import org.eclipse.emf.common.util.URI;
 
@@ -119,7 +119,7 @@ public class ProcessFactoryImpl extends EFactoryImpl implements ProcessFactory {
 	 * <!-- end-user-doc -->
 	 * @generated
 	 */
-	public ca.magic.processenactment.process.Process createProcess() {
+	public promota.processenactment.process.Process createProcess() {
 		ProcessImpl process = new ProcessImpl();
 		return process;
 	}

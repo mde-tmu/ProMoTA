@@ -4,7 +4,7 @@
  * 
  * @author Guillaume Dupont
  ******************************************************************************/
-package ca.magic.processenactment.loaders.extensions;
+package promota.processenactment.loaders.extensions;
 
 import java.util.ArrayList;
 import java.util.HashMap;
@@ -15,8 +15,8 @@ import org.eclipse.core.runtime.CoreException;
 import org.eclipse.core.runtime.IConfigurationElement;
 import org.eclipse.core.runtime.Platform;
 
-import ca.magic.processenactment.loaders.IModelLoader;
-import ca.magic.processenactment.loaders.extensions.IDependencyMap.NotAcyclicException;
+import promota.processenactment.loaders.IModelLoader;
+import promota.processenactment.loaders.extensions.IDependencyMap.NotAcyclicException;
 
 /**
  * Utility class for reading model loader extension points.
@@ -50,10 +50,10 @@ public interface ExtensionReader {
 	/**
 	 * Define the handler extension point's various elements:
 	 * <ul>
-	 * <li>ca.magic.processenactment.extensions.modelloader
+	 * <li>promota.processenactment.extensions.modelloader
 	 *     <ul>
 	 *        <li><b>name</b> (identifier): the ID of the model loader</li>
-	 *        <li><b>class</b> (Java class extending {@link ca.magic.processenactment.loaders.IModelLoader}): the model loader class</li>
+	 *        <li><b>class</b> (Java class extending {@link promota.processenactment.loaders.IModelLoader}): the model loader class</li>
 	 *        <li><b>requires</b> (zero or more):<ul>
 	 *        	<li><b>name</b> (identifier): ID of the required loader
 	 *        </ul></li>
@@ -61,7 +61,7 @@ public interface ExtensionReader {
 	 * </li>
 	 * </ul>
 	 */
-	public static final String MODEL_LOADER_EXTENSION_ID = "ca.magic.processenactment.extensions.modelloader";
+	public static final String MODEL_LOADER_EXTENSION_ID = "promota.processenactment.extensions.modelloader";
 	public static final String MODEL_LOADER_EXTENSION_CLASS_PROPERTY_NAME = "class";
 	public static final String MODEL_LOADER_EXTENSION_NAME_PROPERTY_NAME = "name";
 	public static final String MODEL_LOADER_EXTENSION_REQUIRES_ID = "requires";

@@ -9,7 +9,7 @@
  * 
  * @author G. Dupont
  */
-package ca.magic.processenactment.loaders.extensions;
+package promota.processenactment.loaders.extensions;
 
 import java.util.List;
 import java.util.Map;

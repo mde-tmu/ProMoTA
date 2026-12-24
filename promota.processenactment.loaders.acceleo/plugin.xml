@@ -2,12 +2,12 @@
 <?eclipse version="3.4"?>
 <plugin>
    <extension
-         point="ca.magic.processenactment.extensions.modelloader">
+         point="promota.processenactment.extensions.modelloader">
       <modelloader
-            class="ca.magic.processenactment.loaders.acceleo.AcceleoTransformationLoader"
-            name="ca.magic.processenactment.loaders.acceleo.AcceleoTransformationLoader">
+            class="promota.processenactment.loaders.acceleo.AcceleoTransformationLoader"
+            name="promota.processenactment.loaders.acceleo.AcceleoTransformationLoader">
          <requires
-               name="ca.magic.processenactment.loaders.ecore.EcoreModelLoader">
+               name="promota.processenactment.loaders.ecore.EcoreModelLoader">
          </requires>
       </modelloader>
    </extension>

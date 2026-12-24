@@ -6,11 +6,11 @@
  ******************************************************************************/
 /**
  */
-package ca.magic.processenactment.schedule.impl;
+package promota.processenactment.schedule.impl;
 
-import ca.magic.processenactment.schedule.Fork;
-import ca.magic.processenactment.schedule.Node;
-import ca.magic.processenactment.schedule.SchedulePackage;
+import promota.processenactment.schedule.Fork;
+import promota.processenactment.schedule.Node;
+import promota.processenactment.schedule.SchedulePackage;
 
 import org.eclipse.emf.ecore.EClass;
 

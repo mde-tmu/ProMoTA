@@ -4,12 +4,12 @@
  * 
  * @author Guillaume Dupont
  ******************************************************************************/
-package ca.magic.processenactment.translator.activity;
+package promota.processenactment.translator.activity;
 
 import org.eclipse.core.runtime.Plugin;
 import org.osgi.framework.BundleContext;
 
-import ca.magic.processenactment.logging.Logger;
+import promota.processenactment.logging.Logger;
 
 /**
  * The activator class controls the plug-in life cycle.
@@ -19,7 +19,7 @@ public class Activator extends Plugin {
 	/**
 	 * The plug-in ID.
 	 */
-	public static final String PLUGIN_ID = "ca.magic.processenactment.translator.activity";
+	public static final String PLUGIN_ID = "promota.processenactment.translator.activity";
 
 	/**
 	 * The shared instance.

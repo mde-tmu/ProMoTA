@@ -4,7 +4,7 @@
  * 
  * @author Guillaume Dupont
  ******************************************************************************/
-package ca.magic.processenactment.launcher;
+package promota.processenactment.launcher;
 
 import java.util.ArrayList;
 import java.util.List;
@@ -13,7 +13,7 @@ import org.eclipse.core.runtime.CoreException;
 import org.eclipse.core.runtime.IConfigurationElement;
 import org.eclipse.core.runtime.Platform;
 
-import ca.magic.processenactment.launcher.TranslaterFactory.TranslaterEntry;
+import promota.processenactment.launcher.TranslaterFactory.TranslaterEntry;
 
 /**
  * Helper class for reading extensions relative to translation.
@@ -35,17 +35,17 @@ public class ExtensionReader {
 	/**
 	 * Define the handler extension point's various elements:
 	 * <ul>
-	 * <li>ca.magic.processenactment.extensions.translater
+	 * <li>promota.processenactment.extensions.translater
 	 *     <ul>
 	 *        <li><b>id</b> (identifier): the ID of the translator</li>
-	 *        <li><b>class</b> (Java class extending {@link ca.magic.processenactment.launcher.ITranslater}): the translater class</li>
-	 *        <li><b>matcher</b> (Java class extending {@link ca.magic.processenactment.launcher.ITranslaterMatcher}): a matcher to determine when the translater can be used</li>
+	 *        <li><b>class</b> (Java class extending {@link promota.processenactment.launcher.ITranslater}): the translater class</li>
+	 *        <li><b>matcher</b> (Java class extending {@link promota.processenactment.launcher.ITranslaterMatcher}): a matcher to determine when the translater can be used</li>
 	 *        <li><b>label</b> (string): a human-readable label for the translater</li>
 	 *     </ul>
 	 * </li>
 	 * </ul>
 	 */
-	public static final String PMTRANSLATER_EXTENSION_ID = "ca.magic.processenactment.extensions.translater";
+	public static final String PMTRANSLATER_EXTENSION_ID = "promota.processenactment.extensions.translater";
 	public static final String PMTRANSLATER_EXTENSION_TRANSLATER_ID = "translater";
 	public static final String PMTRANSLATER_EXTENSION_ID_PROPERTY_NAME = "id";
 	public static final String PMTRANSLATER_EXTENSION_CLASS_PROPERTY_NAME = "class";

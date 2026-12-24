@@ -1,11 +1,11 @@
-package ca.magic.traceability.analysis.Visualization;
+package promota.traceability.analysis.Visualization;
 
 import java.util.HashMap;
 import java.util.HashSet;
 import java.util.Map;
 import java.util.Set;
 
-import ca.magic.processenactment.traceabilitySupport.loader.TraceLoader;
+import promota.processenactment.traceabilitySupport.loader.TraceLoader;
 
 
 public class Visualization {

@@ -4,11 +4,11 @@
  * 
  * @author Guillaume Dupont
  ******************************************************************************/
-package ca.magic.processenactment.visualizers.scheduleviz;
+package promota.processenactment.visualizers.scheduleviz;
 
-import ca.magic.processenactment.schedule.Action;
-import ca.magic.processenactment.schedule.Parameter;
-import ca.magic.processenactment.visualizers.scheduleviz.DotAttribute.DelimitersType;
+import promota.processenactment.schedule.Action;
+import promota.processenactment.schedule.Parameter;
+import promota.processenactment.visualizers.scheduleviz.DotAttribute.DelimitersType;
 
 public class ScheduleActionNode extends DotNode {
 	

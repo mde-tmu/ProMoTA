@@ -4,7 +4,7 @@
  * 
  * @author Omar Hassane
  ******************************************************************************/
-package ca.magic.processenactment.traceabilitySupport;
+package promota.processenactment.traceabilitySupport;
 
 import java.io.FileInputStream;
 import java.io.FileNotFoundException;
@@ -24,7 +24,7 @@ import org.eclipse.m2m.atl.core.launch.ILauncher;
 import org.eclipse.m2m.atl.engine.emfvm.launch.EMFVMLauncher;
 import org.eclipse.m2m.atl.core.IReferenceModel;
 
-import ca.magic.processenactment.MgM.Resource;
+import promota.processenactment.MgM.Resource;
 
 
 /**
@@ -98,7 +98,7 @@ public TransformationAugmenter() throws ATLCoreException{}
 		transformationAugmenter.addInModel(inputTransformationModel, "IN", "ATL");
 		transformationAugmenter.addOutModel(refiningTraceModel, "refiningTrace", "RefiningTrace");
 		transformationAugmenter.addOutModel(outputTransformationModel, "OUT", "ATL");
-	    URI augmenterAsmUri = URI.createURI("file:/Users/marko/eclipse-workspaces/maple-t-2021-clean/ca.magic.processenactment.traceabilitySupport/resources/TracerAdderV2.asm") ;
+	    URI augmenterAsmUri = URI.createURI("file:/Users/marko/eclipse-workspaces/maple-t-2021-clean/promota.processenactment.traceabilitySupport/resources/TracerAdderV2.asm") ;
 	    FileInputStream augmentedModule = new FileInputStream(augmenterAsmUri.toFileString());
 	    transformationAugmenter.launch(ILauncher.RUN_MODE, new NullProgressMonitor(), options, augmentedModule);
 	    extractor.extract(outputTransformationModel, transformation.getUri().trimFileExtension()+"_AUGMENTED.atl");

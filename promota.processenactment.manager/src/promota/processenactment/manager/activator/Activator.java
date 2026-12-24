@@ -4,7 +4,7 @@
  * 
  * @author Guillaume Dupont
  ******************************************************************************/
-package ca.magic.processenactment.manager.activator;
+package promota.processenactment.manager.activator;
 
 import org.eclipse.core.resources.ResourcesPlugin;
 import org.eclipse.core.runtime.IPath;
@@ -12,10 +12,10 @@ import org.eclipse.core.runtime.NullProgressMonitor;
 import org.eclipse.ui.plugin.AbstractUIPlugin;
 import org.osgi.framework.BundleContext;
 
-import ca.magic.processenactment.discoverer.DiscovererFactory;
-import ca.magic.processenactment.loaders.ModelLoaderFactory;
-import ca.magic.processenactment.logging.Logger;
-import ca.magic.processenactment.manager.ManagedMegaModel;
+import promota.processenactment.discoverer.DiscovererFactory;
+import promota.processenactment.loaders.ModelLoaderFactory;
+import promota.processenactment.logging.Logger;
+import promota.processenactment.manager.ManagedMegaModel;
 
 /**
  * The activator class controls the plug-in life cycle
@@ -23,7 +23,7 @@ import ca.magic.processenactment.manager.ManagedMegaModel;
 public class Activator extends AbstractUIPlugin {
 
 	// The plug-in ID
-	public static final String PLUGIN_ID = "ca.magic.processenactment.manager"; //$NON-NLS-1$
+	public static final String PLUGIN_ID = "promota.processenactment.manager"; //$NON-NLS-1$
 	
 	private static final String PLUGIN_WORKSPACE_SUBDIRECTORY = "testMGM";
 	public static final IPath PluginBasePath;

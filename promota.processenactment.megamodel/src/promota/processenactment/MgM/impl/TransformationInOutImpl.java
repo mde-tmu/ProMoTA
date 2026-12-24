@@ -6,14 +6,14 @@
  ******************************************************************************/
 /**
  */
-package ca.magic.processenactment.MgM.impl;
+package promota.processenactment.MgM.impl;
 
-import ca.magic.processenactment.MgM.Direction;
-import ca.magic.processenactment.MgM.MetaModel;
-import ca.magic.processenactment.MgM.MgMPackage;
-import ca.magic.processenactment.MgM.Profile;
-import ca.magic.processenactment.MgM.Transformation;
-import ca.magic.processenactment.MgM.TransformationInOut;
+import promota.processenactment.MgM.Direction;
+import promota.processenactment.MgM.MetaModel;
+import promota.processenactment.MgM.MgMPackage;
+import promota.processenactment.MgM.Profile;
+import promota.processenactment.MgM.Transformation;
+import promota.processenactment.MgM.TransformationInOut;
 
 import java.util.Collection;
 import org.eclipse.emf.common.notify.Notification;
@@ -35,12 +35,12 @@ import org.eclipse.emf.ecore.util.EcoreUtil;
  * The following features are implemented:
  * </p>
  * <ul>
- *   <li>{@link ca.magic.processenactment.MgM.impl.TransformationInOutImpl#getReference <em>Reference</em>}</li>
- *   <li>{@link ca.magic.processenactment.MgM.impl.TransformationInOutImpl#getMetamodelReference <em>Metamodel Reference</em>}</li>
- *   <li>{@link ca.magic.processenactment.MgM.impl.TransformationInOutImpl#getDirection <em>Direction</em>}</li>
- *   <li>{@link ca.magic.processenactment.MgM.impl.TransformationInOutImpl#getMetamodel <em>Metamodel</em>}</li>
- *   <li>{@link ca.magic.processenactment.MgM.impl.TransformationInOutImpl#getProfiles <em>Profiles</em>}</li>
- *   <li>{@link ca.magic.processenactment.MgM.impl.TransformationInOutImpl#getTransformation <em>Transformation</em>}</li>
+ *   <li>{@link promota.processenactment.MgM.impl.TransformationInOutImpl#getReference <em>Reference</em>}</li>
+ *   <li>{@link promota.processenactment.MgM.impl.TransformationInOutImpl#getMetamodelReference <em>Metamodel Reference</em>}</li>
+ *   <li>{@link promota.processenactment.MgM.impl.TransformationInOutImpl#getDirection <em>Direction</em>}</li>
+ *   <li>{@link promota.processenactment.MgM.impl.TransformationInOutImpl#getMetamodel <em>Metamodel</em>}</li>
+ *   <li>{@link promota.processenactment.MgM.impl.TransformationInOutImpl#getProfiles <em>Profiles</em>}</li>
+ *   <li>{@link promota.processenactment.MgM.impl.TransformationInOutImpl#getTransformation <em>Transformation</em>}</li>
  * </ul>
  *
  * @generated

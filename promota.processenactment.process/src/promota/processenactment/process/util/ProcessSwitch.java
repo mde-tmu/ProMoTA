@@ -1,14 +1,14 @@
 /**
  */
-package ca.magic.processenactment.process.util;
+package promota.processenactment.process.util;
 
-import ca.magic.processenactment.process.FixedValue;
-import ca.magic.processenactment.process.KeyedParameter;
-import ca.magic.processenactment.process.ModelValue;
-import ca.magic.processenactment.process.OrderedParameter;
-import ca.magic.processenactment.process.Parameter;
-import ca.magic.processenactment.process.ProcessPackage;
-import ca.magic.processenactment.process.Value;
+import promota.processenactment.process.FixedValue;
+import promota.processenactment.process.KeyedParameter;
+import promota.processenactment.process.ModelValue;
+import promota.processenactment.process.OrderedParameter;
+import promota.processenactment.process.Parameter;
+import promota.processenactment.process.ProcessPackage;
+import promota.processenactment.process.Value;
 
 import org.eclipse.emf.ecore.EObject;
 import org.eclipse.emf.ecore.EPackage;
@@ -25,7 +25,7 @@ import org.eclipse.emf.ecore.util.Switch;
  * until a non-null result is returned,
  * which is the result of the switch.
  * <!-- end-user-doc -->
- * @see ca.magic.processenactment.process.ProcessPackage
+ * @see promota.processenactment.process.ProcessPackage
  * @generated
  */
 public class ProcessSwitch<T> extends Switch<T> {
@@ -73,7 +73,7 @@ public class ProcessSwitch<T> extends Switch<T> {
 	protected T doSwitch(int classifierID, EObject theEObject) {
 		switch (classifierID) {
 			case ProcessPackage.PROCESS: {
-				ca.magic.processenactment.process.Process process = (ca.magic.processenactment.process.Process)theEObject;
+				promota.processenactment.process.Process process = (promota.processenactment.process.Process)theEObject;
 				T result = caseProcess(process);
 				if (result == null) result = defaultCase(theEObject);
 				return result;
@@ -133,7 +133,7 @@ public class ProcessSwitch<T> extends Switch<T> {
 	 * @see #doSwitch(org.eclipse.emf.ecore.EObject) doSwitch(EObject)
 	 * @generated
 	 */
-	public T caseProcess(ca.magic.processenactment.process.Process object) {
+	public T caseProcess(promota.processenactment.process.Process object) {
 		return null;
 	}
 

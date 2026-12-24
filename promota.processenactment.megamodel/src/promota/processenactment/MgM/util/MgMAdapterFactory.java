@@ -6,9 +6,9 @@
  ******************************************************************************/
 /**
  */
-package ca.magic.processenactment.MgM.util;
+package promota.processenactment.MgM.util;
 
-import ca.magic.processenactment.MgM.*;
+import promota.processenactment.MgM.*;
 
 import org.eclipse.emf.common.notify.Adapter;
 import org.eclipse.emf.common.notify.Notifier;
@@ -22,7 +22,7 @@ import org.eclipse.emf.ecore.EObject;
  * The <b>Adapter Factory</b> for the model.
  * It provides an adapter <code>createXXX</code> method for each class of the model.
  * <!-- end-user-doc -->
- * @see ca.magic.processenactment.MgM.MgMPackage
+ * @see promota.processenactment.MgM.MgMPackage
  * @generated
  */
 public class MgMAdapterFactory extends AdapterFactoryImpl {
@@ -174,13 +174,13 @@ public class MgMAdapterFactory extends AdapterFactoryImpl {
 
 
 	/**
-	 * Creates a new adapter for an object of class '{@link ca.magic.processenactment.MgM.Origin <em>Origin</em>}'.
+	 * Creates a new adapter for an object of class '{@link promota.processenactment.MgM.Origin <em>Origin</em>}'.
 	 * <!-- begin-user-doc -->
 	 * This default implementation returns null so that we can easily ignore cases;
 	 * it's useful to ignore a case when inheritance will catch all the cases anyway.
 	 * <!-- end-user-doc -->
 	 * @return the new adapter.
-	 * @see ca.magic.processenactment.MgM.Origin
+	 * @see promota.processenactment.MgM.Origin
 	 * @generated
 	 */
 	public Adapter createOriginAdapter() {
@@ -188,13 +188,13 @@ public class MgMAdapterFactory extends AdapterFactoryImpl {
 	}
 
 	/**
-	 * Creates a new adapter for an object of class '{@link ca.magic.processenactment.MgM.Unknown <em>Unknown</em>}'.
+	 * Creates a new adapter for an object of class '{@link promota.processenactment.MgM.Unknown <em>Unknown</em>}'.
 	 * <!-- begin-user-doc -->
 	 * This default implementation returns null so that we can easily ignore cases;
 	 * it's useful to ignore a case when inheritance will catch all the cases anyway.
 	 * <!-- end-user-doc -->
 	 * @return the new adapter.
-	 * @see ca.magic.processenactment.MgM.Unknown
+	 * @see promota.processenactment.MgM.Unknown
 	 * @generated
 	 */
 	public Adapter createUnknownAdapter() {
@@ -202,13 +202,13 @@ public class MgMAdapterFactory extends AdapterFactoryImpl {
 	}
 
 	/**
-	 * Creates a new adapter for an object of class '{@link ca.magic.processenactment.MgM.UserProvided <em>User Provided</em>}'.
+	 * Creates a new adapter for an object of class '{@link promota.processenactment.MgM.UserProvided <em>User Provided</em>}'.
 	 * <!-- begin-user-doc -->
 	 * This default implementation returns null so that we can easily ignore cases;
 	 * it's useful to ignore a case when inheritance will catch all the cases anyway.
 	 * <!-- end-user-doc -->
 	 * @return the new adapter.
-	 * @see ca.magic.processenactment.MgM.UserProvided
+	 * @see promota.processenactment.MgM.UserProvided
 	 * @generated
 	 */
 	public Adapter createUserProvidedAdapter() {
@@ -216,13 +216,13 @@ public class MgMAdapterFactory extends AdapterFactoryImpl {
 	}
 
 	/**
-	 * Creates a new adapter for an object of class '{@link ca.magic.processenactment.MgM.Derived <em>Derived</em>}'.
+	 * Creates a new adapter for an object of class '{@link promota.processenactment.MgM.Derived <em>Derived</em>}'.
 	 * <!-- begin-user-doc -->
 	 * This default implementation returns null so that we can easily ignore cases;
 	 * it's useful to ignore a case when inheritance will catch all the cases anyway.
 	 * <!-- end-user-doc -->
 	 * @return the new adapter.
-	 * @see ca.magic.processenactment.MgM.Derived
+	 * @see promota.processenactment.MgM.Derived
 	 * @generated
 	 */
 	public Adapter createDerivedAdapter() {
@@ -230,13 +230,13 @@ public class MgMAdapterFactory extends AdapterFactoryImpl {
 	}
 
 	/**
-	 * Creates a new adapter for an object of class '{@link ca.magic.processenactment.MgM.TransformationResult <em>Transformation Result</em>}'.
+	 * Creates a new adapter for an object of class '{@link promota.processenactment.MgM.TransformationResult <em>Transformation Result</em>}'.
 	 * <!-- begin-user-doc -->
 	 * This default implementation returns null so that we can easily ignore cases;
 	 * it's useful to ignore a case when inheritance will catch all the cases anyway.
 	 * <!-- end-user-doc -->
 	 * @return the new adapter.
-	 * @see ca.magic.processenactment.MgM.TransformationResult
+	 * @see promota.processenactment.MgM.TransformationResult
 	 * @generated
 	 */
 	public Adapter createTransformationResultAdapter() {
@@ -244,13 +244,13 @@ public class MgMAdapterFactory extends AdapterFactoryImpl {
 	}
 
 	/**
-	 * Creates a new adapter for an object of class '{@link ca.magic.processenactment.MgM.Discovered <em>Discovered</em>}'.
+	 * Creates a new adapter for an object of class '{@link promota.processenactment.MgM.Discovered <em>Discovered</em>}'.
 	 * <!-- begin-user-doc -->
 	 * This default implementation returns null so that we can easily ignore cases;
 	 * it's useful to ignore a case when inheritance will catch all the cases anyway.
 	 * <!-- end-user-doc -->
 	 * @return the new adapter.
-	 * @see ca.magic.processenactment.MgM.Discovered
+	 * @see promota.processenactment.MgM.Discovered
 	 * @generated
 	 */
 	public Adapter createDiscoveredAdapter() {
@@ -258,13 +258,13 @@ public class MgMAdapterFactory extends AdapterFactoryImpl {
 	}
 
 	/**
-	 * Creates a new adapter for an object of class '{@link ca.magic.processenactment.MgM.Resource <em>Resource</em>}'.
+	 * Creates a new adapter for an object of class '{@link promota.processenactment.MgM.Resource <em>Resource</em>}'.
 	 * <!-- begin-user-doc -->
 	 * This default implementation returns null so that we can easily ignore cases;
 	 * it's useful to ignore a case when inheritance will catch all the cases anyway.
 	 * <!-- end-user-doc -->
 	 * @return the new adapter.
-	 * @see ca.magic.processenactment.MgM.Resource
+	 * @see promota.processenactment.MgM.Resource
 	 * @generated
 	 */
 	public Adapter createResourceAdapter() {
@@ -272,13 +272,13 @@ public class MgMAdapterFactory extends AdapterFactoryImpl {
 	}
 
 	/**
-	 * Creates a new adapter for an object of class '{@link ca.magic.processenactment.MgM.MetaData <em>Meta Data</em>}'.
+	 * Creates a new adapter for an object of class '{@link promota.processenactment.MgM.MetaData <em>Meta Data</em>}'.
 	 * <!-- begin-user-doc -->
 	 * This default implementation returns null so that we can easily ignore cases;
 	 * it's useful to ignore a case when inheritance will catch all the cases anyway.
 	 * <!-- end-user-doc -->
 	 * @return the new adapter.
-	 * @see ca.magic.processenactment.MgM.MetaData
+	 * @see promota.processenactment.MgM.MetaData
 	 * @generated
 	 */
 	public Adapter createMetaDataAdapter() {
@@ -286,13 +286,13 @@ public class MgMAdapterFactory extends AdapterFactoryImpl {
 	}
 
 	/**
-	 * Creates a new adapter for an object of class '{@link ca.magic.processenactment.MgM.MegaModel <em>Mega Model</em>}'.
+	 * Creates a new adapter for an object of class '{@link promota.processenactment.MgM.MegaModel <em>Mega Model</em>}'.
 	 * <!-- begin-user-doc -->
 	 * This default implementation returns null so that we can easily ignore cases;
 	 * it's useful to ignore a case when inheritance will catch all the cases anyway.
 	 * <!-- end-user-doc -->
 	 * @return the new adapter.
-	 * @see ca.magic.processenactment.MgM.MegaModel
+	 * @see promota.processenactment.MgM.MegaModel
 	 * @generated
 	 */
 	public Adapter createMegaModelAdapter() {
@@ -300,13 +300,13 @@ public class MgMAdapterFactory extends AdapterFactoryImpl {
 	}
 
 	/**
-	 * Creates a new adapter for an object of class '{@link ca.magic.processenactment.MgM.History <em>History</em>}'.
+	 * Creates a new adapter for an object of class '{@link promota.processenactment.MgM.History <em>History</em>}'.
 	 * <!-- begin-user-doc -->
 	 * This default implementation returns null so that we can easily ignore cases;
 	 * it's useful to ignore a case when inheritance will catch all the cases anyway.
 	 * <!-- end-user-doc -->
 	 * @return the new adapter.
-	 * @see ca.magic.processenactment.MgM.History
+	 * @see promota.processenactment.MgM.History
 	 * @generated
 	 */
 	public Adapter createHistoryAdapter() {
@@ -314,13 +314,13 @@ public class MgMAdapterFactory extends AdapterFactoryImpl {
 	}
 
 	/**
-	 * Creates a new adapter for an object of class '{@link ca.magic.processenactment.MgM.Transformation <em>Transformation</em>}'.
+	 * Creates a new adapter for an object of class '{@link promota.processenactment.MgM.Transformation <em>Transformation</em>}'.
 	 * <!-- begin-user-doc -->
 	 * This default implementation returns null so that we can easily ignore cases;
 	 * it's useful to ignore a case when inheritance will catch all the cases anyway.
 	 * <!-- end-user-doc -->
 	 * @return the new adapter.
-	 * @see ca.magic.processenactment.MgM.Transformation
+	 * @see promota.processenactment.MgM.Transformation
 	 * @generated
 	 */
 	public Adapter createTransformationAdapter() {
@@ -328,13 +328,13 @@ public class MgMAdapterFactory extends AdapterFactoryImpl {
 	}
 
 	/**
-	 * Creates a new adapter for an object of class '{@link ca.magic.processenactment.MgM.Model <em>Model</em>}'.
+	 * Creates a new adapter for an object of class '{@link promota.processenactment.MgM.Model <em>Model</em>}'.
 	 * <!-- begin-user-doc -->
 	 * This default implementation returns null so that we can easily ignore cases;
 	 * it's useful to ignore a case when inheritance will catch all the cases anyway.
 	 * <!-- end-user-doc -->
 	 * @return the new adapter.
-	 * @see ca.magic.processenactment.MgM.Model
+	 * @see promota.processenactment.MgM.Model
 	 * @generated
 	 */
 	public Adapter createModelAdapter() {
@@ -342,13 +342,13 @@ public class MgMAdapterFactory extends AdapterFactoryImpl {
 	}
 
 	/**
-	 * Creates a new adapter for an object of class '{@link ca.magic.processenactment.MgM.UMLModel <em>UML Model</em>}'.
+	 * Creates a new adapter for an object of class '{@link promota.processenactment.MgM.UMLModel <em>UML Model</em>}'.
 	 * <!-- begin-user-doc -->
 	 * This default implementation returns null so that we can easily ignore cases;
 	 * it's useful to ignore a case when inheritance will catch all the cases anyway.
 	 * <!-- end-user-doc -->
 	 * @return the new adapter.
-	 * @see ca.magic.processenactment.MgM.UMLModel
+	 * @see promota.processenactment.MgM.UMLModel
 	 * @generated
 	 */
 	public Adapter createUMLModelAdapter() {
@@ -356,13 +356,13 @@ public class MgMAdapterFactory extends AdapterFactoryImpl {
 	}
 
 	/**
-	 * Creates a new adapter for an object of class '{@link ca.magic.processenactment.MgM.MetaModel <em>Meta Model</em>}'.
+	 * Creates a new adapter for an object of class '{@link promota.processenactment.MgM.MetaModel <em>Meta Model</em>}'.
 	 * <!-- begin-user-doc -->
 	 * This default implementation returns null so that we can easily ignore cases;
 	 * it's useful to ignore a case when inheritance will catch all the cases anyway.
 	 * <!-- end-user-doc -->
 	 * @return the new adapter.
-	 * @see ca.magic.processenactment.MgM.MetaModel
+	 * @see promota.processenactment.MgM.MetaModel
 	 * @generated
 	 */
 	public Adapter createMetaModelAdapter() {
@@ -370,13 +370,13 @@ public class MgMAdapterFactory extends AdapterFactoryImpl {
 	}
 
 	/**
-	 * Creates a new adapter for an object of class '{@link ca.magic.processenactment.MgM.Profile <em>Profile</em>}'.
+	 * Creates a new adapter for an object of class '{@link promota.processenactment.MgM.Profile <em>Profile</em>}'.
 	 * <!-- begin-user-doc -->
 	 * This default implementation returns null so that we can easily ignore cases;
 	 * it's useful to ignore a case when inheritance will catch all the cases anyway.
 	 * <!-- end-user-doc -->
 	 * @return the new adapter.
-	 * @see ca.magic.processenactment.MgM.Profile
+	 * @see promota.processenactment.MgM.Profile
 	 * @generated
 	 */
 	public Adapter createProfileAdapter() {
@@ -384,13 +384,13 @@ public class MgMAdapterFactory extends AdapterFactoryImpl {
 	}
 
 	/**
-	 * Creates a new adapter for an object of class '{@link ca.magic.processenactment.MgM.ProcessModel <em>Process Model</em>}'.
+	 * Creates a new adapter for an object of class '{@link promota.processenactment.MgM.ProcessModel <em>Process Model</em>}'.
 	 * <!-- begin-user-doc -->
 	 * This default implementation returns null so that we can easily ignore cases;
 	 * it's useful to ignore a case when inheritance will catch all the cases anyway.
 	 * <!-- end-user-doc -->
 	 * @return the new adapter.
-	 * @see ca.magic.processenactment.MgM.ProcessModel
+	 * @see promota.processenactment.MgM.ProcessModel
 	 * @generated
 	 */
 	public Adapter createProcessModelAdapter() {
@@ -398,13 +398,13 @@ public class MgMAdapterFactory extends AdapterFactoryImpl {
 	}
 
 	/**
-	 * Creates a new adapter for an object of class '{@link ca.magic.processenactment.MgM.WeavingModel <em>Weaving Model</em>}'.
+	 * Creates a new adapter for an object of class '{@link promota.processenactment.MgM.WeavingModel <em>Weaving Model</em>}'.
 	 * <!-- begin-user-doc -->
 	 * This default implementation returns null so that we can easily ignore cases;
 	 * it's useful to ignore a case when inheritance will catch all the cases anyway.
 	 * <!-- end-user-doc -->
 	 * @return the new adapter.
-	 * @see ca.magic.processenactment.MgM.WeavingModel
+	 * @see promota.processenactment.MgM.WeavingModel
 	 * @generated
 	 */
 	public Adapter createWeavingModelAdapter() {
@@ -412,13 +412,13 @@ public class MgMAdapterFactory extends AdapterFactoryImpl {
 	}
 
 	/**
-	 * Creates a new adapter for an object of class '{@link ca.magic.processenactment.MgM.TransformationInOut <em>Transformation In Out</em>}'.
+	 * Creates a new adapter for an object of class '{@link promota.processenactment.MgM.TransformationInOut <em>Transformation In Out</em>}'.
 	 * <!-- begin-user-doc -->
 	 * This default implementation returns null so that we can easily ignore cases;
 	 * it's useful to ignore a case when inheritance will catch all the cases anyway.
 	 * <!-- end-user-doc -->
 	 * @return the new adapter.
-	 * @see ca.magic.processenactment.MgM.TransformationInOut
+	 * @see promota.processenactment.MgM.TransformationInOut
 	 * @generated
 	 */
 	public Adapter createTransformationInOutAdapter() {
@@ -426,13 +426,13 @@ public class MgMAdapterFactory extends AdapterFactoryImpl {
 	}
 
 	/**
-	 * Creates a new adapter for an object of class '{@link ca.magic.processenactment.MgM.TransformationConfiguration <em>Transformation Configuration</em>}'.
+	 * Creates a new adapter for an object of class '{@link promota.processenactment.MgM.TransformationConfiguration <em>Transformation Configuration</em>}'.
 	 * <!-- begin-user-doc -->
 	 * This default implementation returns null so that we can easily ignore cases;
 	 * it's useful to ignore a case when inheritance will catch all the cases anyway.
 	 * <!-- end-user-doc -->
 	 * @return the new adapter.
-	 * @see ca.magic.processenactment.MgM.TransformationConfiguration
+	 * @see promota.processenactment.MgM.TransformationConfiguration
 	 * @generated
 	 */
 	public Adapter createTransformationConfigurationAdapter() {
@@ -440,13 +440,13 @@ public class MgMAdapterFactory extends AdapterFactoryImpl {
 	}
 
 	/**
-	 * Creates a new adapter for an object of class '{@link ca.magic.processenactment.MgM.TransformationExecution <em>Transformation Execution</em>}'.
+	 * Creates a new adapter for an object of class '{@link promota.processenactment.MgM.TransformationExecution <em>Transformation Execution</em>}'.
 	 * <!-- begin-user-doc -->
 	 * This default implementation returns null so that we can easily ignore cases;
 	 * it's useful to ignore a case when inheritance will catch all the cases anyway.
 	 * <!-- end-user-doc -->
 	 * @return the new adapter.
-	 * @see ca.magic.processenactment.MgM.TransformationExecution
+	 * @see promota.processenactment.MgM.TransformationExecution
 	 * @generated
 	 */
 	public Adapter createTransformationExecutionAdapter() {

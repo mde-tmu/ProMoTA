@@ -2,14 +2,14 @@
 <xmi:XMI xmi:version="2.0" xmlns:xmi="http://www.omg.org/XMI" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns:description="http://www.eclipse.org/sirius/description/1.1.0" xmlns:description_1="http://www.eclipse.org/sirius/diagram/description/1.1.0" xmlns:diagram="http://www.eclipse.org/sirius/diagram/1.1.0" xmlns:ecore="http://www.eclipse.org/emf/2002/Ecore" xmlns:notation="http://www.eclipse.org/gmf/runtime/1.0.2/notation" xmlns:style="http://www.eclipse.org/sirius/diagram/description/style/1.1.0" xmlns:viewpoint="http://www.eclipse.org/sirius/1.1.0" xsi:schemaLocation="http://www.eclipse.org/sirius/description/1.1.0 http://www.eclipse.org/sirius/1.1.0#//description http://www.eclipse.org/sirius/diagram/description/1.1.0 http://www.eclipse.org/sirius/diagram/1.1.0#//description http://www.eclipse.org/sirius/diagram/description/style/1.1.0 http://www.eclipse.org/sirius/diagram/1.1.0#//description/style">
   <viewpoint:DAnalysis xmi:id="_zmhd4HY1EeeG7-oUODh7uw" selectedViews="_zrI4IHY1EeeG7-oUODh7uw _zrSpIHY1EeeG7-oUODh7uw _zrbzEHY1EeeG7-oUODh7uw _zrlkEHY1EeeG7-oUODh7uw" version="11.1.0.201608251200">
     <semanticResources>Weave.ecore</semanticResources>
-    <semanticResources>platform:/resource/ca.magic.processenactment.megamodel/models/MgM.ecore</semanticResources>
+    <semanticResources>platform:/resource/promota.processenactment.megamodel/models/MgM.ecore</semanticResources>
     <semanticResources>platform:/resource/org.eclipse.uml2.uml/model/UML.ecore</semanticResources>
     <semanticResources>http://www.eclipse.org/emf/2002/Ecore</semanticResources>
     <semanticResources>platform:/plugin/org.eclipse.uml2.types/model/Types.ecore</semanticResources>
     <semanticResources>platform:/plugin/org.eclipse.emf.ecore/model/Ecore.ecore</semanticResources>
     <semanticResources>Weave.genmodel</semanticResources>
     <semanticResources>platform:/resource/org.eclipse.emf.ecore/model/Ecore.genmodel</semanticResources>
-    <semanticResources>platform:/resource/ca.magic.processenactment.megamodel/models/MgM.genmodel</semanticResources>
+    <semanticResources>platform:/resource/promota.processenactment.megamodel/models/MgM.genmodel</semanticResources>
     <semanticResources>platform:/resource/org.eclipse.uml2.types/model/Types.genmodel</semanticResources>
     <semanticResources>platform:/resource/org.eclipse.uml2.uml/model/UML.genmodel</semanticResources>
     <ownedViews xmi:type="viewpoint:DView" xmi:id="_zrI4IHY1EeeG7-oUODh7uw">

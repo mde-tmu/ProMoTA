@@ -6,12 +6,12 @@
  ******************************************************************************/
 /**
  */
-package ca.magic.processenactment.MgM.impl;
+package promota.processenactment.MgM.impl;
 
-import ca.magic.processenactment.MgM.MetaModel;
-import ca.magic.processenactment.MgM.MgMPackage;
-import ca.magic.processenactment.MgM.Model;
-import ca.magic.processenactment.MgM.Resource;
+import promota.processenactment.MgM.MetaModel;
+import promota.processenactment.MgM.MgMPackage;
+import promota.processenactment.MgM.Model;
+import promota.processenactment.MgM.Resource;
 
 import org.eclipse.emf.common.notify.Notification;
 import org.eclipse.emf.common.notify.NotificationChain;
@@ -28,7 +28,7 @@ import org.eclipse.emf.ecore.impl.ENotificationImpl;
  * The following features are implemented:
  * </p>
  * <ul>
- *   <li>{@link ca.magic.processenactment.MgM.impl.ModelImpl#getConformsTo <em>Conforms To</em>}</li>
+ *   <li>{@link promota.processenactment.MgM.impl.ModelImpl#getConformsTo <em>Conforms To</em>}</li>
  * </ul>
  *
  * @generated

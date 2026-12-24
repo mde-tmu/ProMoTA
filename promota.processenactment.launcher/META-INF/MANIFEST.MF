@@ -1,25 +1,25 @@
 Manifest-Version: 1.0
 Bundle-ManifestVersion: 2
 Bundle-Name: Launcher
-Bundle-SymbolicName: ca.magic.processenactment.launcher;singleton:=true
+Bundle-SymbolicName: promota.processenactment.launcher;singleton:=true
 Bundle-Version: 1.0.0.qualifier
-Require-Bundle: ca.magic.processenactment.weave,
- ca.magic.processenactment.megamodel,
- ca.magic.processenactment.schedule,
+Require-Bundle: promota.processenactment.weave,
+ promota.processenactment.megamodel,
+ promota.processenactment.schedule,
  org.eclipse.core.runtime,
  org.eclipse.debug.core,
- ca.magic.processenactment.logging,
- ca.magic.processenactment.manager,
- ca.magic.processenactment.enacter.core,
- ca.magic.processenactment.enacter.processmodel,
+ promota.processenactment.logging,
+ promota.processenactment.manager,
+ promota.processenactment.enacter.core,
+ promota.processenactment.enacter.processmodel,
  org.eclipse.debug.ui,
  org.eclipse.swt,
  org.eclipse.jface,
- ca.magic.processenactment.loaders;bundle-version="1.0.0",
- ca.magic.processenactment.loaders.ecore;bundle-version="1.0.0",
+ promota.processenactment.loaders;bundle-version="1.0.0",
+ promota.processenactment.loaders.ecore;bundle-version="1.0.0",
  org.eclipse.ui.workbench,
- ca.magic.processenactment.visualizers
+ promota.processenactment.visualizers
 Bundle-RequiredExecutionEnvironment: JavaSE-1.8
-Bundle-Activator: ca.magic.processenactment.launcher.activator.Activator
-Export-Package: ca.magic.processenactment.launcher
+Bundle-Activator: promota.processenactment.launcher.activator.Activator
+Export-Package: promota.processenactment.launcher
 Bundle-ActivationPolicy: lazy

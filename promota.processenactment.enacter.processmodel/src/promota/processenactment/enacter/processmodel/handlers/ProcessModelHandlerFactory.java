@@ -4,7 +4,7 @@
  * 
  * @author Guillaume Dupont
  ******************************************************************************/
-package ca.magic.processenactment.enacter.processmodel.handlers;
+package promota.processenactment.enacter.processmodel.handlers;
 
 import java.util.ArrayList;
 import java.util.HashSet;
@@ -14,12 +14,12 @@ import java.util.Set;
 import org.eclipse.core.runtime.IProgressMonitor;
 import org.eclipse.core.runtime.NullProgressMonitor;
 
-import ca.magic.processenactment.MgM.MgMManager;
-import ca.magic.processenactment.MgM.Resource;
-import ca.magic.processenactment.enacter.handlers.HandlerFactoryException;
-import ca.magic.processenactment.enacter.handlers.IHandlerFactory;
-import ca.magic.processenactment.enacter.handlers.IScheduleHandler;
-import ca.magic.processenactment.schedule.Schedule;
+import promota.processenactment.MgM.MgMManager;
+import promota.processenactment.MgM.Resource;
+import promota.processenactment.enacter.handlers.HandlerFactoryException;
+import promota.processenactment.enacter.handlers.IHandlerFactory;
+import promota.processenactment.enacter.handlers.IScheduleHandler;
+import promota.processenactment.schedule.Schedule;
 
 /**
  * Implementation of the IHandlerFactory interface that is able to deal with

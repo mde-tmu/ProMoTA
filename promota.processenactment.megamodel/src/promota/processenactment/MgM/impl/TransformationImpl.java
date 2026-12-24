@@ -6,13 +6,13 @@
  ******************************************************************************/
 /**
  */
-package ca.magic.processenactment.MgM.impl;
+package promota.processenactment.MgM.impl;
 
-import ca.magic.processenactment.MgM.MgMPackage;
-import ca.magic.processenactment.MgM.Resource;
-import ca.magic.processenactment.MgM.Transformation;
-import ca.magic.processenactment.MgM.TransformationExecution;
-import ca.magic.processenactment.MgM.TransformationInOut;
+import promota.processenactment.MgM.MgMPackage;
+import promota.processenactment.MgM.Resource;
+import promota.processenactment.MgM.Transformation;
+import promota.processenactment.MgM.TransformationExecution;
+import promota.processenactment.MgM.TransformationInOut;
 
 import java.lang.reflect.InvocationTargetException;
 import java.util.Collection;
@@ -36,8 +36,8 @@ import org.eclipse.emf.ecore.util.InternalEList;
  * The following features are implemented:
  * </p>
  * <ul>
- *   <li>{@link ca.magic.processenactment.MgM.impl.TransformationImpl#getInouts <em>Inouts</em>}</li>
- *   <li>{@link ca.magic.processenactment.MgM.impl.TransformationImpl#getTrace <em>Trace</em>}</li>
+ *   <li>{@link promota.processenactment.MgM.impl.TransformationImpl#getInouts <em>Inouts</em>}</li>
+ *   <li>{@link promota.processenactment.MgM.impl.TransformationImpl#getTrace <em>Trace</em>}</li>
  * </ul>
  *
  * @generated

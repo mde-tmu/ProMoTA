@@ -4,7 +4,7 @@
  * 
  * @author Guillaume Dupont
  ******************************************************************************/
-package ca.magic.processenactment.enacter.processmodel.handlers;
+package promota.processenactment.enacter.processmodel.handlers;
 
 import java.io.File;
 import java.util.ArrayList;
@@ -16,15 +16,15 @@ import java.util.Set;
 import org.eclipse.core.runtime.IProgressMonitor;
 import org.eclipse.emf.common.util.URI;
 
-import ca.magic.processenactment.MgM.Direction;
-import ca.magic.processenactment.MgM.MgMManager;
-import ca.magic.processenactment.MgM.Profile;
-import ca.magic.processenactment.MgM.Resource;
-import ca.magic.processenactment.MgM.Transformation;
-import ca.magic.processenactment.MgM.TransformationExecution;
-import ca.magic.processenactment.MgM.TransformationInOut;
-import ca.magic.processenactment.enacter.errors.ParameterEnactmentException;
-import ca.magic.processenactment.loaders.uml.UMLModelLoader;
+import promota.processenactment.MgM.Direction;
+import promota.processenactment.MgM.MgMManager;
+import promota.processenactment.MgM.Profile;
+import promota.processenactment.MgM.Resource;
+import promota.processenactment.MgM.Transformation;
+import promota.processenactment.MgM.TransformationExecution;
+import promota.processenactment.MgM.TransformationInOut;
+import promota.processenactment.enacter.errors.ParameterEnactmentException;
+import promota.processenactment.loaders.uml.UMLModelLoader;
 
 /**
  * Convenient partial implementation of the process model handler for dealing with transformations.

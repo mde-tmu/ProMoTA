@@ -6,7 +6,7 @@
  ******************************************************************************/
 /**
  */
-package ca.magic.processenactment.schedule;
+package promota.processenactment.schedule;
 
 import org.eclipse.emf.common.util.EList;
 
@@ -19,12 +19,12 @@ import org.eclipse.emf.common.util.EList;
  * The following features are supported:
  * </p>
  * <ul>
- *   <li>{@link ca.magic.processenactment.schedule.Action#getHandlerClass <em>Handler Class</em>}</li>
- *   <li>{@link ca.magic.processenactment.schedule.Action#getParameters <em>Parameters</em>}</li>
- *   <li>{@link ca.magic.processenactment.schedule.Action#isProcessing <em>Processing</em>}</li>
+ *   <li>{@link promota.processenactment.schedule.Action#getHandlerClass <em>Handler Class</em>}</li>
+ *   <li>{@link promota.processenactment.schedule.Action#getParameters <em>Parameters</em>}</li>
+ *   <li>{@link promota.processenactment.schedule.Action#isProcessing <em>Processing</em>}</li>
  * </ul>
  *
- * @see ca.magic.processenactment.schedule.SchedulePackage#getAction()
+ * @see promota.processenactment.schedule.SchedulePackage#getAction()
  * @model annotation="http://www.eclipse.org/emf/2002/Ecore constraints='HasAtMostOnePrevious HasAtMostOneNext'"
  *        annotation="http://www.eclipse.org/emf/2002/Ecore/OCL/Pivot HasAtMostOnePrevious='\n\t\t\tself.previous->size() < 2' HasAtMostOneNext='\n\t\t\tself.next->size() < 2'"
  * @generated
@@ -40,14 +40,14 @@ public interface Action extends Node {
 	 * <!-- end-user-doc -->
 	 * @return the value of the '<em>Handler Class</em>' attribute.
 	 * @see #setHandlerClass(String)
-	 * @see ca.magic.processenactment.schedule.SchedulePackage#getAction_HandlerClass()
+	 * @see promota.processenactment.schedule.SchedulePackage#getAction_HandlerClass()
 	 * @model
 	 * @generated
 	 */
 	String getHandlerClass();
 
 	/**
-	 * Sets the value of the '{@link ca.magic.processenactment.schedule.Action#getHandlerClass <em>Handler Class</em>}' attribute.
+	 * Sets the value of the '{@link promota.processenactment.schedule.Action#getHandlerClass <em>Handler Class</em>}' attribute.
 	 * <!-- begin-user-doc -->
 	 * <!-- end-user-doc -->
 	 * @param value the new value of the '<em>Handler Class</em>' attribute.
@@ -58,7 +58,7 @@ public interface Action extends Node {
 
 	/**
 	 * Returns the value of the '<em><b>Parameters</b></em>' containment reference list.
-	 * The list contents are of type {@link ca.magic.processenactment.schedule.Parameter}.
+	 * The list contents are of type {@link promota.processenactment.schedule.Parameter}.
 	 * <!-- begin-user-doc -->
 	 * <p>
 	 * If the meaning of the '<em>Parameters</em>' containment reference list isn't clear,
@@ -66,7 +66,7 @@ public interface Action extends Node {
 	 * </p>
 	 * <!-- end-user-doc -->
 	 * @return the value of the '<em>Parameters</em>' containment reference list.
-	 * @see ca.magic.processenactment.schedule.SchedulePackage#getAction_Parameters()
+	 * @see promota.processenactment.schedule.SchedulePackage#getAction_Parameters()
 	 * @model containment="true"
 	 * @generated
 	 */
@@ -82,14 +82,14 @@ public interface Action extends Node {
 	 * <!-- end-user-doc -->
 	 * @return the value of the '<em>Processing</em>' attribute.
 	 * @see #setProcessing(boolean)
-	 * @see ca.magic.processenactment.schedule.SchedulePackage#getAction_Processing()
+	 * @see promota.processenactment.schedule.SchedulePackage#getAction_Processing()
 	 * @model
 	 * @generated
 	 */
 	boolean isProcessing();
 
 	/**
-	 * Sets the value of the '{@link ca.magic.processenactment.schedule.Action#isProcessing <em>Processing</em>}' attribute.
+	 * Sets the value of the '{@link promota.processenactment.schedule.Action#isProcessing <em>Processing</em>}' attribute.
 	 * <!-- begin-user-doc -->
 	 * <!-- end-user-doc -->
 	 * @param value the new value of the '<em>Processing</em>' attribute.

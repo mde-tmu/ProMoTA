@@ -2,11 +2,11 @@
 <?eclipse version="3.4"?>
 <plugin>
    <extension
-         point="ca.magic.processenactment.enacter.processmodel.handler">
+         point="promota.processenactment.enacter.processmodel.handler">
       <handler
-            class="ca.magic.processenactment.enacter.processmodel.acceleohandler.AcceleoTransformationHandler"
-            id="ca.magic.processenactment.enacter.processmodel.acceleohandler"
-            matcher="ca.magic.processenactment.enacter.processmodel.acceleohandler.AcceleoTransformationMatcher">
+            class="promota.processenactment.enacter.processmodel.acceleohandler.AcceleoTransformationHandler"
+            id="promota.processenactment.enacter.processmodel.acceleohandler"
+            matcher="promota.processenactment.enacter.processmodel.acceleohandler.AcceleoTransformationMatcher">
       </handler>
    </extension>
 

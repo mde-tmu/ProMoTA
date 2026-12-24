@@ -4,7 +4,7 @@
  * @author Guillaume Dupont
  * @version 1.0
  */
-package ca.magic.misc.tracing.processor;
+package promota.misc.tracing.processor;
 
 import java.util.Set;
 import java.util.regex.Matcher;
@@ -36,10 +36,10 @@ import javax.lang.model.util.Types;
 import javax.tools.Diagnostic.Kind;
 import javax.tools.JavaFileObject;
 
-import ca.magic.misc.tracing.TraceRecorder;
-import ca.magic.misc.tracing.annotations.TraceBegin;
-import ca.magic.misc.tracing.annotations.TraceEntry;
-import ca.magic.misc.tracing.annotations.Traceable;
+import promota.misc.tracing.TraceRecorder;
+import promota.misc.tracing.annotations.TraceBegin;
+import promota.misc.tracing.annotations.TraceEntry;
+import promota.misc.tracing.annotations.Traceable;
 
 import javax.lang.model.SourceVersion;
 

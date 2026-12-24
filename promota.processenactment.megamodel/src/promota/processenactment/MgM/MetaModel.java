@@ -6,7 +6,7 @@
  ******************************************************************************/
 /**
  */
-package ca.magic.processenactment.MgM;
+package promota.processenactment.MgM;
 
 import org.eclipse.emf.common.util.EList;
 
@@ -19,18 +19,18 @@ import org.eclipse.emf.common.util.EList;
  * The following features are supported:
  * </p>
  * <ul>
- *   <li>{@link ca.magic.processenactment.MgM.MetaModel#getInstances <em>Instances</em>}</li>
+ *   <li>{@link promota.processenactment.MgM.MetaModel#getInstances <em>Instances</em>}</li>
  * </ul>
  *
- * @see ca.magic.processenactment.MgM.MgMPackage#getMetaModel()
+ * @see promota.processenactment.MgM.MgMPackage#getMetaModel()
  * @model
  * @generated
  */
 public interface MetaModel extends Model {
 	/**
 	 * Returns the value of the '<em><b>Instances</b></em>' reference list.
-	 * The list contents are of type {@link ca.magic.processenactment.MgM.Model}.
-	 * It is bidirectional and its opposite is '{@link ca.magic.processenactment.MgM.Model#getConformsTo <em>Conforms To</em>}'.
+	 * The list contents are of type {@link promota.processenactment.MgM.Model}.
+	 * It is bidirectional and its opposite is '{@link promota.processenactment.MgM.Model#getConformsTo <em>Conforms To</em>}'.
 	 * <!-- begin-user-doc -->
 	 * <p>
 	 * If the meaning of the '<em>Instances</em>' reference list isn't clear,
@@ -38,8 +38,8 @@ public interface MetaModel extends Model {
 	 * </p>
 	 * <!-- end-user-doc -->
 	 * @return the value of the '<em>Instances</em>' reference list.
-	 * @see ca.magic.processenactment.MgM.MgMPackage#getMetaModel_Instances()
-	 * @see ca.magic.processenactment.MgM.Model#getConformsTo
+	 * @see promota.processenactment.MgM.MgMPackage#getMetaModel_Instances()
+	 * @see promota.processenactment.MgM.Model#getConformsTo
 	 * @model opposite="conformsTo"
 	 * @generated
 	 */

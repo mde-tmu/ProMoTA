@@ -1,9 +1,9 @@
 <?xml version='1.0' encoding='UTF-8'?>
 <!-- Schema file written by PDE -->
-<schema targetNamespace="ca.magic.processenactment.launcher" xmlns="http://www.w3.org/2001/XMLSchema">
+<schema targetNamespace="promota.processenactment.launcher" xmlns="http://www.w3.org/2001/XMLSchema">
 <annotation>
       <appinfo>
-         <meta.schema plugin="ca.magic.processenactment.launcher" id="ca.magic.processenactment.extensions.translater" name="ProcessModelTranslater"/>
+         <meta.schema plugin="promota.processenactment.launcher" id="promota.processenactment.extensions.translater" name="ProcessModelTranslater"/>
       </appinfo>
       <documentation>
          Extension point for defining a translater, ie: a process for transforming a process model into a schedule.
@@ -72,7 +72,7 @@
                   
                </documentation>
                <appinfo>
-                  <meta.attribute kind="java" basedOn=":ca.magic.processenactment.launcher.ITranslater"/>
+                  <meta.attribute kind="java" basedOn=":promota.processenactment.launcher.ITranslater"/>
                </appinfo>
             </annotation>
          </attribute>
@@ -82,7 +82,7 @@
                   
                </documentation>
                <appinfo>
-                  <meta.attribute kind="java" basedOn=":ca.magic.processenactment.launcher.ITranslaterMatcher"/>
+                  <meta.attribute kind="java" basedOn=":promota.processenactment.launcher.ITranslaterMatcher"/>
                </appinfo>
             </annotation>
          </attribute>

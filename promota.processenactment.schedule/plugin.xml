@@ -10,7 +10,7 @@
       <!-- @generated schedule -->
       <package
             uri="http://www.magic.ca/ProcessEnactment/Schedule"
-            class="ca.magic.processenactment.schedule.SchedulePackage"
+            class="promota.processenactment.schedule.SchedulePackage"
             genModel="model/schedule.genmodel"/>
    </extension>
 

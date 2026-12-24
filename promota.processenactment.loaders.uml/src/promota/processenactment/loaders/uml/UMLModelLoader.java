@@ -4,15 +4,15 @@
  * 
  * @author Guillaume Dupont
  ******************************************************************************/
-package ca.magic.processenactment.loaders.uml;
+package promota.processenactment.loaders.uml;
 
-import ca.magic.processenactment.MgM.MetaModel;
-import ca.magic.processenactment.MgM.MgMManager;
-import ca.magic.processenactment.MgM.Profile;
-import ca.magic.processenactment.MgM.Timestamp;
-import ca.magic.processenactment.loaders.IModelLoader;
-import ca.magic.processenactment.loaders.ModelLoaderException;
-import ca.magic.processenactment.loaders.ecore.EcoreMetaModelLoader;
+import promota.processenactment.MgM.MetaModel;
+import promota.processenactment.MgM.MgMManager;
+import promota.processenactment.MgM.Profile;
+import promota.processenactment.MgM.Timestamp;
+import promota.processenactment.loaders.IModelLoader;
+import promota.processenactment.loaders.ModelLoaderException;
+import promota.processenactment.loaders.ecore.EcoreMetaModelLoader;
 
 import org.eclipse.emf.ecore.EObject;
 import org.eclipse.emf.ecore.resource.Resource;
@@ -120,7 +120,7 @@ public class UMLModelLoader implements IModelLoader {
 	 */
 	@Override
 	public void registerMetamodel(MgMManager manager) throws ModelLoaderException {
-		ca.magic.processenactment.MgM.Resource mm = manager.get(EcoreMetaModelLoader.ECORE_METAMODEL_NAME);
+		promota.processenactment.MgM.Resource mm = manager.get(EcoreMetaModelLoader.ECORE_METAMODEL_NAME);
 		
 		if (mm == null || !(mm instanceof MetaModel))
 			throw new ModelLoaderException(UMLModelLoader.class, "Ecore meta model cannot be found");
@@ -167,7 +167,7 @@ public class UMLModelLoader implements IModelLoader {
 	 * @throws ModelLoaderException
 	 */
 	@Override
-	public ca.magic.processenactment.MgM.Resource doRegister(MgMManager manager, URI uri) throws ModelLoaderException {
+	public promota.processenactment.MgM.Resource doRegister(MgMManager manager, URI uri) throws ModelLoaderException {
 		String fileName = uri.lastSegment();
 		String parts[] = fileName.split("\\.");
 		boolean isProfile = (parts.length > 2 && parts[parts.length-2].equals(UML_PROFILE_FILE_EXTENSION));
@@ -212,7 +212,7 @@ public class UMLModelLoader implements IModelLoader {
 					} catch (IOException io) {
 						pts = Timestamp.now();
 					}
-					ca.magic.processenactment.MgM.Resource profileResource = manager.get(p.getName());
+					promota.processenactment.MgM.Resource profileResource = manager.get(p.getName());
 					Profile profile = null;
 					if (profileResource == null)
 						profile = manager.registerProfile(p.getName(), EcoreUtil.getURI(p), manager.userProvidedOrigin(), manager.makeMetaData(null, pts), uml);

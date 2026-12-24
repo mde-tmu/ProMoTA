@@ -139,7 +139,7 @@
     <eLiterals name="IN"/>
     <eLiterals name="OUT" value="1"/>
   </eClassifiers>
-  <eClassifiers xsi:type="ecore:EDataType" name="Timestamp" instanceClassName="ca.magic.processenactment.MgM.Timestamp"/>
+  <eClassifiers xsi:type="ecore:EDataType" name="Timestamp" instanceClassName="promota.processenactment.MgM.Timestamp"/>
   <eClassifiers xsi:type="ecore:EClass" name="LTrace" eSuperTypes="#//Model">
     <eStructuralFeatures xsi:type="ecore:EReference" name="transformation" eType="#//Transformation"/>
   </eClassifiers>

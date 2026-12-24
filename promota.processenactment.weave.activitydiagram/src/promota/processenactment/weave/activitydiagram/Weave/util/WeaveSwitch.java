@@ -6,9 +6,9 @@
  ******************************************************************************/
 /**
  */
-package ca.magic.processenactment.weave.activitydiagram.Weave.util;
+package promota.processenactment.weave.activitydiagram.Weave.util;
 
-import ca.magic.processenactment.weave.activitydiagram.Weave.*;
+import promota.processenactment.weave.activitydiagram.Weave.*;
 
 import org.eclipse.emf.ecore.EObject;
 import org.eclipse.emf.ecore.EPackage;
@@ -25,7 +25,7 @@ import org.eclipse.emf.ecore.util.Switch;
  * until a non-null result is returned,
  * which is the result of the switch.
  * <!-- end-user-doc -->
- * @see ca.magic.processenactment.weave.activitydiagram.Weave.WeavePackage
+ * @see promota.processenactment.weave.activitydiagram.Weave.WeavePackage
  * @generated
  */
 public class WeaveSwitch<T> extends Switch<T> {

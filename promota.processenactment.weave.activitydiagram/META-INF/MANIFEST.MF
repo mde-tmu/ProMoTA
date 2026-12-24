@@ -1,21 +1,21 @@
 Manifest-Version: 1.0
 Bundle-ManifestVersion: 2
 Bundle-Name: %pluginName
-Bundle-SymbolicName: ca.magic.processenactment.weave.activitydiagram;singleton:=true
+Bundle-SymbolicName: promota.processenactment.weave.activitydiagram;singleton:=true
 Bundle-Version: 1.0.0.qualifier
 Bundle-ClassPath: .
 Bundle-Vendor: %providerName
 Bundle-Localization: plugin
-Export-Package: ca.magic.processenactment.weave.activitydiagram.Weave,
- ca.magic.processenactment.weave.activitydiagram.Weave.impl,
- ca.magic.processenactment.weave.activitydiagram.Weave.util
+Export-Package: promota.processenactment.weave.activitydiagram.Weave,
+ promota.processenactment.weave.activitydiagram.Weave.impl,
+ promota.processenactment.weave.activitydiagram.Weave.util
 Require-Bundle: org.eclipse.core.runtime,
  org.eclipse.emf.ecore;visibility:=reexport,
- ca.magic.processenactment.megamodel;visibility:=reexport,
+ promota.processenactment.megamodel;visibility:=reexport,
  org.eclipse.uml2.types;visibility:=reexport,
  org.eclipse.uml2.uml;visibility:=reexport,
- ca.magic.processenactment.loaders.ecore,
- ca.magic.processenactment.weave
+ promota.processenactment.loaders.ecore,
+ promota.processenactment.weave
 Eclipse-LazyStart: true
 Bundle-ActivationPolicy: lazy
 Bundle-RequiredExecutionEnvironment: JavaSE-1.8

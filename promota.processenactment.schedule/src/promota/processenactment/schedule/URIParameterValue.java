@@ -6,7 +6,7 @@
  ******************************************************************************/
 /**
  */
-package ca.magic.processenactment.schedule;
+package promota.processenactment.schedule;
 
 import org.eclipse.emf.common.util.URI;
 
@@ -19,10 +19,10 @@ import org.eclipse.emf.common.util.URI;
  * The following features are supported:
  * </p>
  * <ul>
- *   <li>{@link ca.magic.processenactment.schedule.URIParameterValue#getValue <em>Value</em>}</li>
+ *   <li>{@link promota.processenactment.schedule.URIParameterValue#getValue <em>Value</em>}</li>
  * </ul>
  *
- * @see ca.magic.processenactment.schedule.SchedulePackage#getURIParameterValue()
+ * @see promota.processenactment.schedule.SchedulePackage#getURIParameterValue()
  * @model
  * @generated
  */
@@ -37,14 +37,14 @@ public interface URIParameterValue extends ParameterValue {
 	 * <!-- end-user-doc -->
 	 * @return the value of the '<em>Value</em>' attribute.
 	 * @see #setValue(URI)
-	 * @see ca.magic.processenactment.schedule.SchedulePackage#getURIParameterValue_Value()
-	 * @model dataType="ca.magic.processenactment.schedule.URI"
+	 * @see promota.processenactment.schedule.SchedulePackage#getURIParameterValue_Value()
+	 * @model dataType="promota.processenactment.schedule.URI"
 	 * @generated
 	 */
 	URI getValue();
 
 	/**
-	 * Sets the value of the '{@link ca.magic.processenactment.schedule.URIParameterValue#getValue <em>Value</em>}' attribute.
+	 * Sets the value of the '{@link promota.processenactment.schedule.URIParameterValue#getValue <em>Value</em>}' attribute.
 	 * <!-- begin-user-doc -->
 	 * <!-- end-user-doc -->
 	 * @param value the new value of the '<em>Value</em>' attribute.

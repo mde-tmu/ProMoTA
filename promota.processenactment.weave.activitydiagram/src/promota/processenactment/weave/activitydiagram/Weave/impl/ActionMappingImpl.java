@@ -6,13 +6,13 @@
  ******************************************************************************/
 /**
  */
-package ca.magic.processenactment.weave.activitydiagram.Weave.impl;
+package promota.processenactment.weave.activitydiagram.Weave.impl;
 
-import ca.magic.processenactment.MgM.Transformation;
+import promota.processenactment.MgM.Transformation;
 
-import ca.magic.processenactment.weave.activitydiagram.Weave.ActionMapping;
-import ca.magic.processenactment.weave.activitydiagram.Weave.InOutMapping;
-import ca.magic.processenactment.weave.activitydiagram.Weave.WeavePackage;
+import promota.processenactment.weave.activitydiagram.Weave.ActionMapping;
+import promota.processenactment.weave.activitydiagram.Weave.InOutMapping;
+import promota.processenactment.weave.activitydiagram.Weave.WeavePackage;
 
 import java.util.Collection;
 import org.eclipse.emf.common.notify.Notification;
@@ -36,9 +36,9 @@ import org.eclipse.uml2.uml.OpaqueAction;
  * The following features are implemented:
  * </p>
  * <ul>
- *   <li>{@link ca.magic.processenactment.weave.activitydiagram.Weave.impl.ActionMappingImpl#getTransformation <em>Transformation</em>}</li>
- *   <li>{@link ca.magic.processenactment.weave.activitydiagram.Weave.impl.ActionMappingImpl#getAction <em>Action</em>}</li>
- *   <li>{@link ca.magic.processenactment.weave.activitydiagram.Weave.impl.ActionMappingImpl#getInouts <em>Inouts</em>}</li>
+ *   <li>{@link promota.processenactment.weave.activitydiagram.Weave.impl.ActionMappingImpl#getTransformation <em>Transformation</em>}</li>
+ *   <li>{@link promota.processenactment.weave.activitydiagram.Weave.impl.ActionMappingImpl#getAction <em>Action</em>}</li>
+ *   <li>{@link promota.processenactment.weave.activitydiagram.Weave.impl.ActionMappingImpl#getInouts <em>Inouts</em>}</li>
  * </ul>
  *
  * @generated

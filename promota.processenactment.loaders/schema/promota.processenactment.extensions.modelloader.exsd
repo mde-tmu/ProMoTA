@@ -1,9 +1,9 @@
 <?xml version='1.0' encoding='UTF-8'?>
 <!-- Schema file written by PDE -->
-<schema targetNamespace="ca.magic.processenactment.loaders" xmlns="http://www.w3.org/2001/XMLSchema">
+<schema targetNamespace="promota.processenactment.loaders" xmlns="http://www.w3.org/2001/XMLSchema">
 <annotation>
       <appinfo>
-         <meta.schema plugin="ca.magic.processenactment.loaders" id="ca.magic.processenactment.extensions.modelloader" name="Model Loader"/>
+         <meta.schema plugin="promota.processenactment.loaders" id="promota.processenactment.extensions.modelloader" name="Model Loader"/>
       </appinfo>
       <documentation>
          This extension point defines a way for the user to provide its own model loaders to be used in the plugin.
@@ -76,7 +76,7 @@
                   Class of the model loader. Must implement IModelLoader.
                </documentation>
                <appinfo>
-                  <meta.attribute kind="java" basedOn=":ca.magic.processenactment.loaders.IModelLoader"/>
+                  <meta.attribute kind="java" basedOn=":promota.processenactment.loaders.IModelLoader"/>
                </appinfo>
             </annotation>
          </attribute>

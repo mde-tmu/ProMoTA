@@ -4,7 +4,7 @@
  * 
  * @author Guillaume Dupont
  ******************************************************************************/
-package ca.magic.processenactment.manager.ui;
+package promota.processenactment.manager.ui;
 
 import java.io.IOException;
 
@@ -23,8 +23,8 @@ import org.eclipse.swt.widgets.Control;
 import org.eclipse.swt.widgets.FileDialog;
 import org.eclipse.swt.widgets.Shell;
 
-import ca.magic.processenactment.manager.ManagedMegaModel;
-import ca.magic.processenactment.visualizers.MgM2Dot;
+import promota.processenactment.manager.ManagedMegaModel;
+import promota.processenactment.visualizers.MgM2Dot;
 
 /**
  * Window popping up when clicking the "Manage..." menu entry and allowing the user to

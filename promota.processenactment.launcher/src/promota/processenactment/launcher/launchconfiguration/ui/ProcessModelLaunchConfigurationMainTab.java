@@ -4,7 +4,7 @@
  * 
  * @author Guillaume Dupont
  ******************************************************************************/
-package ca.magic.processenactment.launcher.launchconfiguration.ui;
+package promota.processenactment.launcher.launchconfiguration.ui;
 
 import java.util.List;
 import java.util.Map;
@@ -31,12 +31,12 @@ import org.eclipse.swt.widgets.Group;
 import org.eclipse.swt.widgets.Label;
 import org.eclipse.swt.widgets.Text;
 
-import ca.magic.processenactment.MgM.MegaModel;
-import ca.magic.processenactment.MgM.ProcessModel;
-import ca.magic.processenactment.launcher.TranslaterFactory;
-import ca.magic.processenactment.launcher.launchconfiguration.ProcessModelLaunchConfigurationAttributes;
-import ca.magic.processenactment.manager.ManagedMegaModel;
-import ca.magic.processenactment.manager.ui.ManagedMegaModelDialog;
+import promota.processenactment.MgM.MegaModel;
+import promota.processenactment.MgM.ProcessModel;
+import promota.processenactment.launcher.TranslaterFactory;
+import promota.processenactment.launcher.launchconfiguration.ProcessModelLaunchConfigurationAttributes;
+import promota.processenactment.manager.ManagedMegaModel;
+import promota.processenactment.manager.ui.ManagedMegaModelDialog;
 
 /**
  * Launch configuration main tab.
@@ -196,7 +196,7 @@ public class ProcessModelLaunchConfigurationMainTab extends AbstractLaunchConfig
 		MegaModel mgm = ManagedMegaModel.getFromMnemonic(megamodel.getText()).getManager().getMegaModel();
 		Set<String> visited = new HashSet<>();
 		
-		for (ca.magic.processenactment.MgM.Resource r : mgm.getResources()) {
+		for (promota.processenactment.MgM.Resource r : mgm.getResources()) {
 			if (r instanceof ProcessModel && !visited.contains(r.getName())) {
 				pmnames.add(r.getName());
 				pmresources.add((ProcessModel)r);

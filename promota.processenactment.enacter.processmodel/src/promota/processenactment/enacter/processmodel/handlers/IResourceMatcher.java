@@ -4,9 +4,9 @@
  * 
  * @author Guillaume Dupont
  ******************************************************************************/
-package ca.magic.processenactment.enacter.processmodel.handlers;
+package promota.processenactment.enacter.processmodel.handlers;
 
-import ca.magic.processenactment.MgM.Resource;
+import promota.processenactment.MgM.Resource;
 
 /**
  * Interface of a matcher associated with a handler to determine when it should be

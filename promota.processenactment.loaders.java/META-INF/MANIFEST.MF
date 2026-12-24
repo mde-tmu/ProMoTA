@@ -1,17 +1,17 @@
 Manifest-Version: 1.0
 Bundle-ManifestVersion: 2
 Bundle-Name: Java
-Bundle-SymbolicName: ca.magic.processenactment.loaders.java;singleton:=true
+Bundle-SymbolicName: promota.processenactment.loaders.java;singleton:=true
 Bundle-Version: 1.0.0.qualifier
 Bundle-RequiredExecutionEnvironment: JavaSE-1.8
 Require-Bundle: org.eclipse.emf.common;bundle-version="2.14.0",
  org.eclipse.emf.ecore;bundle-version="2.14.0",
  org.eclipse.emf.java;bundle-version="2.5.0",
- ca.magic.processenactment.loaders;bundle-version="1.0.0",
- ca.magic.processenactment.megamodel;bundle-version="1.0.0",
- ca.magic.processenactment.loaders.ecore,
+ promota.processenactment.loaders;bundle-version="1.0.0",
+ promota.processenactment.megamodel;bundle-version="1.0.0",
+ promota.processenactment.loaders.ecore,
  org.eclipse.debug.core;bundle-version="3.10.100",
  org.eclipse.core.runtime;bundle-version="3.12.0",
  org.eclipse.emf.ecore.xmi;bundle-version="2.14.0",
- ca.magic.processenactment.loaders.uml;bundle-version="1.0.0"
-Export-Package: ca.magic.processenactment.loaders.java
+ promota.processenactment.loaders.uml;bundle-version="1.0.0"
+Export-Package: promota.processenactment.loaders.java

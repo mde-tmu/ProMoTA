@@ -4,7 +4,7 @@
  * 
  * @author Guillaume Dupont
  ******************************************************************************/
-package ca.magic.processenactment.manager.commands;
+package promota.processenactment.manager.commands;
 
 import java.io.IOException;
 
@@ -18,11 +18,11 @@ import org.eclipse.jface.window.Window;
 import org.eclipse.swt.widgets.Shell;
 import org.eclipse.ui.PlatformUI;
 
-import ca.magic.processenactment.discoverer.error.DiscoveryException;
-import ca.magic.processenactment.manager.ManagedMegaModel;
-import ca.magic.processenactment.manager.activator.Activator;
-import ca.magic.processenactment.manager.ui.DiscoverDialog;
-import ca.magic.processenactment.manager.utils.UIUtils;
+import promota.processenactment.discoverer.error.DiscoveryException;
+import promota.processenactment.manager.ManagedMegaModel;
+import promota.processenactment.manager.activator.Activator;
+import promota.processenactment.manager.ui.DiscoverDialog;
+import promota.processenactment.manager.utils.UIUtils;
 
 /**
  * Command handler called when clicking the entry in the contextual menu.

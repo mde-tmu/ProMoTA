@@ -1,4 +1,4 @@
-package ca.magic.processenactment.enacter.processmodel.acceleohandler;
+package promota.processenactment.enacter.processmodel.acceleohandler;
 
 import org.eclipse.acceleo.parser.compiler.AbstractAcceleoCompiler;
 

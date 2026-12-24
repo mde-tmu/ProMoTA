@@ -6,10 +6,10 @@
  ******************************************************************************/
 /**
  */
-package ca.magic.processenactment.schedule.impl;
+package promota.processenactment.schedule.impl;
 
-import ca.magic.processenactment.schedule.SchedulePackage;
-import ca.magic.processenactment.schedule.StringParameterValue;
+import promota.processenactment.schedule.SchedulePackage;
+import promota.processenactment.schedule.StringParameterValue;
 
 import org.eclipse.emf.common.notify.Notification;
 
@@ -25,7 +25,7 @@ import org.eclipse.emf.ecore.impl.ENotificationImpl;
  * The following features are implemented:
  * </p>
  * <ul>
- *   <li>{@link ca.magic.processenactment.schedule.impl.StringParameterValueImpl#getValue <em>Value</em>}</li>
+ *   <li>{@link promota.processenactment.schedule.impl.StringParameterValueImpl#getValue <em>Value</em>}</li>
  * </ul>
  *
  * @generated

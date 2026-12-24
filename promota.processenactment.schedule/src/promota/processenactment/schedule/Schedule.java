@@ -6,7 +6,7 @@
  ******************************************************************************/
 /**
  */
-package ca.magic.processenactment.schedule;
+package promota.processenactment.schedule;
 
 import java.io.File;
 import java.io.IOException;
@@ -29,19 +29,19 @@ import org.eclipse.emf.ecore.EObject;
  * The following features are supported:
  * </p>
  * <ul>
- *   <li>{@link ca.magic.processenactment.schedule.Schedule#getNodes <em>Nodes</em>}</li>
- *   <li>{@link ca.magic.processenactment.schedule.Schedule#getParameters <em>Parameters</em>}</li>
+ *   <li>{@link promota.processenactment.schedule.Schedule#getNodes <em>Nodes</em>}</li>
+ *   <li>{@link promota.processenactment.schedule.Schedule#getParameters <em>Parameters</em>}</li>
  * </ul>
  *
- * @see ca.magic.processenactment.schedule.SchedulePackage#getSchedule()
+ * @see promota.processenactment.schedule.SchedulePackage#getSchedule()
  * @model
  * @generated
  */
 public interface Schedule extends EObject {
 	/**
 	 * Returns the value of the '<em><b>Nodes</b></em>' containment reference list.
-	 * The list contents are of type {@link ca.magic.processenactment.schedule.Node}.
-	 * It is bidirectional and its opposite is '{@link ca.magic.processenactment.schedule.Node#getSchedule <em>Schedule</em>}'.
+	 * The list contents are of type {@link promota.processenactment.schedule.Node}.
+	 * It is bidirectional and its opposite is '{@link promota.processenactment.schedule.Node#getSchedule <em>Schedule</em>}'.
 	 * <!-- begin-user-doc -->
 	 * <p>
 	 * If the meaning of the '<em>Nodes</em>' containment reference list isn't clear,
@@ -49,8 +49,8 @@ public interface Schedule extends EObject {
 	 * </p>
 	 * <!-- end-user-doc -->
 	 * @return the value of the '<em>Nodes</em>' containment reference list.
-	 * @see ca.magic.processenactment.schedule.SchedulePackage#getSchedule_Nodes()
-	 * @see ca.magic.processenactment.schedule.Node#getSchedule
+	 * @see promota.processenactment.schedule.SchedulePackage#getSchedule_Nodes()
+	 * @see promota.processenactment.schedule.Node#getSchedule
 	 * @model opposite="schedule" containment="true"
 	 * @generated
 	 */
@@ -58,7 +58,7 @@ public interface Schedule extends EObject {
 	
 	/**
 	 * Returns the value of the '<em><b>Parameters</b></em>' containment reference list.
-	 * The list contents are of type {@link ca.magic.processenactment.schedule.Parameter}.
+	 * The list contents are of type {@link promota.processenactment.schedule.Parameter}.
 	 * <!-- begin-user-doc -->
 	 * <p>
 	 * If the meaning of the '<em>Parameters</em>' containment reference list isn't clear,
@@ -66,7 +66,7 @@ public interface Schedule extends EObject {
 	 * </p>
 	 * <!-- end-user-doc -->
 	 * @return the value of the '<em>Parameters</em>' containment reference list.
-	 * @see ca.magic.processenactment.schedule.SchedulePackage#getSchedule_Parameters()
+	 * @see promota.processenactment.schedule.SchedulePackage#getSchedule_Parameters()
 	 * @model containment="true"
 	 * @generated
 	 */

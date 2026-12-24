@@ -6,7 +6,7 @@
  ******************************************************************************/
 /**
  */
-package ca.magic.processenactment.MgM;
+package promota.processenactment.MgM;
 
 import org.eclipse.emf.ecore.EObject;
 
@@ -23,12 +23,12 @@ import org.eclipse.emf.ecore.EObject;
  * The following features are supported:
  * </p>
  * <ul>
- *   <li>{@link ca.magic.processenactment.MgM.MetaData#getVersion <em>Version</em>}</li>
- *   <li>{@link ca.magic.processenactment.MgM.MetaData#getTimestamp <em>Timestamp</em>}</li>
- *   <li>{@link ca.magic.processenactment.MgM.MetaData#getResource <em>Resource</em>}</li>
+ *   <li>{@link promota.processenactment.MgM.MetaData#getVersion <em>Version</em>}</li>
+ *   <li>{@link promota.processenactment.MgM.MetaData#getTimestamp <em>Timestamp</em>}</li>
+ *   <li>{@link promota.processenactment.MgM.MetaData#getResource <em>Resource</em>}</li>
  * </ul>
  *
- * @see ca.magic.processenactment.MgM.MgMPackage#getMetaData()
+ * @see promota.processenactment.MgM.MgMPackage#getMetaData()
  * @model
  * @generated
  */
@@ -43,14 +43,14 @@ public interface MetaData extends EObject {
 	 * <!-- end-user-doc -->
 	 * @return the value of the '<em>Version</em>' attribute.
 	 * @see #setVersion(String)
-	 * @see ca.magic.processenactment.MgM.MgMPackage#getMetaData_Version()
+	 * @see promota.processenactment.MgM.MgMPackage#getMetaData_Version()
 	 * @model
 	 * @generated
 	 */
 	String getVersion();
 
 	/**
-	 * Sets the value of the '{@link ca.magic.processenactment.MgM.MetaData#getVersion <em>Version</em>}' attribute.
+	 * Sets the value of the '{@link promota.processenactment.MgM.MetaData#getVersion <em>Version</em>}' attribute.
 	 * <!-- begin-user-doc -->
 	 * <!-- end-user-doc -->
 	 * @param value the new value of the '<em>Version</em>' attribute.
@@ -69,14 +69,14 @@ public interface MetaData extends EObject {
 	 * <!-- end-user-doc -->
 	 * @return the value of the '<em>Timestamp</em>' attribute.
 	 * @see #setTimestamp(Timestamp)
-	 * @see ca.magic.processenactment.MgM.MgMPackage#getMetaData_Timestamp()
-	 * @model dataType="ca.magic.processenactment.MgM.Timestamp"
+	 * @see promota.processenactment.MgM.MgMPackage#getMetaData_Timestamp()
+	 * @model dataType="promota.processenactment.MgM.Timestamp"
 	 * @generated
 	 */
 	Timestamp getTimestamp();
 
 	/**
-	 * Sets the value of the '{@link ca.magic.processenactment.MgM.MetaData#getTimestamp <em>Timestamp</em>}' attribute.
+	 * Sets the value of the '{@link promota.processenactment.MgM.MetaData#getTimestamp <em>Timestamp</em>}' attribute.
 	 * <!-- begin-user-doc -->
 	 * <!-- end-user-doc -->
 	 * @param value the new value of the '<em>Timestamp</em>' attribute.
@@ -87,7 +87,7 @@ public interface MetaData extends EObject {
 	
 	/**
 	 * Returns the value of the '<em><b>Resource</b></em>' container reference.
-	 * It is bidirectional and its opposite is '{@link ca.magic.processenactment.MgM.Resource#getMetadata <em>Metadata</em>}'.
+	 * It is bidirectional and its opposite is '{@link promota.processenactment.MgM.Resource#getMetadata <em>Metadata</em>}'.
 	 * <!-- begin-user-doc -->
 	 * <p>
 	 * If the meaning of the '<em>Resource</em>' container reference isn't clear,
@@ -96,15 +96,15 @@ public interface MetaData extends EObject {
 	 * <!-- end-user-doc -->
 	 * @return the value of the '<em>Resource</em>' container reference.
 	 * @see #setResource(Resource)
-	 * @see ca.magic.processenactment.MgM.MgMPackage#getMetaData_Resource()
-	 * @see ca.magic.processenactment.MgM.Resource#getMetadata
+	 * @see promota.processenactment.MgM.MgMPackage#getMetaData_Resource()
+	 * @see promota.processenactment.MgM.Resource#getMetadata
 	 * @model opposite="metadata" transient="false"
 	 * @generated
 	 */
 	Resource getResource();
 
 	/**
-	 * Sets the value of the '{@link ca.magic.processenactment.MgM.MetaData#getResource <em>Resource</em>}' container reference.
+	 * Sets the value of the '{@link promota.processenactment.MgM.MetaData#getResource <em>Resource</em>}' container reference.
 	 * <!-- begin-user-doc -->
 	 * <!-- end-user-doc -->
 	 * @param value the new value of the '<em>Resource</em>' container reference.

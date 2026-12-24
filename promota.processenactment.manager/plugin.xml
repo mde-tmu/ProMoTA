@@ -4,16 +4,16 @@
    <extension
          point="org.eclipse.ui.commands">
         <command
-        	id="ca.magic.processenactment.manager.discover"
-        	defaultHandler="ca.magic.processenactment.manager.commands.DiscoverCommandHandler"
-        	class="ca.magic.processenactment.manager.commands.DiscoverCommandHandler"
+        	id="promota.processenactment.manager.discover"
+        	defaultHandler="promota.processenactment.manager.commands.DiscoverCommandHandler"
+        	class="promota.processenactment.manager.commands.DiscoverCommandHandler"
         	name="Register Resource in Megamodel"
         >
         </command>
         <command
-        	id="ca.magic.processenactment.manager.manage"
-        	defaultHandler="ca.magic.processenactment.manager.commands.ManageCommandHandler"
-        	class="ca.magic.processenactment.manager.commands.ManageCommandHandler"
+        	id="promota.processenactment.manager.manage"
+        	defaultHandler="promota.processenactment.manager.commands.ManageCommandHandler"
+        	class="promota.processenactment.manager.commands.ManageCommandHandler"
         	name="Manage Megamodels"
         >
         </command>
@@ -25,8 +25,8 @@
              allPopups="false">
             <separator name="discobefore" visible="true"></separator>
         	<command
-               commandId="ca.magic.processenactment.manager.discover"
-               id="ca.magic.processenactment.manager.context"
+               commandId="promota.processenactment.manager.discover"
+               id="promota.processenactment.manager.context"
                label="Discover Resources"
                style="push"
                tooltip="Register discovered resources in a model">
@@ -41,11 +41,11 @@
              locationURI="menu:org.eclipse.ui.main.menu"
              allPopups="false">
             <menu
-				 id="ca.magic.processenactment.manager.menubar"
+				 id="promota.processenactment.manager.menubar"
 				 label="Model Management"
 				 tooltip="Model management tools">
 				<command
-	        		commandId="ca.magic.processenactment.manager.manage"
+	        		commandId="promota.processenactment.manager.manage"
 	        		label="Manage..."
 	        		style="push"
 	        		tooltip="Manage models for this session">
@@ -56,7 +56,7 @@
    <extension
          point="org.eclipse.ui.newWizards">
       <category
-            id="ca.magic.processenactment.WizardCategory.id"
+            id="promota.processenactment.WizardCategory.id"
             name="Process Enactment Custom Models">
       </category>
    </extension>

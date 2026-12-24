@@ -6,7 +6,7 @@
  ******************************************************************************/
 /**
  */
-package ca.magic.processenactment.MgM;
+package promota.processenactment.MgM;
 
 import org.eclipse.emf.common.util.EList;
 
@@ -19,18 +19,18 @@ import org.eclipse.emf.common.util.EList;
  * The following features are supported:
  * </p>
  * <ul>
- *   <li>{@link ca.magic.processenactment.MgM.UMLModel#getProfiles <em>Profiles</em>}</li>
+ *   <li>{@link promota.processenactment.MgM.UMLModel#getProfiles <em>Profiles</em>}</li>
  * </ul>
  *
- * @see ca.magic.processenactment.MgM.MgMPackage#getUMLModel()
+ * @see promota.processenactment.MgM.MgMPackage#getUMLModel()
  * @model
  * @generated
  */
 public interface UMLModel extends Model {
 	/**
 	 * Returns the value of the '<em><b>Profiles</b></em>' reference list.
-	 * The list contents are of type {@link ca.magic.processenactment.MgM.Profile}.
-	 * It is bidirectional and its opposite is '{@link ca.magic.processenactment.MgM.Profile#getProfileinstances <em>Profileinstances</em>}'.
+	 * The list contents are of type {@link promota.processenactment.MgM.Profile}.
+	 * It is bidirectional and its opposite is '{@link promota.processenactment.MgM.Profile#getProfileinstances <em>Profileinstances</em>}'.
 	 * <!-- begin-user-doc -->
 	 * <p>
 	 * If the meaning of the '<em>Profiles</em>' reference list isn't clear,
@@ -38,8 +38,8 @@ public interface UMLModel extends Model {
 	 * </p>
 	 * <!-- end-user-doc -->
 	 * @return the value of the '<em>Profiles</em>' reference list.
-	 * @see ca.magic.processenactment.MgM.MgMPackage#getUMLModel_Profiles()
-	 * @see ca.magic.processenactment.MgM.Profile#getProfileinstances
+	 * @see promota.processenactment.MgM.MgMPackage#getUMLModel_Profiles()
+	 * @see promota.processenactment.MgM.Profile#getProfileinstances
 	 * @model opposite="profileinstances"
 	 * @generated
 	 */

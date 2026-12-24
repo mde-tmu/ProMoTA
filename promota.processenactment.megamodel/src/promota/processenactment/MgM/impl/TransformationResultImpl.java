@@ -6,13 +6,13 @@
  ******************************************************************************/
 /**
  */
-package ca.magic.processenactment.MgM.impl;
+package promota.processenactment.MgM.impl;
 
-import ca.magic.processenactment.MgM.MgMPackage;
-import ca.magic.processenactment.MgM.Transformation;
-import ca.magic.processenactment.MgM.TransformationConfiguration;
-import ca.magic.processenactment.MgM.TransformationExecution;
-import ca.magic.processenactment.MgM.TransformationResult;
+import promota.processenactment.MgM.MgMPackage;
+import promota.processenactment.MgM.Transformation;
+import promota.processenactment.MgM.TransformationConfiguration;
+import promota.processenactment.MgM.TransformationExecution;
+import promota.processenactment.MgM.TransformationResult;
 
 import org.eclipse.emf.common.notify.Notification;
 
@@ -29,9 +29,9 @@ import org.eclipse.emf.ecore.impl.ENotificationImpl;
  * The following features are implemented:
  * </p>
  * <ul>
- *   <li>{@link ca.magic.processenactment.MgM.impl.TransformationResultImpl#getTransformation <em>Transformation</em>}</li>
- *   <li>{@link ca.magic.processenactment.MgM.impl.TransformationResultImpl#getConfiguration <em>Configuration</em>}</li>
- *   <li>{@link ca.magic.processenactment.MgM.impl.TransformationResultImpl#getExecution <em>Execution</em>}</li>
+ *   <li>{@link promota.processenactment.MgM.impl.TransformationResultImpl#getTransformation <em>Transformation</em>}</li>
+ *   <li>{@link promota.processenactment.MgM.impl.TransformationResultImpl#getConfiguration <em>Configuration</em>}</li>
+ *   <li>{@link promota.processenactment.MgM.impl.TransformationResultImpl#getExecution <em>Execution</em>}</li>
  * </ul>
  *
  * @generated

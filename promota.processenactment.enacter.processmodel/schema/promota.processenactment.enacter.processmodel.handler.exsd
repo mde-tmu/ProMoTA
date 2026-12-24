@@ -1,9 +1,9 @@
 <?xml version='1.0' encoding='UTF-8'?>
 <!-- Schema file written by PDE -->
-<schema targetNamespace="ca.magic.processenactment.enacter.processmodel" xmlns="http://www.w3.org/2001/XMLSchema">
+<schema targetNamespace="promota.processenactment.enacter.processmodel" xmlns="http://www.w3.org/2001/XMLSchema">
 <annotation>
       <appinfo>
-         <meta.schema plugin="ca.magic.processenactment.enacter.processmodel" id="ca.magic.processenactment.enacter.processmodel.handler" name="Process Model Handler"/>
+         <meta.schema plugin="promota.processenactment.enacter.processmodel" id="promota.processenactment.enacter.processmodel.handler" name="Process Model Handler"/>
       </appinfo>
       <documentation>
          Extension point for defining a handler that can be used during enactment.
@@ -73,7 +73,7 @@
                   The actual class for the handler (must implement IProcessModelHandler).
                </documentation>
                <appinfo>
-                  <meta.attribute kind="java" basedOn=":ca.magic.processenactment.enacter.processmodel.handlers.IProcessModelHandler"/>
+                  <meta.attribute kind="java" basedOn=":promota.processenactment.enacter.processmodel.handlers.IProcessModelHandler"/>
                </appinfo>
             </annotation>
          </attribute>
@@ -83,7 +83,7 @@
                   Matcher to determine when the handler can be used on a resource.
                </documentation>
                <appinfo>
-                  <meta.attribute kind="java" basedOn=":ca.magic.processenactment.enacter.processmodel.handlers.IMetaModelMatcher"/>
+                  <meta.attribute kind="java" basedOn=":promota.processenactment.enacter.processmodel.handlers.IMetaModelMatcher"/>
                </appinfo>
             </annotation>
          </attribute>

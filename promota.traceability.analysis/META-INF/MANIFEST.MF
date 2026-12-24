@@ -1,18 +1,18 @@
 Manifest-Version: 1.0
 Bundle-ManifestVersion: 2
 Bundle-Name: Analysis
-Bundle-SymbolicName: ca.magic.traceability.analysis;singleton:=true
+Bundle-SymbolicName: promota.traceability.analysis;singleton:=true
 Bundle-Version: 1.0.0.qualifier
-Bundle-Activator: ca.magic.traceability.analysis.Activator
+Bundle-Activator: promota.traceability.analysis.Activator
 Require-Bundle: org.eclipse.ui,
  org.eclipse.core.runtime,
- ca.magic.processenactment.traceabilitySupport;bundle-version="1.0.0",
+ promota.processenactment.traceabilitySupport;bundle-version="1.0.0",
  org.eclipse.uml2.uml;bundle-version="5.5.0"
 Bundle-RequiredExecutionEnvironment: JavaSE-1.8
 Bundle-ActivationPolicy: lazy
-Import-Package: ca.magic.processenactment.enacter.processmodel.atlhandler,
- ca.magic.processenactment.loaders,
- ca.magic.processenactment.traceabilitySupport.loader,
+Import-Package: promota.processenactment.enacter.processmodel.atlhandler,
+ promota.processenactment.loaders,
+ promota.processenactment.traceabilitySupport.loader,
  org.eclipse.core.resources,
  org.eclipse.emf.common.util,
  org.eclipse.emf.ecore,

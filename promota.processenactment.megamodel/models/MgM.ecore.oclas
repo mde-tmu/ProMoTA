@@ -1,6 +1,6 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <pivot:Model xmi:version="2.0" xmlns:xmi="http://www.omg.org/XMI" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns:pivot="http://www.eclipse.org/ocl/2015/Pivot"
-    xsi:schemaLocation="http://www.eclipse.org/ocl/2015/Pivot java://org.eclipse.ocl.pivot.PivotPackage" name="MgM.ecore.oclas" externalURI="platform:/resource/ca.magic.processenactment.megamodel/models/MgM.ecore.oclas">
+    xsi:schemaLocation="http://www.eclipse.org/ocl/2015/Pivot java://org.eclipse.ocl.pivot.PivotPackage" name="MgM.ecore.oclas" externalURI="platform:/resource/promota.processenactment.megamodel/models/MgM.ecore.oclas">
   <ownedPackages xmi:id="P.MgM" name="MgM" URI="http://www.magic.ca/ProcessEnactment/MegaModel" nsPrefix="MgM">
     <ownedClasses xmi:id="T.MgM.Origin" name="Origin" isAbstract="true" superClasses="http://www.eclipse.org/ocl/2015/Library.oclas#T.ocl.OclElement">
       <ownedProperties xmi:id="p.MgM.Origin.Resource" name="Resource" type="#//@ownedPackages.1/@ownedClasses.0" isImplicit="true" opposite="#p.MgM.Resource.origin"/>
@@ -134,7 +134,7 @@
       <ownedLiterals xmi:id="e.MgM.Direction.OUT" name="OUT" value="1"/>
       <ownedLiterals xmi:id="e.MgM.Direction.INOUT" name="INOUT" value="2"/>
     </ownedClasses>
-    <ownedClasses xsi:type="pivot:DataType" xmi:id="T.MgM.Timestamp" name="Timestamp" instanceClassName="ca.magic.processenactment.MgM.Timestamp"
+    <ownedClasses xsi:type="pivot:DataType" xmi:id="T.MgM.Timestamp" name="Timestamp" instanceClassName="promota.processenactment.MgM.Timestamp"
         superClasses="http://www.eclipse.org/ocl/2015/Library.oclas#T.ocl.OclAny"/>
   </ownedPackages>
   <ownedPackages xmi:id="P.$$" name="$$" URI="http://www.eclipse.org/ocl/2015/Orphanage" nsPrefix="orphanage">

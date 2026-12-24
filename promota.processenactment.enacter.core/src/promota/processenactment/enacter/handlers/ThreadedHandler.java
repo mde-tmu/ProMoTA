@@ -4,17 +4,17 @@
  * 
  * @author Guillaume Dupont
  ******************************************************************************/
-package ca.magic.processenactment.enacter.handlers;
+package promota.processenactment.enacter.handlers;
 
 import java.util.Map;
 
-import ca.magic.processenactment.enacter.errors.InitializationEnactmentException;
-import ca.magic.processenactment.enacter.errors.ParameterEnactmentException;
+import promota.processenactment.enacter.errors.InitializationEnactmentException;
+import promota.processenactment.enacter.errors.ParameterEnactmentException;
 
 /**
  * Implementation of the IScheduleHandler interface that wraps another handler and make
  * it concurrent.
- * Basically, when used instead of regular handlers, the call to {@link ca.magic.processenactment.enacter.AbstractSequentialTokenEnacter#enactAction()}
+ * Basically, when used instead of regular handlers, the call to {@link promota.processenactment.enacter.AbstractSequentialTokenEnacter#enactAction()}
  * is not blocking, allowing to have a hint of parallelization (in that every action that has the control will be launched).
  */
 public class ThreadedHandler implements IScheduleHandler {

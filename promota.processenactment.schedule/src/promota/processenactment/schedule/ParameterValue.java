@@ -6,7 +6,7 @@
  ******************************************************************************/
 /**
  */
-package ca.magic.processenactment.schedule;
+package promota.processenactment.schedule;
 
 import org.eclipse.emf.ecore.EObject;
 
@@ -19,17 +19,17 @@ import org.eclipse.emf.ecore.EObject;
  * The following features are supported:
  * </p>
  * <ul>
- *   <li>{@link ca.magic.processenactment.schedule.ParameterValue#getParameter <em>Parameter</em>}</li>
+ *   <li>{@link promota.processenactment.schedule.ParameterValue#getParameter <em>Parameter</em>}</li>
  * </ul>
  *
- * @see ca.magic.processenactment.schedule.SchedulePackage#getParameterValue()
+ * @see promota.processenactment.schedule.SchedulePackage#getParameterValue()
  * @model abstract="true"
  * @generated
  */
 public interface ParameterValue extends EObject {
 	/**
 	 * Returns the value of the '<em><b>Parameter</b></em>' container reference.
-	 * It is bidirectional and its opposite is '{@link ca.magic.processenactment.schedule.Parameter#getValue <em>Value</em>}'.
+	 * It is bidirectional and its opposite is '{@link promota.processenactment.schedule.Parameter#getValue <em>Value</em>}'.
 	 * <!-- begin-user-doc -->
 	 * <p>
 	 * If the meaning of the '<em>Parameter</em>' reference isn't clear,
@@ -38,15 +38,15 @@ public interface ParameterValue extends EObject {
 	 * <!-- end-user-doc -->
 	 * @return the value of the '<em>Parameter</em>' container reference.
 	 * @see #setParameter(Parameter)
-	 * @see ca.magic.processenactment.schedule.SchedulePackage#getParameterValue_Parameter()
-	 * @see ca.magic.processenactment.schedule.Parameter#getValue
+	 * @see promota.processenactment.schedule.SchedulePackage#getParameterValue_Parameter()
+	 * @see promota.processenactment.schedule.Parameter#getValue
 	 * @model opposite="value" transient="false"
 	 * @generated
 	 */
 	Parameter getParameter();
 
 	/**
-	 * Sets the value of the '{@link ca.magic.processenactment.schedule.ParameterValue#getParameter <em>Parameter</em>}' container reference.
+	 * Sets the value of the '{@link promota.processenactment.schedule.ParameterValue#getParameter <em>Parameter</em>}' container reference.
 	 * <!-- begin-user-doc -->
 	 * <!-- end-user-doc -->
 	 * @param value the new value of the '<em>Parameter</em>' container reference.

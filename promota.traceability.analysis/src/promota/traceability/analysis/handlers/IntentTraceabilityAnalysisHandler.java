@@ -1,4 +1,4 @@
-package ca.magic.traceability.analysis.handlers;
+package promota.traceability.analysis.handlers;
 
 
 import java.io.IOException;
@@ -20,9 +20,9 @@ import org.eclipse.ui.handlers.HandlerUtil;
 import org.eclipse.ui.model.BaseWorkbenchContentProvider;
 import org.eclipse.ui.model.WorkbenchLabelProvider;
 
-import ca.magic.processenactment.loaders.ModelLoaderException;
-import ca.magic.processenactment.traceabilitySupport.loader.TraceLoader;
-import ca.magic.traceability.analysis.Visualization.Visualization;
+import promota.processenactment.loaders.ModelLoaderException;
+import promota.processenactment.traceabilitySupport.loader.TraceLoader;
+import promota.traceability.analysis.Visualization.Visualization;
 
 import org.eclipse.jface.window.Window;
 

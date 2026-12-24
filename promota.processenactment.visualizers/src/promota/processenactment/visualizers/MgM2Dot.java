@@ -4,7 +4,7 @@
  * 
  * @author Guillaume Dupont
  ******************************************************************************/
-package ca.magic.processenactment.visualizers;
+package promota.processenactment.visualizers;
 
 import java.io.FileWriter;
 import java.io.IOException;
@@ -16,20 +16,20 @@ import java.util.Set;
 import org.eclipse.emf.common.util.URI;
 import org.eclipse.emf.ecore.EClass;
 
-import ca.magic.processenactment.MgM.Derived;
-import ca.magic.processenactment.MgM.Direction;
-import ca.magic.processenactment.MgM.MegaModel;
-import ca.magic.processenactment.MgM.MetaData;
-import ca.magic.processenactment.MgM.MgMPackage;
-import ca.magic.processenactment.MgM.Model;
-import ca.magic.processenactment.MgM.Origin;
-import ca.magic.processenactment.MgM.Profile;
-import ca.magic.processenactment.MgM.Resource;
-import ca.magic.processenactment.MgM.Transformation;
-import ca.magic.processenactment.MgM.TransformationInOut;
-import ca.magic.processenactment.MgM.UMLModel;
-import ca.magic.processenactment.MgM.Unknown;
-import ca.magic.processenactment.MgM.UserProvided;
+import promota.processenactment.MgM.Derived;
+import promota.processenactment.MgM.Direction;
+import promota.processenactment.MgM.MegaModel;
+import promota.processenactment.MgM.MetaData;
+import promota.processenactment.MgM.MgMPackage;
+import promota.processenactment.MgM.Model;
+import promota.processenactment.MgM.Origin;
+import promota.processenactment.MgM.Profile;
+import promota.processenactment.MgM.Resource;
+import promota.processenactment.MgM.Transformation;
+import promota.processenactment.MgM.TransformationInOut;
+import promota.processenactment.MgM.UMLModel;
+import promota.processenactment.MgM.Unknown;
+import promota.processenactment.MgM.UserProvided;
 
 public class MgM2Dot {
 	private final static Map<EClass,String[]> NodesStyles = new HashMap<>();

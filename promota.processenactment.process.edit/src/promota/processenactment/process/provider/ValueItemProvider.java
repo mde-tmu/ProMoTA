@@ -1,6 +1,6 @@
 /**
  */
-package ca.magic.processenactment.process.provider;
+package promota.processenactment.process.provider;
 
 
 import java.util.Collection;
@@ -20,7 +20,7 @@ import org.eclipse.emf.edit.provider.ITreeItemContentProvider;
 import org.eclipse.emf.edit.provider.ItemProviderAdapter;
 
 /**
- * This is the item provider adapter for a {@link ca.magic.processenactment.process.Value} object.
+ * This is the item provider adapter for a {@link promota.processenactment.process.Value} object.
  * <!-- begin-user-doc -->
  * <!-- end-user-doc -->
  * @generated

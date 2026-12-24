@@ -6,11 +6,11 @@
  ******************************************************************************/
 /**
  */
-package ca.magic.processenactment.schedule.impl;
+package promota.processenactment.schedule.impl;
 
-import ca.magic.processenactment.schedule.Parameter;
-import ca.magic.processenactment.schedule.ParameterValue;
-import ca.magic.processenactment.schedule.SchedulePackage;
+import promota.processenactment.schedule.Parameter;
+import promota.processenactment.schedule.ParameterValue;
+import promota.processenactment.schedule.SchedulePackage;
 
 import java.lang.reflect.InvocationTargetException;
 
@@ -34,7 +34,7 @@ import org.eclipse.emf.ecore.util.EcoreUtil;
  * The following features are implemented:
  * </p>
  * <ul>
- *   <li>{@link ca.magic.processenactment.schedule.impl.ParameterValueImpl#getParameter <em>Parameter</em>}</li>
+ *   <li>{@link promota.processenactment.schedule.impl.ParameterValueImpl#getParameter <em>Parameter</em>}</li>
  * </ul>
  *
  * @generated

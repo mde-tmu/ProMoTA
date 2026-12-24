@@ -72,7 +72,7 @@
       <details key="HasAtMostOneNext" value="&#xA;&#x9;&#x9;&#x9;self.next->size() &lt; 2"/>
     </eAnnotations>
   </eClassifiers>
-  <eClassifiers xsi:type="ecore:EDataType" name="Condition" instanceClassName="ca.magic.processenactment.schedule.Condition"/>
+  <eClassifiers xsi:type="ecore:EDataType" name="Condition" instanceClassName="promota.processenactment.schedule.Condition"/>
   <eClassifiers xsi:type="ecore:EClass" name="Parameter">
     <eStructuralFeatures xsi:type="ecore:EAttribute" name="key" eType="ecore:EDataType http://www.eclipse.org/emf/2002/Ecore#//EString"/>
     <eStructuralFeatures xsi:type="ecore:EReference" name="value" eType="#//ParameterValue"

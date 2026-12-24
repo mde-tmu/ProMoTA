@@ -6,17 +6,17 @@
  ******************************************************************************/
 /**
  */
-package ca.magic.processenactment.weave.activitydiagram.Weave.impl;
+package promota.processenactment.weave.activitydiagram.Weave.impl;
 
-import ca.magic.processenactment.MgM.MgMPackage;
+import promota.processenactment.MgM.MgMPackage;
 
-import ca.magic.processenactment.weave.activitydiagram.Weave.ActionMapping;
-import ca.magic.processenactment.weave.activitydiagram.Weave.ElementMapping;
-import ca.magic.processenactment.weave.activitydiagram.Weave.InOutMapping;
-import ca.magic.processenactment.weave.activitydiagram.Weave.MgMMapping;
-import ca.magic.processenactment.weave.activitydiagram.Weave.ObjectNodeMapping;
-import ca.magic.processenactment.weave.activitydiagram.Weave.WeaveFactory;
-import ca.magic.processenactment.weave.activitydiagram.Weave.WeavePackage;
+import promota.processenactment.weave.activitydiagram.Weave.ActionMapping;
+import promota.processenactment.weave.activitydiagram.Weave.ElementMapping;
+import promota.processenactment.weave.activitydiagram.Weave.InOutMapping;
+import promota.processenactment.weave.activitydiagram.Weave.MgMMapping;
+import promota.processenactment.weave.activitydiagram.Weave.ObjectNodeMapping;
+import promota.processenactment.weave.activitydiagram.Weave.WeaveFactory;
+import promota.processenactment.weave.activitydiagram.Weave.WeavePackage;
 
 import org.eclipse.emf.ecore.EClass;
 import org.eclipse.emf.ecore.EPackage;
@@ -79,7 +79,7 @@ public class WeavePackageImpl extends EPackageImpl implements WeavePackage {
 	 * <!-- begin-user-doc -->
 	 * <!-- end-user-doc -->
 	 * @see org.eclipse.emf.ecore.EPackage.Registry
-	 * @see ca.magic.processenactment.weave.activitydiagram.Weave.WeavePackage#eNS_URI
+	 * @see promota.processenactment.weave.activitydiagram.Weave.WeavePackage#eNS_URI
 	 * @see #init()
 	 * @generated
 	 */

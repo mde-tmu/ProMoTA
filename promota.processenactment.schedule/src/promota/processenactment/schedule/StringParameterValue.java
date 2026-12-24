@@ -6,7 +6,7 @@
  ******************************************************************************/
 /**
  */
-package ca.magic.processenactment.schedule;
+package promota.processenactment.schedule;
 
 
 /**
@@ -18,10 +18,10 @@ package ca.magic.processenactment.schedule;
  * The following features are supported:
  * </p>
  * <ul>
- *   <li>{@link ca.magic.processenactment.schedule.StringParameterValue#getValue <em>Value</em>}</li>
+ *   <li>{@link promota.processenactment.schedule.StringParameterValue#getValue <em>Value</em>}</li>
  * </ul>
  *
- * @see ca.magic.processenactment.schedule.SchedulePackage#getStringParameterValue()
+ * @see promota.processenactment.schedule.SchedulePackage#getStringParameterValue()
  * @model
  * @generated
  */
@@ -36,14 +36,14 @@ public interface StringParameterValue extends ParameterValue {
 	 * <!-- end-user-doc -->
 	 * @return the value of the '<em>Value</em>' attribute.
 	 * @see #setValue(String)
-	 * @see ca.magic.processenactment.schedule.SchedulePackage#getStringParameterValue_Value()
+	 * @see promota.processenactment.schedule.SchedulePackage#getStringParameterValue_Value()
 	 * @model
 	 * @generated
 	 */
 	String getValue();
 
 	/**
-	 * Sets the value of the '{@link ca.magic.processenactment.schedule.StringParameterValue#getValue <em>Value</em>}' attribute.
+	 * Sets the value of the '{@link promota.processenactment.schedule.StringParameterValue#getValue <em>Value</em>}' attribute.
 	 * <!-- begin-user-doc -->
 	 * <!-- end-user-doc -->
 	 * @param value the new value of the '<em>Value</em>' attribute.

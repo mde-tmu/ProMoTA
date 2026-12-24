@@ -6,7 +6,7 @@
  ******************************************************************************/
 /**
  */
-package ca.magic.processenactment.schedule;
+package promota.processenactment.schedule;
 
 
 /**
@@ -18,10 +18,10 @@ package ca.magic.processenactment.schedule;
  * The following features are supported:
  * </p>
  * <ul>
- *   <li>{@link ca.magic.processenactment.schedule.ReferenceParameterValue#getReference <em>Reference</em>}</li>
+ *   <li>{@link promota.processenactment.schedule.ReferenceParameterValue#getReference <em>Reference</em>}</li>
  * </ul>
  *
- * @see ca.magic.processenactment.schedule.SchedulePackage#getReferenceParameterValue()
+ * @see promota.processenactment.schedule.SchedulePackage#getReferenceParameterValue()
  * @model
  * @generated
  */
@@ -36,14 +36,14 @@ public interface ReferenceParameterValue extends ParameterValue {
 	 * <!-- end-user-doc -->
 	 * @return the value of the '<em>Reference</em>' reference.
 	 * @see #setReference(Parameter)
-	 * @see ca.magic.processenactment.schedule.SchedulePackage#getReferenceParameterValue_Reference()
+	 * @see promota.processenactment.schedule.SchedulePackage#getReferenceParameterValue_Reference()
 	 * @model
 	 * @generated
 	 */
 	Parameter getReference();
 
 	/**
-	 * Sets the value of the '{@link ca.magic.processenactment.schedule.ReferenceParameterValue#getReference <em>Reference</em>}' reference.
+	 * Sets the value of the '{@link promota.processenactment.schedule.ReferenceParameterValue#getReference <em>Reference</em>}' reference.
 	 * <!-- begin-user-doc -->
 	 * <!-- end-user-doc -->
 	 * @param value the new value of the '<em>Reference</em>' reference.

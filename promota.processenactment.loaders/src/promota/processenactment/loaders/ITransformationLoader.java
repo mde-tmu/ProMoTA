@@ -4,15 +4,15 @@
  * 
  * @author Guillaume Dupont
  ******************************************************************************/
-package ca.magic.processenactment.loaders;
+package promota.processenactment.loaders;
 
 import org.eclipse.emf.common.util.URI;
 
-import ca.magic.processenactment.MgM.MetaData;
-import ca.magic.processenactment.MgM.MetaModel;
-import ca.magic.processenactment.MgM.MgMFactory;
-import ca.magic.processenactment.MgM.MgMManager;
-import ca.magic.processenactment.MgM.Transformation;
+import promota.processenactment.MgM.MetaData;
+import promota.processenactment.MgM.MetaModel;
+import promota.processenactment.MgM.MgMFactory;
+import promota.processenactment.MgM.MgMManager;
+import promota.processenactment.MgM.Transformation;
 
 /**
  * Specialization of the IModelLoader interface that represent a transformation loader.

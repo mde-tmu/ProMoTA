@@ -6,12 +6,12 @@
  ******************************************************************************/
 /**
  */
-package ca.magic.processenactment.MgM.impl;
+package promota.processenactment.MgM.impl;
 
-import ca.magic.processenactment.MgM.MgMPackage;
-import ca.magic.processenactment.MgM.Origin;
+import promota.processenactment.MgM.MgMPackage;
+import promota.processenactment.MgM.Origin;
 
-import ca.magic.processenactment.MgM.Resource;
+import promota.processenactment.MgM.Resource;
 import org.eclipse.emf.common.notify.Notification;
 import org.eclipse.emf.common.notify.NotificationChain;
 import org.eclipse.emf.ecore.EClass;
@@ -29,7 +29,7 @@ import org.eclipse.emf.ecore.util.EcoreUtil;
  * The following features are implemented:
  * </p>
  * <ul>
- *   <li>{@link ca.magic.processenactment.MgM.impl.OriginImpl#getOf <em>Of</em>}</li>
+ *   <li>{@link promota.processenactment.MgM.impl.OriginImpl#getOf <em>Of</em>}</li>
  * </ul>
  *
  * @generated

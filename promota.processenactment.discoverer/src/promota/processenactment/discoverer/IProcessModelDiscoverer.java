@@ -4,10 +4,10 @@
  * 
  * @author Guillaume Dupont
  ******************************************************************************/
-package ca.magic.processenactment.discoverer;
+package promota.processenactment.discoverer;
 
-import ca.magic.processenactment.MgM.ProcessModel;
-import ca.magic.processenactment.weave.IWeaver;
+import promota.processenactment.MgM.ProcessModel;
+import promota.processenactment.weave.IWeaver;
 
 /**
  * Specific interface for defining a special type of discoverer that can read a process model

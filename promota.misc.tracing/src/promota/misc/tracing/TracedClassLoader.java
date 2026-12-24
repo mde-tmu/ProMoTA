@@ -4,13 +4,13 @@
  * @author Guillaume Dupont
  * @version 1.0
  */
-package ca.magic.misc.tracing;
+package promota.misc.tracing;
 
 import java.lang.reflect.Constructor;
 import java.lang.reflect.InvocationTargetException;
 
-import ca.magic.misc.tracing.annotations.Traceable;
-import ca.magic.misc.tracing.processor.TracingProcessor;
+import promota.misc.tracing.annotations.Traceable;
+import promota.misc.tracing.processor.TracingProcessor;
 
 /**
  * This class is just namespace for the main function.

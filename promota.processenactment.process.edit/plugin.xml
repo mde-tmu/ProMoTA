@@ -10,7 +10,7 @@
       <!-- @generated process -->
       <factory
             uri="http://www.magic.ca/ProcessEnactment/Process"
-            class="ca.magic.processenactment.process.provider.ProcessItemProviderAdapterFactory"
+            class="promota.processenactment.process.provider.ProcessItemProviderAdapterFactory"
             supportedTypes=
               "org.eclipse.emf.edit.provider.IEditingDomainItemProvider
                org.eclipse.emf.edit.provider.IStructuredItemContentProvider

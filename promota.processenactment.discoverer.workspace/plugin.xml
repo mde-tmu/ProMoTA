@@ -2,12 +2,12 @@
 <?eclipse version="3.4"?>
 <plugin>
    <extension
-         point="ca.magic.processenactment.discoverer">
+         point="promota.processenactment.discoverer">
       <discoverer
-            class="ca.magic.processenactment.discoverer.workspace.WorkspaceDiscoverer"
-            id="ca.magic.processenactment.discoverer.workspace.discoverer"
+            class="promota.processenactment.discoverer.workspace.WorkspaceDiscoverer"
+            id="promota.processenactment.discoverer.workspace.discoverer"
             label="Workspace Discoverer"
-            matcher="ca.magic.processenactment.discoverer.workspace.WorkspaceMatcher">
+            matcher="promota.processenactment.discoverer.workspace.WorkspaceMatcher">
       </discoverer>
    </extension>
 

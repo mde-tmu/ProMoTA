@@ -4,15 +4,15 @@
  * 
  * @author Guillaume Dupont
  ******************************************************************************/
-package ca.magic.processenactment.weave;
+package promota.processenactment.weave;
 
 import java.io.File;
 import java.io.IOException;
 import java.util.Collection;
 import org.eclipse.emf.ecore.EObject;
 
-import ca.magic.processenactment.MgM.MegaModel;
-import ca.magic.processenactment.MgM.WeavingModel;
+import promota.processenactment.MgM.MegaModel;
+import promota.processenactment.MgM.WeavingModel;
 
 /**
  * Interface for defining a weaving model, used when discovering process models.
