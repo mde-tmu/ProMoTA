@@ -1,0 +1,16 @@
+Manifest-Version: 1.0
+Bundle-ManifestVersion: 2
+Bundle-Name: Handler
+Bundle-SymbolicName: promota.processenactment.process.handler;singleton:=true
+Bundle-Version: 1.0.0.qualifier
+Export-Package: promota.processenactment.process.handler
+Require-Bundle: promota.processenactment.enacter.processmodel,
+ org.eclipse.equinox.registry,
+ org.eclipse.emf.common,
+ promota.processenactment.megamodel,
+ promota.processenactment.process,
+ org.eclipse.core.resources,
+ promota.processenactment.process.loader,
+ promota.processenactment.loaders,
+ org.eclipse.emf.ecore
+Bundle-RequiredExecutionEnvironment: JavaSE-1.8

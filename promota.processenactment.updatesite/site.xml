@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<site>
+   <feature url="features/promota.processenactment.feature.core_1.0.0.201709291710.jar" id="promota.processenactment.feature.core" version="1.0.0.201709291710">
+      <category name="promota.processenactment"/>
+   </feature>
+   <category-def name="promota.processenactment" label="Process Enactment">
+      <description>
+         Category for the process enactment.
+      </description>
+   </category-def>
+</site>

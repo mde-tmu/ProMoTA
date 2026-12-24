@@ -1,0 +1,316 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<pivot:Model xmi:version="2.0" xmlns:xmi="http://www.omg.org/XMI" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns:pivot="http://www.eclipse.org/ocl/2015/Pivot"
+    xsi:schemaLocation="http://www.eclipse.org/ocl/2015/Pivot java://org.eclipse.ocl.pivot.PivotPackage" name="MgM.ecore.oclas" externalURI="platform:/resource/promota.processenactment.megamodel/models/MgM.ecore.oclas">
+  <ownedPackages xmi:id="P.MgM" name="MgM" URI="http://www.magic.ca/ProcessEnactment/MegaModel" nsPrefix="MgM">
+    <ownedClasses xmi:id="T.MgM.Origin" name="Origin" isAbstract="true" superClasses="http://www.eclipse.org/ocl/2015/Library.oclas#T.ocl.OclElement">
+      <ownedProperties xmi:id="p.MgM.Origin.Resource" name="Resource" type="#//@ownedPackages.1/@ownedClasses.0" isImplicit="true" opposite="#p.MgM.Resource.origin"/>
+    </ownedClasses>
+    <ownedClasses xmi:id="T.MgM.Unknown" name="Unknown" superClasses="#T.MgM.Origin"/>
+    <ownedClasses xmi:id="T.MgM.UserProvided" name="UserProvided" superClasses="#T.MgM.Origin"/>
+    <ownedClasses xmi:id="T.MgM.Derived" name="Derived" isAbstract="true" superClasses="#T.MgM.Origin"/>
+    <ownedClasses xmi:id="T.MgM.TransformationResult" name="TransformationResult" superClasses="#T.MgM.Derived">
+      <ownedInvariants xmi:id="ciMgM.TransformationResult.CoherentTransformation" name="CoherentTransformation">
+        <ownedSpecification xsi:type="pivot:ExpressionInOCL" body="&#xA;&#x9;&#x9;&#x9;self.transformation = self.configuration.inout.transformation&#xA;&#x9;&#x9;"/>
+      </ownedInvariants>
+      <ownedInvariants xmi:id="ciMgM.TransformationResult.CoherentExecution" name="CoherentExecution">
+        <ownedSpecification xsi:type="pivot:ExpressionInOCL" body="&#xA;&#x9;&#x9;&#x9;self.execution.configurations->collect(inout.transformation)&#xA;&#x9;&#x9;&#x9;&#x9;->forAll(t | t = self.transformation)&#xA;&#x9;&#x9;"/>
+      </ownedInvariants>
+      <ownedInvariants xmi:id="ciMgM.TransformationResult.ConfigurationIsInExecution" name="ConfigurationIsInExecution">
+        <ownedSpecification xsi:type="pivot:ExpressionInOCL" body="&#xA;&#x9;&#x9;&#x9;self.execution.configurations->includes(self.configuration)&#xA;&#x9;&#x9;"/>
+      </ownedInvariants>
+      <ownedInvariants xmi:id="ciMgM.TransformationResult.ExecutionIsInTransformationTrace" name="ExecutionIsInTransformationTrace">
+        <ownedSpecification xsi:type="pivot:ExpressionInOCL" body="&#xA;&#x9;&#x9;&#x9;self.transformation.trace->includes(self.execution)&#xA;&#x9;&#x9;"/>
+      </ownedInvariants>
+      <ownedInvariants xmi:id="ciMgM.TransformationResult.IsAnOutput" name="IsAnOutput">
+        <ownedSpecification xsi:type="pivot:ExpressionInOCL" body="&#xA;&#x9;&#x9;&#x9;let dir : Direction = self.configuration.inout.direction in&#xA;&#x9;&#x9;&#x9;&#x9;dir = Direction::INOUT or dir = Direction::OUT&#xA;&#x9;&#x9;"/>
+      </ownedInvariants>
+      <ownedProperties xmi:id="p.MgM.TransformationResult.transformation" name="transformation" isRequired="false" type="#T.MgM.Transformation"
+          opposite="#p.MgM.Transformation.TransformationResult"/>
+      <ownedProperties xmi:id="p.MgM.TransformationResult.configuration" name="configuration" isRequired="false" type="#T.MgM.TransformationConfiguration"
+          opposite="#p.MgM.TransformationConfiguration.TransformationResult"/>
+      <ownedProperties xmi:id="p.MgM.TransformationResult.execution" name="execution" isRequired="false" type="#T.MgM.TransformationExecution"
+          opposite="#p.MgM.TransformationExecution.TransformationResult"/>
+    </ownedClasses>
+    <ownedClasses xmi:id="T.MgM.Resource" name="Resource" isAbstract="true" superClasses="http://www.eclipse.org/ocl/2015/Library.oclas#T.ocl.OclElement">
+      <ownedProperties xmi:id="p.MgM.Resource.uri" name="uri" isRequired="false" type="#T.MgM.URI"/>
+      <ownedProperties xmi:id="p.MgM.Resource.origin" name="origin" isRequired="false" type="#T.MgM.Origin" opposite="#p.MgM.Origin.Resource"/>
+      <ownedProperties xmi:id="p.MgM.Resource.history" name="history" isRequired="false" type="#T.MgM.History" opposite="#p.MgM.History.versions"/>
+      <ownedProperties xmi:id="p.MgM.Resource.metadata" name="metadata" isRequired="false" type="#T.MgM.MetaData" opposite="#p.MgM.MetaData.Resource"/>
+      <ownedProperties xmi:id="p.MgM.Resource.megamodel" name="megamodel" isRequired="false" type="#T.MgM.MegaModel" opposite="#p.MgM.MegaModel.resources"/>
+      <ownedProperties xmi:id="p.MgM.Resource.exists" name="exists" isRequired="false" type="pivot:PrimitiveType http://www.eclipse.org/ocl/2015/Library.oclas#Boolean"/>
+    </ownedClasses>
+    <ownedClasses xsi:type="pivot:DataType" xmi:id="T.MgM.URI" name="URI" instanceClassName="org.eclipse.emf.common.util.URI" superClasses="http://www.eclipse.org/ocl/2015/Library.oclas#T.ocl.OclAny"/>
+    <ownedClasses xmi:id="T.MgM.MetaData" name="MetaData" superClasses="http://www.eclipse.org/ocl/2015/Library.oclas#T.ocl.OclElement">
+      <ownedProperties xmi:id="p.MgM.MetaData.version" name="version" isRequired="false" type="pivot:PrimitiveType http://www.eclipse.org/ocl/2015/Library.oclas#String"/>
+      <ownedProperties xmi:id="p.MgM.MetaData.timestamp" name="timestamp" isRequired="false" type="#T.MgM.Timestamp"/>
+      <ownedProperties xmi:id="p.MgM.MetaData.Resource" name="Resource" type="#//@ownedPackages.1/@ownedClasses.0" isImplicit="true" opposite="#p.MgM.Resource.metadata"/>
+    </ownedClasses>
+    <ownedClasses xmi:id="T.MgM.MegaModel" name="MegaModel" superClasses="http://www.eclipse.org/ocl/2015/Library.oclas#T.ocl.OclElement">
+      <ownedOperations xmi:id="o.MgM.MegaModel.get..MgM.URI..MgM.MetaData..ocl.Boolean" name="get" isRequired="false" type="#T.MgM.Resource">
+        <ownedParameters xmi:id="p0o.MgM.MegaModel.get..MgM.URI..MgM.MetaData..ocl.Boolean" name="uri" type="#T.MgM.URI"/>
+        <ownedParameters xmi:id="p1o.MgM.MegaModel.get..MgM.URI..MgM.MetaData..ocl.Boolean" name="specific" isRequired="false" type="#T.MgM.MetaData"/>
+        <ownedParameters xmi:id="p2o.MgM.MegaModel.get..MgM.URI..MgM.MetaData..ocl.Boolean" name="mustExist" isRequired="false" type="pivot:PrimitiveType http://www.eclipse.org/ocl/2015/Library.oclas#Boolean"/>
+      </ownedOperations>
+      <ownedProperties xmi:id="p.MgM.MegaModel.resources" name="resources" type="#//@ownedPackages.1/@ownedClasses.1" isComposite="true"
+          opposite="#p.MgM.Resource.megamodel"/>
+    </ownedClasses>
+    <ownedClasses xmi:id="T.MgM.History" name="History" superClasses="http://www.eclipse.org/ocl/2015/Library.oclas#T.ocl.OclElement">
+      <ownedAnnotations xsi:type="pivot:Annotation" name="http://www.obeo.fr/dsl/dnc/archetype">
+        <ownedDetails name="archetype">
+          <values>Role</values>
+        </ownedDetails>
+      </ownedAnnotations>
+      <ownedOperations xmi:id="o.MgM.History.latest..ocl.Boolean" name="latest" type="#T.MgM.Resource">
+        <ownedParameters xmi:id="p0o.MgM.History.latest..ocl.Boolean" name="mustExist" isRequired="false" type="pivot:PrimitiveType http://www.eclipse.org/ocl/2015/Library.oclas#Boolean"/>
+      </ownedOperations>
+      <ownedProperties xmi:id="p.MgM.History.versions" name="versions" type="#//@ownedPackages.1/@ownedClasses.1" opposite="#p.MgM.Resource.history"/>
+    </ownedClasses>
+    <ownedClasses xmi:id="T.MgM.Transformation" name="Transformation" superClasses="#T.MgM.Model">
+      <ownedInvariants xmi:id="ciMgM.Transformation.HomogeneousExecution" name="HomogeneousExecution">
+        <ownedSpecification xsi:type="pivot:ExpressionInOCL" body="&#xA;&#x9;&#x9;&#x9;self.trace->forAll(e | e.configurations->forAll(c | c.inout.transformation = self))&#xA;&#x9;&#x9;"/>
+      </ownedInvariants>
+      <ownedInvariants xmi:id="ciMgM.Transformation.HomogemeousConfiguration" name="HomogemeousConfiguration">
+        <ownedSpecification xsi:type="pivot:ExpressionInOCL" body="&#xA;&#x9;&#x9;&#x9;self.trace->forAll(te | te.configurations->collect(c | c.inout)->asSet() = self.inouts->asSet())&#xA;&#x9;&#x9;"/>
+      </ownedInvariants>
+      <ownedOperations xmi:id="o.MgM.Transformation.execute..MgM.TransformationExecution" name="execute" isRequired="false" type="pivot:VoidType http://www.eclipse.org/ocl/2015/Library.oclas#T.ocl.OclVoid">
+        <ownedParameters xmi:id="p0o.MgM.Transformation.execute..MgM.TransformationExecution" name="execution" isRequired="false" type="#T.MgM.TransformationExecution"/>
+      </ownedOperations>
+      <ownedProperties xmi:id="p.MgM.Transformation.inouts" name="inouts" type="#//@ownedPackages.1/@ownedClasses.2" opposite="#p.MgM.TransformationInOut.transformation"/>
+      <ownedProperties xmi:id="p.MgM.Transformation.trace" name="trace" type="#//@ownedPackages.1/@ownedClasses.3" opposite="#p.MgM.TransformationExecution.Transformation"/>
+      <ownedProperties xmi:id="p.MgM.Transformation.TransformationResult" name="TransformationResult" type="#//@ownedPackages.1/@ownedClasses.4"
+          isImplicit="true" opposite="#p.MgM.TransformationResult.transformation"/>
+    </ownedClasses>
+    <ownedClasses xmi:id="T.MgM.Model" name="Model" superClasses="#T.MgM.Resource">
+      <ownedInvariants xmi:id="ciMgM.Model.ConformsToAtMost1MetaModel" name="ConformsToAtMost1MetaModel">
+        <ownedSpecification xsi:type="pivot:ExpressionInOCL" body="&#xA;&#x9;&#x9;&#x9;self.conformsTo->select(m | not m.oclIsTypeOf(Profile))->size() &lt; 2&#xA;&#x9;&#x9;"/>
+      </ownedInvariants>
+      <ownedInvariants xmi:id="ciMgM.Model.ModelConformsToAtLeast1MetaModel" name="ModelConformsToAtLeast1MetaModel">
+        <ownedSpecification xsi:type="pivot:ExpressionInOCL" body="&#xA;&#x9;&#x9;&#x9;not self.oclIsKindOf(MetaModel) implies&#xA;&#x9;&#x9;&#x9;&#x9;self.conformsTo->exists(m | not m.oclIsTypeOf(Profile))&#xA;&#x9;&#x9;"/>
+      </ownedInvariants>
+      <ownedProperties xmi:id="p.MgM.Model.conformsTo" name="conformsTo" type="#//@ownedPackages.1/@ownedClasses.5" opposite="#p.MgM.MetaModel.instances"/>
+      <ownedProperties xmi:id="p.MgM.Model.TransformationConfiguration" name="TransformationConfiguration" type="#//@ownedPackages.1/@ownedClasses.6"
+          isImplicit="true" opposite="#p.MgM.TransformationConfiguration.model"/>
+    </ownedClasses>
+    <ownedClasses xmi:id="T.MgM.MetaModel" name="MetaModel" superClasses="#T.MgM.Model">
+      <ownedProperties xmi:id="p.MgM.MetaModel.instances" name="instances" type="#//@ownedPackages.1/@ownedClasses.7" opposite="#p.MgM.Model.conformsTo"/>
+      <ownedProperties xmi:id="p.MgM.MetaModel.TransformationInOut" name="TransformationInOut" type="#//@ownedPackages.1/@ownedClasses.8"
+          isImplicit="true" opposite="#p.MgM.TransformationInOut.metamodels"/>
+    </ownedClasses>
+    <ownedClasses xmi:id="T.MgM.Profile" name="Profile" superClasses="#T.MgM.MetaModel"/>
+    <ownedClasses xmi:id="T.MgM.TransformationInOut" name="TransformationInOut" superClasses="http://www.eclipse.org/ocl/2015/Library.oclas#T.ocl.OclElement">
+      <ownedProperties xmi:id="p.MgM.TransformationInOut.reference" name="reference" isRequired="false" type="pivot:PrimitiveType http://www.eclipse.org/ocl/2015/Library.oclas#String"/>
+      <ownedProperties xmi:id="p.MgM.TransformationInOut.direction" name="direction" isRequired="false" type="#T.MgM.Direction"/>
+      <ownedProperties xmi:id="p.MgM.TransformationInOut.metamodels" name="metamodels" type="#//@ownedPackages.1/@ownedClasses.5" opposite="#p.MgM.MetaModel.TransformationInOut"/>
+      <ownedProperties xmi:id="p.MgM.TransformationInOut.transformation" name="transformation" isRequired="false" type="#T.MgM.Transformation"
+          opposite="#p.MgM.Transformation.inouts"/>
+      <ownedProperties xmi:id="p.MgM.TransformationInOut.TransformationConfiguration" name="TransformationConfiguration" type="#//@ownedPackages.1/@ownedClasses.6"
+          isImplicit="true" opposite="#p.MgM.TransformationConfiguration.inout"/>
+    </ownedClasses>
+    <ownedClasses xmi:id="T.MgM.TransformationConfiguration" name="TransformationConfiguration" superClasses="http://www.eclipse.org/ocl/2015/Library.oclas#T.ocl.OclElement">
+      <ownedInvariants xmi:id="ciMgM.TransformationConfiguration.CoherantConformance" name="CoherantConformance">
+        <ownedSpecification xsi:type="pivot:ExpressionInOCL" body="&#xA;&#x9;&#x9;&#x9;model.conformsTo->includes(inout.metamodel)&#xA;&#x9;&#x9;"/>
+      </ownedInvariants>
+      <ownedInvariants xmi:id="ciMgM.TransformationConfiguration.EveryOutIsATransformationResult" name="EveryOutIsATransformationResult">
+        <ownedSpecification xsi:type="pivot:ExpressionInOCL" body="&#xA;&#x9;&#x9;&#x9;inout.direction = Direction::OUT implies model.origin.oclIsKindOf(TransformationResult)&#xA;&#x9;&#x9;"/>
+      </ownedInvariants>
+      <ownedProperties xmi:id="p.MgM.TransformationConfiguration.inout" name="inout" isRequired="false" type="#T.MgM.TransformationInOut"
+          opposite="#p.MgM.TransformationInOut.TransformationConfiguration"/>
+      <ownedProperties xmi:id="p.MgM.TransformationConfiguration.model" name="model" isRequired="false" type="#T.MgM.Model" opposite="#p.MgM.Model.TransformationConfiguration"/>
+      <ownedProperties xmi:id="p.MgM.TransformationConfiguration.TransformationResult" name="TransformationResult" type="#//@ownedPackages.1/@ownedClasses.4"
+          isImplicit="true" opposite="#p.MgM.TransformationResult.configuration"/>
+      <ownedProperties xmi:id="p.MgM.TransformationConfiguration.TransformationExecution" name="TransformationExecution" type="#//@ownedPackages.1/@ownedClasses.9"
+          isImplicit="true" opposite="#p.MgM.TransformationExecution.configurations"/>
+    </ownedClasses>
+    <ownedClasses xmi:id="T.MgM.TransformationExecution" name="TransformationExecution" superClasses="http://www.eclipse.org/ocl/2015/Library.oclas#T.ocl.OclElement">
+      <ownedProperties xmi:id="p.MgM.TransformationExecution.configurations" name="configurations" type="#//@ownedPackages.1/@ownedClasses.10"
+          opposite="#p.MgM.TransformationConfiguration.TransformationExecution"/>
+      <ownedProperties xmi:id="p.MgM.TransformationExecution.TransformationResult" name="TransformationResult" type="#//@ownedPackages.1/@ownedClasses.4"
+          isImplicit="true" opposite="#p.MgM.TransformationResult.execution"/>
+      <ownedProperties xmi:id="p.MgM.TransformationExecution.Transformation" name="Transformation" type="#//@ownedPackages.1/@ownedClasses.11"
+          isImplicit="true" opposite="#p.MgM.Transformation.trace"/>
+    </ownedClasses>
+    <ownedClasses xsi:type="pivot:Enumeration" xmi:id="T.MgM.Direction" name="Direction" superClasses="http://www.eclipse.org/ocl/2015/Library.oclas#T.ocl.OclEnumeration">
+      <ownedLiterals xmi:id="e.MgM.Direction.IN" name="IN"/>
+      <ownedLiterals xmi:id="e.MgM.Direction.OUT" name="OUT" value="1"/>
+      <ownedLiterals xmi:id="e.MgM.Direction.INOUT" name="INOUT" value="2"/>
+    </ownedClasses>
+    <ownedClasses xsi:type="pivot:DataType" xmi:id="T.MgM.Timestamp" name="Timestamp" instanceClassName="promota.processenactment.MgM.Timestamp"
+        superClasses="http://www.eclipse.org/ocl/2015/Library.oclas#T.ocl.OclAny"/>
+  </ownedPackages>
+  <ownedPackages xmi:id="P.$$" name="$$" URI="http://www.eclipse.org/ocl/2015/Orphanage" nsPrefix="orphanage">
+    <ownedClasses xsi:type="pivot:BagType" name="Bag" superClasses="#//@ownedPackages.1/@ownedClasses.12" elementType="#T.MgM.Resource">
+      <ownedBindings>
+        <ownedSubstitutions actual="#T.MgM.Resource" formal="http://www.eclipse.org/ocl/2015/Library.oclas#t.ocl..BagT"/>
+      </ownedBindings>
+    </ownedClasses>
+    <ownedClasses xsi:type="pivot:OrderedSetType" name="OrderedSet" superClasses="#//@ownedPackages.1/@ownedClasses.13 #//@ownedPackages.1/@ownedClasses.14"
+        elementType="#T.MgM.Resource" isNullFree="true">
+      <ownedBindings>
+        <ownedSubstitutions actual="#T.MgM.Resource" formal="http://www.eclipse.org/ocl/2015/Library.oclas#t.ocl..OrderedSetT"/>
+      </ownedBindings>
+    </ownedClasses>
+    <ownedClasses xsi:type="pivot:OrderedSetType" name="OrderedSet" superClasses="#//@ownedPackages.1/@ownedClasses.15 #//@ownedPackages.1/@ownedClasses.16"
+        elementType="#T.MgM.TransformationInOut" isNullFree="true">
+      <ownedBindings>
+        <ownedSubstitutions actual="#T.MgM.TransformationInOut" formal="http://www.eclipse.org/ocl/2015/Library.oclas#t.ocl..OrderedSetT"/>
+      </ownedBindings>
+    </ownedClasses>
+    <ownedClasses xsi:type="pivot:OrderedSetType" name="OrderedSet" superClasses="#//@ownedPackages.1/@ownedClasses.17 #//@ownedPackages.1/@ownedClasses.18"
+        elementType="#T.MgM.TransformationExecution" isNullFree="true">
+      <ownedBindings>
+        <ownedSubstitutions actual="#T.MgM.TransformationExecution" formal="http://www.eclipse.org/ocl/2015/Library.oclas#t.ocl..OrderedSetT"/>
+      </ownedBindings>
+    </ownedClasses>
+    <ownedClasses xsi:type="pivot:BagType" name="Bag" superClasses="#//@ownedPackages.1/@ownedClasses.19" elementType="#T.MgM.TransformationResult">
+      <ownedBindings>
+        <ownedSubstitutions actual="#T.MgM.TransformationResult" formal="http://www.eclipse.org/ocl/2015/Library.oclas#t.ocl..BagT"/>
+      </ownedBindings>
+    </ownedClasses>
+    <ownedClasses xsi:type="pivot:OrderedSetType" name="OrderedSet" superClasses="#//@ownedPackages.1/@ownedClasses.20 #//@ownedPackages.1/@ownedClasses.21"
+        elementType="#T.MgM.MetaModel" isNullFree="true">
+      <ownedBindings>
+        <ownedSubstitutions actual="#T.MgM.MetaModel" formal="http://www.eclipse.org/ocl/2015/Library.oclas#t.ocl..OrderedSetT"/>
+      </ownedBindings>
+    </ownedClasses>
+    <ownedClasses xsi:type="pivot:BagType" name="Bag" superClasses="#//@ownedPackages.1/@ownedClasses.22" elementType="#T.MgM.TransformationConfiguration">
+      <ownedBindings>
+        <ownedSubstitutions actual="#T.MgM.TransformationConfiguration" formal="http://www.eclipse.org/ocl/2015/Library.oclas#t.ocl..BagT"/>
+      </ownedBindings>
+    </ownedClasses>
+    <ownedClasses xsi:type="pivot:OrderedSetType" name="OrderedSet" superClasses="#//@ownedPackages.1/@ownedClasses.23 #//@ownedPackages.1/@ownedClasses.24"
+        elementType="#T.MgM.Model" isNullFree="true">
+      <ownedBindings>
+        <ownedSubstitutions actual="#T.MgM.Model" formal="http://www.eclipse.org/ocl/2015/Library.oclas#t.ocl..OrderedSetT"/>
+      </ownedBindings>
+    </ownedClasses>
+    <ownedClasses xsi:type="pivot:BagType" name="Bag" superClasses="#//@ownedPackages.1/@ownedClasses.25" elementType="#T.MgM.TransformationInOut">
+      <ownedBindings>
+        <ownedSubstitutions actual="#T.MgM.TransformationInOut" formal="http://www.eclipse.org/ocl/2015/Library.oclas#t.ocl..BagT"/>
+      </ownedBindings>
+    </ownedClasses>
+    <ownedClasses xsi:type="pivot:BagType" name="Bag" superClasses="#//@ownedPackages.1/@ownedClasses.26" elementType="#T.MgM.TransformationExecution">
+      <ownedBindings>
+        <ownedSubstitutions actual="#T.MgM.TransformationExecution" formal="http://www.eclipse.org/ocl/2015/Library.oclas#t.ocl..BagT"/>
+      </ownedBindings>
+    </ownedClasses>
+    <ownedClasses xsi:type="pivot:OrderedSetType" name="OrderedSet" superClasses="#//@ownedPackages.1/@ownedClasses.27 #//@ownedPackages.1/@ownedClasses.28"
+        elementType="#T.MgM.TransformationConfiguration" isNullFree="true">
+      <ownedBindings>
+        <ownedSubstitutions actual="#T.MgM.TransformationConfiguration" formal="http://www.eclipse.org/ocl/2015/Library.oclas#t.ocl..OrderedSetT"/>
+      </ownedBindings>
+    </ownedClasses>
+    <ownedClasses xsi:type="pivot:BagType" name="Bag" superClasses="#//@ownedPackages.1/@ownedClasses.29" elementType="#T.MgM.Transformation">
+      <ownedBindings>
+        <ownedSubstitutions actual="#T.MgM.Transformation" formal="http://www.eclipse.org/ocl/2015/Library.oclas#t.ocl..BagT"/>
+      </ownedBindings>
+    </ownedClasses>
+    <ownedClasses xsi:type="pivot:CollectionType" name="Collection" superClasses="http://www.eclipse.org/ocl/2015/Library.oclas#T.ocl.OclAny"
+        elementType="#T.MgM.Resource">
+      <ownedBindings>
+        <ownedSubstitutions actual="#T.MgM.Resource" formal="http://www.eclipse.org/ocl/2015/Library.oclas#t.ocl..CollectionT"/>
+      </ownedBindings>
+    </ownedClasses>
+    <ownedClasses xsi:type="pivot:CollectionType" name="OrderedCollection" superClasses="#//@ownedPackages.1/@ownedClasses.12" elementType="#T.MgM.Resource">
+      <ownedBindings>
+        <ownedSubstitutions actual="#T.MgM.Resource" formal="http://www.eclipse.org/ocl/2015/Library.oclas#t.ocl..OrderedCollectionT"/>
+      </ownedBindings>
+    </ownedClasses>
+    <ownedClasses xsi:type="pivot:CollectionType" name="UniqueCollection" superClasses="#//@ownedPackages.1/@ownedClasses.12" elementType="#T.MgM.Resource">
+      <ownedBindings>
+        <ownedSubstitutions actual="#T.MgM.Resource" formal="http://www.eclipse.org/ocl/2015/Library.oclas#t.ocl..UniqueCollectionT"/>
+      </ownedBindings>
+    </ownedClasses>
+    <ownedClasses xsi:type="pivot:CollectionType" name="OrderedCollection" superClasses="#//@ownedPackages.1/@ownedClasses.25" elementType="#T.MgM.TransformationInOut">
+      <ownedBindings>
+        <ownedSubstitutions actual="#T.MgM.TransformationInOut" formal="http://www.eclipse.org/ocl/2015/Library.oclas#t.ocl..OrderedCollectionT"/>
+      </ownedBindings>
+    </ownedClasses>
+    <ownedClasses xsi:type="pivot:CollectionType" name="UniqueCollection" superClasses="#//@ownedPackages.1/@ownedClasses.25" elementType="#T.MgM.TransformationInOut">
+      <ownedBindings>
+        <ownedSubstitutions actual="#T.MgM.TransformationInOut" formal="http://www.eclipse.org/ocl/2015/Library.oclas#t.ocl..UniqueCollectionT"/>
+      </ownedBindings>
+    </ownedClasses>
+    <ownedClasses xsi:type="pivot:CollectionType" name="OrderedCollection" superClasses="#//@ownedPackages.1/@ownedClasses.26" elementType="#T.MgM.TransformationExecution">
+      <ownedBindings>
+        <ownedSubstitutions actual="#T.MgM.TransformationExecution" formal="http://www.eclipse.org/ocl/2015/Library.oclas#t.ocl..OrderedCollectionT"/>
+      </ownedBindings>
+    </ownedClasses>
+    <ownedClasses xsi:type="pivot:CollectionType" name="UniqueCollection" superClasses="#//@ownedPackages.1/@ownedClasses.26" elementType="#T.MgM.TransformationExecution">
+      <ownedBindings>
+        <ownedSubstitutions actual="#T.MgM.TransformationExecution" formal="http://www.eclipse.org/ocl/2015/Library.oclas#t.ocl..UniqueCollectionT"/>
+      </ownedBindings>
+    </ownedClasses>
+    <ownedClasses xsi:type="pivot:CollectionType" name="Collection" superClasses="http://www.eclipse.org/ocl/2015/Library.oclas#T.ocl.OclAny"
+        elementType="#T.MgM.TransformationResult">
+      <ownedBindings>
+        <ownedSubstitutions actual="#T.MgM.TransformationResult" formal="http://www.eclipse.org/ocl/2015/Library.oclas#t.ocl..CollectionT"/>
+      </ownedBindings>
+    </ownedClasses>
+    <ownedClasses xsi:type="pivot:CollectionType" name="OrderedCollection" superClasses="#//@ownedPackages.1/@ownedClasses.30" elementType="#T.MgM.MetaModel">
+      <ownedBindings>
+        <ownedSubstitutions actual="#T.MgM.MetaModel" formal="http://www.eclipse.org/ocl/2015/Library.oclas#t.ocl..OrderedCollectionT"/>
+      </ownedBindings>
+    </ownedClasses>
+    <ownedClasses xsi:type="pivot:CollectionType" name="UniqueCollection" superClasses="#//@ownedPackages.1/@ownedClasses.30" elementType="#T.MgM.MetaModel">
+      <ownedBindings>
+        <ownedSubstitutions actual="#T.MgM.MetaModel" formal="http://www.eclipse.org/ocl/2015/Library.oclas#t.ocl..UniqueCollectionT"/>
+      </ownedBindings>
+    </ownedClasses>
+    <ownedClasses xsi:type="pivot:CollectionType" name="Collection" superClasses="http://www.eclipse.org/ocl/2015/Library.oclas#T.ocl.OclAny"
+        elementType="#T.MgM.TransformationConfiguration">
+      <ownedBindings>
+        <ownedSubstitutions actual="#T.MgM.TransformationConfiguration" formal="http://www.eclipse.org/ocl/2015/Library.oclas#t.ocl..CollectionT"/>
+      </ownedBindings>
+    </ownedClasses>
+    <ownedClasses xsi:type="pivot:CollectionType" name="OrderedCollection" superClasses="#//@ownedPackages.1/@ownedClasses.31" elementType="#T.MgM.Model">
+      <ownedBindings>
+        <ownedSubstitutions actual="#T.MgM.Model" formal="http://www.eclipse.org/ocl/2015/Library.oclas#t.ocl..OrderedCollectionT"/>
+      </ownedBindings>
+    </ownedClasses>
+    <ownedClasses xsi:type="pivot:CollectionType" name="UniqueCollection" superClasses="#//@ownedPackages.1/@ownedClasses.31" elementType="#T.MgM.Model">
+      <ownedBindings>
+        <ownedSubstitutions actual="#T.MgM.Model" formal="http://www.eclipse.org/ocl/2015/Library.oclas#t.ocl..UniqueCollectionT"/>
+      </ownedBindings>
+    </ownedClasses>
+    <ownedClasses xsi:type="pivot:CollectionType" name="Collection" superClasses="http://www.eclipse.org/ocl/2015/Library.oclas#T.ocl.OclAny"
+        elementType="#T.MgM.TransformationInOut">
+      <ownedBindings>
+        <ownedSubstitutions actual="#T.MgM.TransformationInOut" formal="http://www.eclipse.org/ocl/2015/Library.oclas#t.ocl..CollectionT"/>
+      </ownedBindings>
+    </ownedClasses>
+    <ownedClasses xsi:type="pivot:CollectionType" name="Collection" superClasses="http://www.eclipse.org/ocl/2015/Library.oclas#T.ocl.OclAny"
+        elementType="#T.MgM.TransformationExecution">
+      <ownedBindings>
+        <ownedSubstitutions actual="#T.MgM.TransformationExecution" formal="http://www.eclipse.org/ocl/2015/Library.oclas#t.ocl..CollectionT"/>
+      </ownedBindings>
+    </ownedClasses>
+    <ownedClasses xsi:type="pivot:CollectionType" name="OrderedCollection" superClasses="#//@ownedPackages.1/@ownedClasses.22" elementType="#T.MgM.TransformationConfiguration">
+      <ownedBindings>
+        <ownedSubstitutions actual="#T.MgM.TransformationConfiguration" formal="http://www.eclipse.org/ocl/2015/Library.oclas#t.ocl..OrderedCollectionT"/>
+      </ownedBindings>
+    </ownedClasses>
+    <ownedClasses xsi:type="pivot:CollectionType" name="UniqueCollection" superClasses="#//@ownedPackages.1/@ownedClasses.22" elementType="#T.MgM.TransformationConfiguration">
+      <ownedBindings>
+        <ownedSubstitutions actual="#T.MgM.TransformationConfiguration" formal="http://www.eclipse.org/ocl/2015/Library.oclas#t.ocl..UniqueCollectionT"/>
+      </ownedBindings>
+    </ownedClasses>
+    <ownedClasses xsi:type="pivot:CollectionType" name="Collection" superClasses="http://www.eclipse.org/ocl/2015/Library.oclas#T.ocl.OclAny"
+        elementType="#T.MgM.Transformation">
+      <ownedBindings>
+        <ownedSubstitutions actual="#T.MgM.Transformation" formal="http://www.eclipse.org/ocl/2015/Library.oclas#t.ocl..CollectionT"/>
+      </ownedBindings>
+    </ownedClasses>
+    <ownedClasses xsi:type="pivot:CollectionType" name="Collection" superClasses="http://www.eclipse.org/ocl/2015/Library.oclas#T.ocl.OclAny"
+        elementType="#T.MgM.MetaModel">
+      <ownedBindings>
+        <ownedSubstitutions actual="#T.MgM.MetaModel" formal="http://www.eclipse.org/ocl/2015/Library.oclas#t.ocl..CollectionT"/>
+      </ownedBindings>
+    </ownedClasses>
+    <ownedClasses xsi:type="pivot:CollectionType" name="Collection" superClasses="http://www.eclipse.org/ocl/2015/Library.oclas#T.ocl.OclAny"
+        elementType="#T.MgM.Model">
+      <ownedBindings>
+        <ownedSubstitutions actual="#T.MgM.Model" formal="http://www.eclipse.org/ocl/2015/Library.oclas#t.ocl..CollectionT"/>
+      </ownedBindings>
+    </ownedClasses>
+  </ownedPackages>
+</pivot:Model>

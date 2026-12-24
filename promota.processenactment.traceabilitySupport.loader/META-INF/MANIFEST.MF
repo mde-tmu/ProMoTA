@@ -1,0 +1,15 @@
+Manifest-Version: 1.0
+Bundle-ManifestVersion: 2
+Bundle-Name: Loader
+Bundle-SymbolicName: promota.processenactment.traceabilitySupport.loader;singleton:=true
+Bundle-Version: 1.0.0.qualifier
+Bundle-RequiredExecutionEnvironment: JavaSE-1.8
+Require-Bundle: promota.processenactment.loaders;bundle-version="1.0.0",
+ promota.processenactment.megamodel;bundle-version="1.0.0",
+ promota.processenactment.loaders.ecore;bundle-version="1.0.0",
+ promota.processenactment.traceabilitySupport;bundle-version="1.0.0",
+ org.eclipse.uml2.uml;bundle-version="5.2.3"
+Export-Package: promota.processenactment.traceabilitySupport.loader
+Import-Package: org.eclipse.core.runtime,
+ org.eclipse.emf.ecore,
+ org.eclipse.emf.ecore.xmi.impl

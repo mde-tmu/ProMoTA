@@ -1,0 +1,48 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<genmodel:GenModel xmi:version="2.0" xmlns:xmi="http://www.omg.org/XMI" xmlns:ecore="http://www.eclipse.org/emf/2002/Ecore"
+    xmlns:genmodel="http://www.eclipse.org/emf/2002/GenModel" modelDirectory="/promota.processenactment.process/src" modelPluginID="promota.processenactment.process"
+    modelName="Process" rootExtendsClass="org.eclipse.emf.ecore.impl.MinimalEObjectImpl$Container"
+    importerID="org.eclipse.emf.importer.ecore" complianceLevel="8.0" copyrightFields="false"
+    operationReflection="true" importOrganizing="true">
+  <foreignModel>process.ecore</foreignModel>
+  <genPackages prefix="Process" basePackage="promota.processenactment" disposableProviderFactory="true"
+      ecorePackage="process.ecore#/">
+    <genEnums typeSafeEnumCompatible="false" ecoreEnum="process.ecore#//Direction">
+      <genEnumLiterals ecoreEnumLiteral="process.ecore#//Direction/Input"/>
+      <genEnumLiterals ecoreEnumLiteral="process.ecore#//Direction/Output"/>
+    </genEnums>
+    <genDataTypes ecoreDataType="process.ecore#//URI"/>
+    <genDataTypes ecoreDataType="process.ecore#//CompositionException"/>
+    <genClasses ecoreClass="process.ecore#//Process">
+      <genFeatures createChild="false" ecoreFeature="ecore:EAttribute process.ecore#//Process/command"/>
+      <genFeatures property="None" children="true" createChild="true" ecoreFeature="ecore:EReference process.ecore#//Process/parameters"/>
+      <genFeatures createChild="false" ecoreFeature="ecore:EAttribute process.ecore#//Process/name"/>
+      <genOperations ecoreOperation="process.ecore#//Process/compose"/>
+    </genClasses>
+    <genClasses image="false" ecoreClass="process.ecore#//Parameter">
+      <genFeatures property="None" notify="false" createChild="false" ecoreFeature="ecore:EReference process.ecore#//Parameter/process"/>
+      <genFeatures property="None" children="true" createChild="true" ecoreFeature="ecore:EReference process.ecore#//Parameter/value"/>
+      <genOperations ecoreOperation="process.ecore#//Parameter/compose"/>
+    </genClasses>
+    <genClasses ecoreClass="process.ecore#//OrderedParameter">
+      <genFeatures createChild="false" ecoreFeature="ecore:EAttribute process.ecore#//OrderedParameter/order"/>
+    </genClasses>
+    <genClasses ecoreClass="process.ecore#//KeyedParameter">
+      <genFeatures createChild="false" ecoreFeature="ecore:EAttribute process.ecore#//KeyedParameter/key"/>
+      <genFeatures createChild="false" ecoreFeature="ecore:EAttribute process.ecore#//KeyedParameter/separator"/>
+    </genClasses>
+    <genClasses image="false" ecoreClass="process.ecore#//Value">
+      <genOperations ecoreOperation="process.ecore#//Value/value"/>
+    </genClasses>
+    <genClasses ecoreClass="process.ecore#//FixedValue">
+      <genFeatures createChild="false" ecoreFeature="ecore:EAttribute process.ecore#//FixedValue/value"/>
+    </genClasses>
+    <genClasses ecoreClass="process.ecore#//ModelValue">
+      <genFeatures createChild="false" ecoreFeature="ecore:EAttribute process.ecore#//ModelValue/modelReference"/>
+      <genFeatures createChild="false" ecoreFeature="ecore:EAttribute process.ecore#//ModelValue/model"/>
+      <genFeatures createChild="false" ecoreFeature="ecore:EAttribute process.ecore#//ModelValue/metaModelReference"/>
+      <genFeatures createChild="false" ecoreFeature="ecore:EAttribute process.ecore#//ModelValue/metaModel"/>
+      <genFeatures createChild="false" ecoreFeature="ecore:EAttribute process.ecore#//ModelValue/direction"/>
+    </genClasses>
+  </genPackages>
+</genmodel:GenModel>

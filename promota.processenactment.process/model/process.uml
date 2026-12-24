@@ -1,0 +1,135 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<xmi:XMI xmi:version="20131001" xmlns:xmi="http://www.omg.org/spec/XMI/20131001" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns:Ecore="http://www.eclipse.org/uml2/schemas/Ecore/5" xmlns:ecore="http://www.eclipse.org/emf/2002/Ecore" xmlns:uml="http://www.eclipse.org/uml2/5.0.0/UML" xsi:schemaLocation="http://www.eclipse.org/uml2/schemas/Ecore/5 pathmap://UML_PROFILES/Ecore.profile.uml#_z1OFcHjqEdy8S4Cr8Rc_NA">
+  <uml:Model xmi:id="_1o2_oClLEei5mPMNjj19Tg" name="process" URI="http://www.magic.ca/ProcessEnactment/Process">
+    <packagedElement xmi:type="uml:Class" xmi:id="_1o2_oSlLEei5mPMNjj19Tg" name="Process">
+      <ownedAttribute xmi:id="_1o2_oilLEei5mPMNjj19Tg" name="command" visibility="public" isOrdered="true">
+        <type xmi:type="uml:PrimitiveType" href="pathmap://UML_LIBRARIES/EcorePrimitiveTypes.library.uml#EString"/>
+        <lowerValue xmi:type="uml:LiteralInteger" xmi:id="_1o2_oylLEei5mPMNjj19Tg"/>
+        <upperValue xmi:type="uml:LiteralUnlimitedNatural" xmi:id="_1o2_pClLEei5mPMNjj19Tg" value="*"/>
+      </ownedAttribute>
+      <ownedAttribute xmi:id="_1o2_pSlLEei5mPMNjj19Tg" name="parameters" type="_1o2_rylLEei5mPMNjj19Tg" isOrdered="true" aggregation="composite" association="_1o2_uClLEei5mPMNjj19Tg">
+        <lowerValue xmi:type="uml:LiteralInteger" xmi:id="_1o2_pilLEei5mPMNjj19Tg"/>
+        <upperValue xmi:type="uml:LiteralUnlimitedNatural" xmi:id="_1o2_pylLEei5mPMNjj19Tg" value="*"/>
+      </ownedAttribute>
+      <ownedAttribute xmi:id="_1o2_qClLEei5mPMNjj19Tg" name="name" visibility="public" isOrdered="true">
+        <type xmi:type="uml:PrimitiveType" href="pathmap://UML_LIBRARIES/EcorePrimitiveTypes.library.uml#EString"/>
+        <lowerValue xmi:type="uml:LiteralInteger" xmi:id="_1o2_qSlLEei5mPMNjj19Tg"/>
+      </ownedAttribute>
+      <ownedOperation xmi:id="_1o2_qilLEei5mPMNjj19Tg" name="compose" visibility="public" raisedException="_1o2_rilLEei5mPMNjj19Tg">
+        <ownedParameter xmi:id="_1o2_qylLEei5mPMNjj19Tg" isOrdered="true" direction="return">
+          <type xmi:type="uml:PrimitiveType" href="pathmap://UML_LIBRARIES/EcorePrimitiveTypes.library.uml#EString"/>
+          <lowerValue xmi:type="uml:LiteralInteger" xmi:id="_1o2_rClLEei5mPMNjj19Tg"/>
+          <upperValue xmi:type="uml:LiteralUnlimitedNatural" xmi:id="_1o2_rSlLEei5mPMNjj19Tg" value="*"/>
+        </ownedParameter>
+      </ownedOperation>
+    </packagedElement>
+    <packagedElement xmi:type="uml:PrimitiveType" xmi:id="_1o2_rilLEei5mPMNjj19Tg" name="CompositionException"/>
+    <packagedElement xmi:type="uml:Class" xmi:id="_1o2_rylLEei5mPMNjj19Tg" name="Parameter" isAbstract="true">
+      <ownedAttribute xmi:id="_1o2_sClLEei5mPMNjj19Tg" name="process" type="_1o2_oSlLEei5mPMNjj19Tg" isOrdered="true" association="_1o2_uClLEei5mPMNjj19Tg">
+        <lowerValue xmi:type="uml:LiteralInteger" xmi:id="_1o2_sSlLEei5mPMNjj19Tg"/>
+      </ownedAttribute>
+      <ownedAttribute xmi:id="_1o2_silLEei5mPMNjj19Tg" name="value" type="_1o2_uSlLEei5mPMNjj19Tg" isOrdered="true" aggregation="composite" association="_1o2_vSlLEei5mPMNjj19Tg">
+        <lowerValue xmi:type="uml:LiteralInteger" xmi:id="_1o2_sylLEei5mPMNjj19Tg"/>
+      </ownedAttribute>
+      <ownedOperation xmi:id="_1o2_tClLEei5mPMNjj19Tg" name="compose" visibility="public">
+        <ownedParameter xmi:id="_1o2_tSlLEei5mPMNjj19Tg" isOrdered="true" direction="return">
+          <type xmi:type="uml:PrimitiveType" href="pathmap://UML_LIBRARIES/EcorePrimitiveTypes.library.uml#EString"/>
+          <lowerValue xmi:type="uml:LiteralInteger" xmi:id="_1o2_tilLEei5mPMNjj19Tg"/>
+          <upperValue xmi:type="uml:LiteralUnlimitedNatural" xmi:id="_1o2_tylLEei5mPMNjj19Tg" value="*"/>
+        </ownedParameter>
+      </ownedOperation>
+    </packagedElement>
+    <packagedElement xmi:type="uml:Association" xmi:id="_1o2_uClLEei5mPMNjj19Tg" memberEnd="_1o2_pSlLEei5mPMNjj19Tg _1o2_sClLEei5mPMNjj19Tg"/>
+    <packagedElement xmi:type="uml:Class" xmi:id="_1o2_uSlLEei5mPMNjj19Tg" name="Value" isAbstract="true">
+      <ownedOperation xmi:id="_1o2_uilLEei5mPMNjj19Tg" name="value" visibility="public">
+        <ownedParameter xmi:id="_1o2_uylLEei5mPMNjj19Tg" isOrdered="true" direction="return">
+          <type xmi:type="uml:PrimitiveType" href="pathmap://UML_LIBRARIES/EcorePrimitiveTypes.library.uml#EString"/>
+          <lowerValue xmi:type="uml:LiteralInteger" xmi:id="_1o2_vClLEei5mPMNjj19Tg"/>
+        </ownedParameter>
+      </ownedOperation>
+    </packagedElement>
+    <packagedElement xmi:type="uml:Association" xmi:id="_1o2_vSlLEei5mPMNjj19Tg" memberEnd="_1o2_silLEei5mPMNjj19Tg _1o2_vilLEei5mPMNjj19Tg">
+      <ownedEnd xmi:id="_1o2_vilLEei5mPMNjj19Tg" type="_1o2_rylLEei5mPMNjj19Tg" association="_1o2_vSlLEei5mPMNjj19Tg"/>
+    </packagedElement>
+    <packagedElement xmi:type="uml:Class" xmi:id="_1o2_vylLEei5mPMNjj19Tg" name="OrderedParameter">
+      <generalization xmi:id="_1o2_wClLEei5mPMNjj19Tg" general="_1o2_rylLEei5mPMNjj19Tg"/>
+      <ownedAttribute xmi:id="_1o2_wSlLEei5mPMNjj19Tg" name="order" visibility="public" isOrdered="true">
+        <type xmi:type="uml:PrimitiveType" href="pathmap://UML_LIBRARIES/EcorePrimitiveTypes.library.uml#EInt"/>
+        <lowerValue xmi:type="uml:LiteralInteger" xmi:id="_1o2_wilLEei5mPMNjj19Tg"/>
+      </ownedAttribute>
+    </packagedElement>
+    <packagedElement xmi:type="uml:Class" xmi:id="_1o2_wylLEei5mPMNjj19Tg" name="KeyedParameter">
+      <generalization xmi:id="_1o2_xClLEei5mPMNjj19Tg" general="_1o2_rylLEei5mPMNjj19Tg"/>
+      <ownedAttribute xmi:id="_1o2_xSlLEei5mPMNjj19Tg" name="key" visibility="public" isOrdered="true">
+        <type xmi:type="uml:PrimitiveType" href="pathmap://UML_LIBRARIES/EcorePrimitiveTypes.library.uml#EString"/>
+        <lowerValue xmi:type="uml:LiteralInteger" xmi:id="_1o2_xilLEei5mPMNjj19Tg"/>
+      </ownedAttribute>
+      <ownedAttribute xmi:id="_1o2_xylLEei5mPMNjj19Tg" name="separator" visibility="public" isOrdered="true">
+        <type xmi:type="uml:PrimitiveType" href="pathmap://UML_LIBRARIES/EcorePrimitiveTypes.library.uml#EString"/>
+        <lowerValue xmi:type="uml:LiteralInteger" xmi:id="_1o2_yClLEei5mPMNjj19Tg"/>
+        <defaultValue xmi:type="uml:LiteralString" xmi:id="_1o2_ySlLEei5mPMNjj19Tg" value="">
+          <type xmi:type="uml:PrimitiveType" href="pathmap://UML_LIBRARIES/EcorePrimitiveTypes.library.uml#EString"/>
+        </defaultValue>
+      </ownedAttribute>
+    </packagedElement>
+    <packagedElement xmi:type="uml:Class" xmi:id="_1o2_yilLEei5mPMNjj19Tg" name="FixedValue">
+      <generalization xmi:id="_1o2_yylLEei5mPMNjj19Tg" general="_1o2_uSlLEei5mPMNjj19Tg"/>
+      <ownedAttribute xmi:id="_1o2_zClLEei5mPMNjj19Tg" name="value" visibility="public" isOrdered="true">
+        <type xmi:type="uml:PrimitiveType" href="pathmap://UML_LIBRARIES/EcorePrimitiveTypes.library.uml#EString"/>
+        <lowerValue xmi:type="uml:LiteralInteger" xmi:id="_1o2_zSlLEei5mPMNjj19Tg"/>
+      </ownedAttribute>
+    </packagedElement>
+    <packagedElement xmi:type="uml:Class" xmi:id="_1o2_zilLEei5mPMNjj19Tg" name="ModelValue">
+      <generalization xmi:id="_1o2_zylLEei5mPMNjj19Tg" general="_1o2_uSlLEei5mPMNjj19Tg"/>
+      <ownedAttribute xmi:id="_1o2_0ClLEei5mPMNjj19Tg" name="modelReference" visibility="public" isOrdered="true">
+        <type xmi:type="uml:PrimitiveType" href="pathmap://UML_LIBRARIES/EcorePrimitiveTypes.library.uml#EString"/>
+        <lowerValue xmi:type="uml:LiteralInteger" xmi:id="_1o2_0SlLEei5mPMNjj19Tg"/>
+      </ownedAttribute>
+      <ownedAttribute xmi:id="_1o2_0ilLEei5mPMNjj19Tg" name="model" visibility="public" type="_1o2_2ilLEei5mPMNjj19Tg" isOrdered="true">
+        <lowerValue xmi:type="uml:LiteralInteger" xmi:id="_1o2_0ylLEei5mPMNjj19Tg"/>
+      </ownedAttribute>
+      <ownedAttribute xmi:id="_1o2_1ClLEei5mPMNjj19Tg" name="metaModelReference" visibility="public" isOrdered="true">
+        <type xmi:type="uml:PrimitiveType" href="pathmap://UML_LIBRARIES/EcorePrimitiveTypes.library.uml#EString"/>
+        <lowerValue xmi:type="uml:LiteralInteger" xmi:id="_1o2_1SlLEei5mPMNjj19Tg"/>
+      </ownedAttribute>
+      <ownedAttribute xmi:id="_1o2_1ilLEei5mPMNjj19Tg" name="metaModel" visibility="public" type="_1o2_2ilLEei5mPMNjj19Tg" isOrdered="true">
+        <lowerValue xmi:type="uml:LiteralInteger" xmi:id="_1o2_1ylLEei5mPMNjj19Tg"/>
+      </ownedAttribute>
+      <ownedAttribute xmi:id="_1o2_2ClLEei5mPMNjj19Tg" name="direction" visibility="public" type="_1o2_2ylLEei5mPMNjj19Tg" isOrdered="true">
+        <lowerValue xmi:type="uml:LiteralInteger" xmi:id="_1o2_2SlLEei5mPMNjj19Tg"/>
+      </ownedAttribute>
+    </packagedElement>
+    <packagedElement xmi:type="uml:PrimitiveType" xmi:id="_1o2_2ilLEei5mPMNjj19Tg" name="URI"/>
+    <packagedElement xmi:type="uml:Enumeration" xmi:id="_1o2_2ylLEei5mPMNjj19Tg" name="Direction">
+      <ownedLiteral xmi:id="_1o2_3ClLEei5mPMNjj19Tg" name="Input"/>
+      <ownedLiteral xmi:id="_1o2_3SlLEei5mPMNjj19Tg" name="Output">
+        <specification xmi:type="uml:LiteralInteger" xmi:id="_1o2_3ilLEei5mPMNjj19Tg"/>
+      </ownedLiteral>
+    </packagedElement>
+    <profileApplication xmi:id="_1o2_3ylLEei5mPMNjj19Tg">
+      <eAnnotations xmi:id="_1o2_4ClLEei5mPMNjj19Tg" source="http://www.eclipse.org/uml2/2.0.0/UML">
+        <references xmi:type="ecore:EPackage" href="pathmap://UML_PROFILES/Ecore.profile.uml#_z1OFcHjqEdy8S4Cr8Rc_NA"/>
+      </eAnnotations>
+      <appliedProfile href="pathmap://UML_PROFILES/Ecore.profile.uml#_0"/>
+    </profileApplication>
+  </uml:Model>
+  <Ecore:EPackage xmi:id="_1o2_4SlLEei5mPMNjj19Tg" base_Package="_1o2_oClLEei5mPMNjj19Tg" nsPrefix="process" basePackage="promota.processenactment"/>
+  <Ecore:EClass xmi:id="_1o2_4ilLEei5mPMNjj19Tg" base_Class="_1o2_oSlLEei5mPMNjj19Tg"/>
+  <Ecore:EReference xmi:id="_1o2_4ylLEei5mPMNjj19Tg" base_Property="_1o2_pSlLEei5mPMNjj19Tg"/>
+  <Ecore:EOperation xmi:id="_1o2_5ClLEei5mPMNjj19Tg" base_Operation="_1o2_qilLEei5mPMNjj19Tg"/>
+  <Ecore:EDataType xmi:id="_1o2_5SlLEei5mPMNjj19Tg" instanceClassName="promota.processenactment.process.CompositionException" base_PrimitiveType="_1o2_rilLEei5mPMNjj19Tg"/>
+  <Ecore:EClass xmi:id="_1o2_5ilLEei5mPMNjj19Tg" base_Class="_1o2_rylLEei5mPMNjj19Tg"/>
+  <Ecore:EReference xmi:id="_1o2_5ylLEei5mPMNjj19Tg" base_Property="_1o2_sClLEei5mPMNjj19Tg"/>
+  <Ecore:EReference xmi:id="_1o2_6ClLEei5mPMNjj19Tg" base_Property="_1o2_silLEei5mPMNjj19Tg"/>
+  <Ecore:EOperation xmi:id="_1o2_6SlLEei5mPMNjj19Tg" base_Operation="_1o2_tClLEei5mPMNjj19Tg"/>
+  <Ecore:EClass xmi:id="_1o2_6ilLEei5mPMNjj19Tg" base_Class="_1o2_uSlLEei5mPMNjj19Tg"/>
+  <Ecore:EOperation xmi:id="_1o2_6ylLEei5mPMNjj19Tg" base_Operation="_1o2_uilLEei5mPMNjj19Tg"/>
+  <Ecore:EClass xmi:id="_1o2_7ClLEei5mPMNjj19Tg" base_Class="_1o2_vylLEei5mPMNjj19Tg"/>
+  <Ecore:EClass xmi:id="_1o2_7SlLEei5mPMNjj19Tg" base_Class="_1o2_wylLEei5mPMNjj19Tg"/>
+  <Ecore:EClass xmi:id="_1o2_7ilLEei5mPMNjj19Tg" base_Class="_1o2_yilLEei5mPMNjj19Tg"/>
+  <Ecore:EClass xmi:id="_1o2_7ylLEei5mPMNjj19Tg" base_Class="_1o2_zilLEei5mPMNjj19Tg"/>
+  <Ecore:EDataType xmi:id="_1o2_8ClLEei5mPMNjj19Tg" instanceClassName="org.eclipse.emf.common.util.URI" base_PrimitiveType="_1o2_2ilLEei5mPMNjj19Tg"/>
+  <Ecore:EEnum xmi:id="_1o2_8SlLEei5mPMNjj19Tg" base_Enumeration="_1o2_2ylLEei5mPMNjj19Tg"/>
+  <Ecore:EEnumLiteral xmi:id="_1o2_8ilLEei5mPMNjj19Tg" base_EnumerationLiteral="_1o2_3ClLEei5mPMNjj19Tg" literal="Input"/>
+  <Ecore:EEnumLiteral xmi:id="_1o2_8ylLEei5mPMNjj19Tg" base_EnumerationLiteral="_1o2_3SlLEei5mPMNjj19Tg" literal="Output"/>
+</xmi:XMI>

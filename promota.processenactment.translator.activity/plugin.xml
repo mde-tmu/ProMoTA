@@ -1,0 +1,13 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<?eclipse version="3.4"?>
+<plugin>
+   <extension
+         point="promota.processenactment.extensions.translater">
+      <translater
+            class="promota.processenactment.translator.activity.ActivityDiagramTranslator"
+            id="promota.processenactment.translator.activity"
+            label="ActivityTranslator"
+            matcher="promota.processenactment.translator.activity.ActivityDiagramMatcher">
+      </translater>
+   </extension>
+</plugin>

@@ -1,0 +1,23 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<?eclipse version="3.4"?>
+<plugin>
+   <extension-point id="promota.processenactment.extensions.translater" name="ProcessModelTranslater" schema="schema/promota.processenactment.extensions.translater.exsd"/>
+   <extension
+         point="org.eclipse.debug.core.launchConfigurationTypes">
+     <launchConfigurationType
+        name="Process Model Enacter"
+        delegate="promota.processenactment.launcher.launchconfiguration.ProcessModelLaunchConfigurationDelegate"
+        modes="run"
+        id="promota.processenactment.launcher.launchConfigurationType">
+     </launchConfigurationType>
+   </extension>
+   <extension
+         point="org.eclipse.debug.ui.launchConfigurationTabGroups">
+     <launchConfigurationTabGroup
+        class="promota.processenactment.launcher.launchconfiguration.ui.ProcessModelLaunchConfigurationTabGroup"
+        id="promota.processenactment.launcher.launchConfigurationTabGroup"
+        type="promota.processenactment.launcher.launchConfigurationType">
+     </launchConfigurationTabGroup>
+   </extension>
+
+</plugin>

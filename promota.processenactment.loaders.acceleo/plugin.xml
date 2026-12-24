@@ -1,0 +1,15 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<?eclipse version="3.4"?>
+<plugin>
+   <extension
+         point="promota.processenactment.extensions.modelloader">
+      <modelloader
+            class="promota.processenactment.loaders.acceleo.AcceleoTransformationLoader"
+            name="promota.processenactment.loaders.acceleo.AcceleoTransformationLoader">
+         <requires
+               name="promota.processenactment.loaders.ecore.EcoreModelLoader">
+         </requires>
+      </modelloader>
+   </extension>
+
+</plugin>

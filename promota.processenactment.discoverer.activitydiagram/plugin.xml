@@ -1,0 +1,14 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<?eclipse version="3.4"?>
+<plugin>
+   <extension
+         point="promota.processenactment.discoverer">
+      <discoverer
+            class="promota.processenactment.discoverer.activitydiagram.ProcessModelDiscoverer"
+            id="promota.processenactment.discoverer.activitydiagram.discoverer"
+            label="ActivityDiagram Process Model Discoverer"
+            matcher="promota.processenactment.discoverer.activitydiagram.ProcessModelMatcher">
+      </discoverer>
+   </extension>
+
+</plugin>

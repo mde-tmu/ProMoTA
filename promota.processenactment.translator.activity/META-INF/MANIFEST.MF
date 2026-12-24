@@ -1,0 +1,26 @@
+Manifest-Version: 1.0
+Bundle-ManifestVersion: 2
+Bundle-Name: ATL promota.processenactment.translator.activity Transformation Runtime Plug-in
+Bundle-SymbolicName: promota.processenactment.translator.activity;singleton:=true
+Bundle-Version: 1.0.0.qualifier
+Bundle-Activator: promota.processenactment.translator.activity.Activator
+Bundle-Vendor: Eclipse Modeling Project
+Require-Bundle: org.eclipse.core.runtime,
+ org.eclipse.uml2.uml,
+ promota.processenactment.megamodel;bundle-version="1.0.0",
+ promota.processenactment.schedule;bundle-version="0.1.0",
+ promota.processenactment.launcher,
+ promota.processenactment.weave.activitydiagram,
+ org.eclipse.epsilon.emc.emf,
+ org.eclipse.epsilon.eol.engine,
+ org.eclipse.epsilon.emc.uml,
+ org.eclipse.epsilon.etl.engine,
+ promota.processenactment.logging,
+ promota.processenactment.enacter.processmodel,
+ org.eclipse.epsilon.eol.dt
+Bundle-RequiredExecutionEnvironment: J2SE-1.5
+Bundle-ActivationPolicy: lazy
+Eclipse-LazyStart: true
+Class-Path: .
+Bundle-ClassPath: transformations/,
+ .

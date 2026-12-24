@@ -1,0 +1,64 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<?eclipse version="3.4"?>
+<plugin>
+   <extension
+         point="org.eclipse.ui.commands">
+        <command
+        	id="promota.processenactment.manager.discover"
+        	defaultHandler="promota.processenactment.manager.commands.DiscoverCommandHandler"
+        	class="promota.processenactment.manager.commands.DiscoverCommandHandler"
+        	name="Register Resource in Megamodel"
+        >
+        </command>
+        <command
+        	id="promota.processenactment.manager.manage"
+        	defaultHandler="promota.processenactment.manager.commands.ManageCommandHandler"
+        	class="promota.processenactment.manager.commands.ManageCommandHandler"
+        	name="Manage Megamodels"
+        >
+        </command>
+   </extension>
+   <extension
+         point="org.eclipse.ui.menus">
+        <menuContribution
+             locationURI="popup:org.eclipse.ui.popup.any"
+             allPopups="false">
+            <separator name="discobefore" visible="true"></separator>
+        	<command
+               commandId="promota.processenactment.manager.discover"
+               id="promota.processenactment.manager.context"
+               label="Discover Resources"
+               style="push"
+               tooltip="Register discovered resources in a model">
+        	</command>
+        	 <separator name="discoafter" visible="true"></separator>
+        </menuContribution>
+   </extension>
+   
+   <extension
+         point="org.eclipse.ui.menus">
+        <menuContribution
+             locationURI="menu:org.eclipse.ui.main.menu"
+             allPopups="false">
+            <menu
+				 id="promota.processenactment.manager.menubar"
+				 label="Model Management"
+				 tooltip="Model management tools">
+				<command
+	        		commandId="promota.processenactment.manager.manage"
+	        		label="Manage..."
+	        		style="push"
+	        		tooltip="Manage models for this session">
+	        	</command>
+			</menu>
+        </menuContribution>
+   </extension>
+   <extension
+         point="org.eclipse.ui.newWizards">
+      <category
+            id="promota.processenactment.WizardCategory.id"
+            name="Process Enactment Custom Models">
+      </category>
+   </extension>
+
+</plugin>

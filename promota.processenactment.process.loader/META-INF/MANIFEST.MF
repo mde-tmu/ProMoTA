@@ -1,0 +1,16 @@
+Manifest-Version: 1.0
+Bundle-ManifestVersion: 2
+Bundle-Name: Loader
+Bundle-SymbolicName: promota.processenactment.process.loader;singleton:=true
+Bundle-Version: 1.0.0.qualifier
+Require-Bundle: promota.processenactment.loaders,
+ org.eclipse.emf.ecore,
+ promota.processenactment.megamodel,
+ promota.processenactment.process,
+ promota.processenactment.loaders.ecore,
+ org.eclipse.emf.ecore.xmi,
+ org.eclipse.core.resources,
+ org.eclipse.equinox.registry,
+ promota.processenactment.loaders.uml;bundle-version="1.0.0"
+Bundle-RequiredExecutionEnvironment: JavaSE-1.8
+Export-Package: promota.processenactment.process.loader

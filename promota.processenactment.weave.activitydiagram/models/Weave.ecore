@@ -1,0 +1,35 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<ecore:EPackage xmi:version="2.0" xmlns:xmi="http://www.omg.org/XMI" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance"
+    xmlns:ecore="http://www.eclipse.org/emf/2002/Ecore" name="Weave" nsURI="http://www.magic.ca/ProcessEnactment/Weave" nsPrefix="Weave">
+  <eClassifiers xsi:type="ecore:EClass" name="MgMMapping">
+    <eStructuralFeatures xsi:type="ecore:EReference" name="megamodel" eType="ecore:EClass ../../promota.processenactment.megamodel/models/MgM.ecore#//MegaModel"/>
+    <eStructuralFeatures xsi:type="ecore:EReference" name="activity" eType="ecore:EClass ../../org.eclipse.uml2.uml/model/UML.ecore#//Activity"/>
+    <eStructuralFeatures xsi:type="ecore:EReference" name="mappings" upperBound="-1"
+        eType="#//ElementMapping" containment="true" eOpposite="#//ElementMapping/megamodel"/>
+  </eClassifiers>
+  <eClassifiers xsi:type="ecore:EClass" name="ElementMapping" abstract="true">
+    <eStructuralFeatures xsi:type="ecore:EReference" name="megamodel" lowerBound="1"
+        eType="#//MgMMapping" eOpposite="#//MgMMapping/mappings"/>
+  </eClassifiers>
+  <eClassifiers xsi:type="ecore:EClass" name="ActionMapping" eSuperTypes="#//ElementMapping">
+    <eStructuralFeatures xsi:type="ecore:EReference" name="transformation" eType="ecore:EClass ../../promota.processenactment.megamodel/models/MgM.ecore#//Transformation"/>
+    <eStructuralFeatures xsi:type="ecore:EReference" name="action" eType="ecore:EClass ../../org.eclipse.uml2.uml/model/UML.ecore#//OpaqueAction"/>
+    <eStructuralFeatures xsi:type="ecore:EReference" name="inouts" upperBound="-1"
+        eType="#//InOutMapping" eOpposite="#//InOutMapping/transformation"/>
+  </eClassifiers>
+  <eClassifiers xsi:type="ecore:EClass" name="ObjectNodeMapping" eSuperTypes="#//ElementMapping">
+    <eStructuralFeatures xsi:type="ecore:EReference" name="model" eType="ecore:EClass ../../promota.processenactment.megamodel/models/MgM.ecore#//Model"/>
+    <eStructuralFeatures xsi:type="ecore:EReference" name="metamodel" eType="ecore:EClass ../../promota.processenactment.megamodel/models/MgM.ecore#//MetaModel"/>
+    <eStructuralFeatures xsi:type="ecore:EReference" name="profiles" upperBound="-1"
+        eType="ecore:EClass ../../promota.processenactment.megamodel/models/MgM.ecore#//Profile"/>
+    <eStructuralFeatures xsi:type="ecore:EReference" name="source" eType="ecore:EClass ../../org.eclipse.uml2.uml/model/UML.ecore#//ObjectNode"/>
+    <eStructuralFeatures xsi:type="ecore:EReference" name="targets" upperBound="-1"
+        eType="ecore:EClass ../../org.eclipse.uml2.uml/model/UML.ecore#//ObjectNode"/>
+  </eClassifiers>
+  <eClassifiers xsi:type="ecore:EClass" name="InOutMapping" eSuperTypes="#//ElementMapping">
+    <eStructuralFeatures xsi:type="ecore:EReference" name="transformation" eType="#//ActionMapping"
+        eOpposite="#//ActionMapping/inouts"/>
+    <eStructuralFeatures xsi:type="ecore:EReference" name="inout" eType="ecore:EClass ../../promota.processenactment.megamodel/models/MgM.ecore#//TransformationInOut"/>
+    <eStructuralFeatures xsi:type="ecore:EReference" name="mapping" eType="#//ObjectNodeMapping"/>
+  </eClassifiers>
+</ecore:EPackage>

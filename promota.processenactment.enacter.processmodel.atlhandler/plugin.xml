@@ -1,0 +1,13 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<?eclipse version="3.4"?>
+<plugin>
+   <extension
+         point="promota.processenactment.enacter.processmodel.handler">
+      <handler
+            class="promota.processenactment.enacter.processmodel.atlhandler.ATLTransformationHandler"
+            id="promota.processenactment.enacter.processmodel.atlhandler"
+            matcher="promota.processenactment.enacter.processmodel.atlhandler.ATLTransformationMatcher">
+      </handler>
+   </extension>
+
+</plugin>
